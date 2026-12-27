@@ -498,23 +498,23 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Derivation:** pedo is from the Greek word **"pais", child**; **"dontics"** is the study of teeth (TPD4 p39; TOP p8).
 
-> **TPD4 opening definition:** "Pedodontics is the art and science and that branch of dental science, which deals with comprehensive, interceptive oral health in children from childhood to adolescent age particularly and complete health in general." (TPD4 p39)
+> **Pedodontics:** "Pedodontics is the art and science and that branch of dental science, which deals with comprehensive, interceptive oral health in children from childhood to adolescent age particularly and complete health in general." (TPD4 p39)
 
 In other words, it includes **training the child to accept dentistry**, restoring and maintaining the primary, mixed and permanent dentition, and applying preventive methods (TPD4 p39).
 
-> **Stewart 1982 (TPD4 wording):** "the practice and teaching of comprehensive, preventive and therapeutic oral health care of child from birth to adolescence. It is construed to include care for special patients who demonstrate physical, mental or emotional problems." (TPD4 p39)
+> **Pediatric dentistry (Stewart, 1982):** "the practice and teaching of comprehensive, preventive and therapeutic oral health care of child from birth to adolescence. It is construed to include care for special patients who demonstrate physical, mental or emotional problems." (TPD4 p39)
 
-> **Stewart, Barber, Troutman, Wei 1982 (TOP wording):** "Pediatric dentistry is the practice and teaching of comprehensive preventive and therapeutic oral health care of child from birth through adolescence. It is construed to include care for special patients who demonstrate mental, physical or emotional problems." (TOP p8)
+> **Pediatric dentistry (Stewart, Barber, Troutman and Wei, 1982):** "Pediatric dentistry is the practice and teaching of comprehensive preventive and therapeutic oral health care of child from birth through adolescence. It is construed to include care for special patients who demonstrate mental, physical or emotional problems." (TOP p8)
 
-> **Pinkham:** "Pediatric dentistry is synonymous with dentistry for children. Pediatric dentistry exists because children have dental and orofacial problems. The genesis of dentistry for children unquestionably is allied to dental decay, pulpitis, and the inflammation and pain associated with infected pulpal tissue and suppuration in alveolar bone." (TPD4 p39)
+> **Pediatric dentistry (Pinkham):** "Pediatric dentistry is synonymous with dentistry for children. Pediatric dentistry exists because children have dental and orofacial problems. The genesis of dentistry for children unquestionably is allied to dental decay, pulpitis, and the inflammation and pain associated with infected pulpal tissue and suppuration in alveolar bone." (TPD4 p39)
 
-> **AAPD 1985:** "Pediatric dentistry, also known as Pedodontics and as Dentistry for adolescents and children, is the area of dentistry concerned with preventive and therapeutic oral health care for children from birth through adolescence. It also includes special care for special patients beyond the age of adolescence who demonstrate mental, physical or emotional problems." (TOP p8)
+> **Pediatric dentistry (AAPD, 1985):** "Pediatric dentistry, also known as Pedodontics and as Dentistry for adolescents and children, is the area of dentistry concerned with preventive and therapeutic oral health care for children from birth through adolescence. It also includes special care for special patients beyond the age of adolescence who demonstrate mental, physical or emotional problems." (TOP p8)
 
-> **Boucher's Dental Terminology 1993:** "Pedodontics is the branch of dentistry, that includes having a child to accept dentistry, prevention, detection, restoration of primary and permanent dentition; applying preventive measures for periodontal therapy, dental caries prevalence, intercepting and correcting various areas of malocclusion." (TOP p8)
+> **Pedodontics (Boucher's Dental Terminology, 1993):** "Pedodontics is the branch of dentistry, that includes having a child to accept dentistry, prevention, detection, restoration of primary and permanent dentition; applying preventive measures for periodontal therapy, dental caries prevalence, intercepting and correcting various areas of malocclusion." (TOP p8)
 
-> **AAPD 1999:** "Pediatric dentistry as an age defined specialty that provides both primary and comprehensive preventive and therapeutic oral health care for infants and children through adolescence, including those with special health care needs." *(TPD4 p40; TOP p8 prints "is an age-defined specialty")*
+> **Pediatric dentistry (AAPD, 1999):** "Pediatric dentistry as an age defined specialty that provides both primary and comprehensive preventive and therapeutic oral health care for infants and children through adolescence, including those with special health care needs." *(TPD4 p40; TOP p8 prints "is an age-defined specialty")*
 
-> **TOP author's definition:** "Pedodontics can be defined as a science which deals with laying down the foundation of healthy dentition and oro-facial complex from the prenatal period through adolescence" (TOP p9)
+> **Pedodontics (TOP's own):** "Pedodontics can be defined as a science which deals with laying down the foundation of healthy dentition and oro-facial complex from the prenatal period through adolescence" (TOP p9)
 
 ### How the Specialty Changed
 
@@ -533,7 +533,7 @@ In other words, it includes **training the child to accept dentistry**, restorin
 
 ### The Child as a Patient (TOP p8)
 
-The child "is not just a miniature adult but a dynamic organism undergoing constant mental, physical and emotional changes". The value of the pedodontist depends on how carefully the child is managed at a young age (TPD4 p39).
+The child "is not just a miniature adult but a dynamic organism undergoing constant mental, physical and emotional changes" (TOP p8). The value of the pedodontist depends on how carefully the child is managed at a young age (TPD4 p39).
 
 ### Importance of Primary Teeth
 
@@ -691,7 +691,7 @@ Childhood is a **transitional stage**. Its rapid changes affect every aspect of 
 
 ### Pediatric Dentistry Treatment Model
 
-(TPD4 p41-42, Fig. 1.5; read from page image)
+(TPD4 p41-42, Fig. 1.5)
 
 Proposed by **Padmanabhan et al.** (2012, reference list p46). The former triangle becomes a **square**, with the **child in the center**.
 
@@ -818,7 +818,7 @@ TOP adds that pediatric dentistry was recognized as a specialty in **1942** (TOP
 
 ### Foundation of Pedodontic Societies Worldwide
 
-(TOP p10, Fig. 1.1; read from page image)
+(TOP p10, Fig. 1.1)
 
 | Country | Year | Country | Year |
 | :--- | :--- | :--- | :--- |
@@ -1517,7 +1517,7 @@ Two people sit knee to knee and make a small bridge. The infant lies on it, hold
 
 ### Definition of the Dental Home
 
-> **AAPD:** "The dental home is the ongoing relationship between the dentist and the patient, inclusive of all aspects of oral health care delivered in a comprehensive, continuously accessible, coordinated, and family-centred way. Establishment of a dental home begins no later than 12 months of age and includes referral to dental specialists when appropriate." (TPD4 p53)
+> **Dental home (American Academy of Pediatric Dentistry):** "The dental home is the ongoing relationship between the dentist and the patient, inclusive of all aspects of oral health care delivered in a comprehensive, continuously accessible, coordinated, and family-centred way. Establishment of a dental home begins no later than 12 months of age and includes referral to dental specialists when appropriate." (TPD4 p53)
 
 **Break it into parts for the examiner:**
 
@@ -1553,7 +1553,7 @@ Two people sit knee to knee and make a small bridge. The infant lies on it, hold
 
 ### Table 3.1: Seven Ideal Characteristics
 
-(TPD4 p54, Table 3.1; read from page image)
+(TPD4 p54, Table 3.1)
 
 | Characteristic | Description | Practical advantages |
 | :--- | :--- | :--- |
@@ -1771,13 +1771,13 @@ With one garage and one service book, the next service is planned before the car
 * The children's area should reflect the **percentage of children** in the practice.
 * Children are about **40%** of the nation's population and we live in a "child-centered" society: treat children as important visitors.
 
-> **Braham and Morris (as printed):** "The environment should encourage children to have the parents' side and well facilitate separation when child is transferred to the dental operation". (TPD4 p57) "Have" and "well" are probably "leave" and "will" *(extra)*.
+> **Environment (Braham and Morris):** "The environment should encourage children to have the parents' side and well facilitate separation when child is transferred to the dental operation". *(TPD4 p57; "have" and "well" are probably misprints for "leave" and "will")*
 
 **TOP p36:** the ideal clinic is easy to approach for self, staff and patients, with ample **car parking**. Consider the **age range**, from preschool to the late teens, and the parents.
 
 ### Layout
 
-(TPD4 p57-58, Fig. 4.1; read from page image) **Four to five compartments:**
+(TPD4 p57-58, Fig. 4.1) **Four to five compartments:**
 
 | Compartment | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -1943,7 +1943,7 @@ Floor plan of a pedodontic clinic with compartments and arrows showing the horse
 
 ### Impact on Child Behavior (TPD4 Table 4.1)
 
-(TPD4 p58; read from page image)
+(TPD4 p58)
 
 | Children like | Children may not like |
 | :--- | :--- |
@@ -1970,7 +1970,7 @@ Floor plan of a pedodontic clinic with compartments and arrows showing the horse
 
 ### Attitudes towards Dentistry (TOP Table 1.3)
 
-(TOP p41; read from page image)
+(TOP p41)
 
 | Likes | Dislikes |
 | :--- | :--- |
@@ -2263,7 +2263,7 @@ A primary school has low benches and low taps. A child's clinic is built the sam
 * Work as a **visiting consultant** in general practices.
 * **Academics**, practicing the specialty only in a teaching institute.
 
-### The Three Situations Compared (TPD4 p63-64; read from page image)
+### The Three Situations Compared (TPD4 p63-64)
 
 | Aspect | In general dental practice | Consulting practice | Exclusive practice |
 | :--- | :--- | :--- | :--- |
@@ -2306,7 +2306,7 @@ A primary school has low benches and low taps. A child's clinic is built the sam
 
 (TPD4 p65)
 
-> **Welch and Welch, mission based on values:** "We treat the customers the way we would want to be treated".
+> **Mission based on values (Welch and Welch):** "We treat the customers the way we would want to be treated".
 
 > **Example of a mission statement:** "To be a preferred choice for the preventive and therapeutic dental needs of children from infancy through adolescence."
 
@@ -2425,7 +2425,9 @@ Three-column diagram of general, consulting and exclusive pedodontic practice on
 
 (TPD4 p66)
 
-> **NP = TO - OE** (NP: net profit in a month; TO: turnover in a month; OE: outgoing expenditure in a month)
+$$NP = TO - OE$$
+
+**NP:** net profit in a month; **TO:** turnover in a month; **OE:** outgoing expenditure in a month.
 
 * **OE** includes salaries, professional fees, materials, electricity, telephone, laboratory, maintenance.
 * **Net profit after tax:** NP after the applicable tax rates.
@@ -2540,9 +2542,9 @@ SWOT grid of a pedodontic practice with the net profit formula.
 
 ### Leadership: Definition, Leader and Manager
 
-> **Northouse, 2007:** "Leadership is a process whereby an individual influences a group of individuals to achieve a common goal". (TPD4 p67)
+> **Leadership (Northouse, 2007):** "Leadership is a process whereby an individual influences a group of individuals to achieve a common goal". (TPD4 p67)
 
-> **McPheat:** "Most effective leaders are those who can successfully influence the way other people influence themselves." (TPD4 p67)
+> **Leadership (McPheat):** "Most effective leaders are those who can successfully influence the way other people influence themselves." (TPD4 p67)
 
 | Aspect | Managers | Leaders |
 | :--- | :--- | :--- |
@@ -2555,7 +2557,7 @@ SWOT grid of a pedodontic practice with the net profit formula.
 | **Role** | Supervisory | Influential |
 | **Authority** | Positional | Behavioral (due to his/her mindset) |
 
-*(McPheat; TPD4 p67; read from page image)*
+*(McPheat; TPD4 p67)*
 
 **Eight skills of a leader (McPheat):** commitment to a vision, understanding of the role, integrity, leading by example, motivating others, communication, taking risks, problem-solving.
 
@@ -2563,7 +2565,7 @@ Leaders are **not necessarily born**; the skills can be acquired. **Three essent
 
 ### Styles of Leadership
 
-(TPD4 p67; read from page image)
+(TPD4 p67)
 
 | Style | Advantages | Disadvantages | Good for |
 | :--- | :--- | :--- | :--- |
@@ -2599,7 +2601,7 @@ Leaders are **not necessarily born**; the skills can be acquired. **Three essent
 
 ### Roles
 
-> "Role is an important component of social structure that plays an important part in understanding human behavior in organizations." *(TPD4 p68; TPD Reference p30 credits the role section to Gündüz, 2008)*
+> **Role:** "Role is an important component of social structure that plays an important part in understanding human behavior in organizations." *(TPD4 p68; TPD Reference p30 credits the role section to Gündüz, 2008)*
 
 * **Behavioral** (anthropologic-sociologic) perspective: "typically exhibited" behavior.
 * **Expectancy** (psychological) perspective: "expected behavior".
@@ -2846,7 +2848,7 @@ Eleven batsmen do not make a team. Choose skills that complement each other, the
 
 ### Types of Patients
 
-(TPD4 p70-71; figures read from page image)
+(TPD4 p70-71)
 
 | Basis | Types | Detail |
 | :--- | :--- | :--- |
@@ -2999,7 +3001,7 @@ Someone may enjoy the tea and still try the next stall. Liking the tea is satisf
 
 ### Porter's Five Forces
 
-(TPD4 p73-74; Fig. 5.4 read from page image) The forces together determine **long-term profitability** in a sector: prices, investment, market share, profit margins and industry volume.
+(TPD4 p73-74; Fig. 5.4) The forces together determine **long-term profitability** in a sector: prices, investment, market share, profit margins and industry volume.
 
 > **Industry structure (Porter):** "the underlying economic and technical characteristics of an industry."
 
@@ -3112,7 +3114,7 @@ Rivals next door, new shops opening, wholesalers setting rates, buyers bargainin
 
 ### Definition
 
-> "Time management is the ability to plan the time more effectively in order to become more productive." (TPD4 p75)
+> **Time management:** "Time management is the ability to plan the time more effectively in order to become more productive." (TPD4 p75)
 
 "Managed time is always productive, and unmanaged time is often frustrating." (TPD4 p76) Children are unpredictable, so keep a calm mind and concentrate on what can be controlled.
 
@@ -3128,7 +3130,7 @@ Rivals next door, new shops opening, wholesalers setting rates, buyers bargainin
 
 ### Appointments
 
-(TOP p37; read from page image)
+(TOP p37)
 
 * The receptionist guides parents to the best hour and can **justify** the schedule.
 * **Morning** appointments for a young patient: fresh and active.
@@ -3399,7 +3401,7 @@ Consent flowchart with the three exceptions and the persons who may sign.
 
 ### Definitions
 
-*(TOP p13; quoted word for word)*
+(TOP p13)
 
 > **Diagnosis:** "The determination of the nature of the disease."
 
@@ -3415,11 +3417,9 @@ Consent flowchart with the three exceptions and the persons who may sign.
 
 TPD4 calls the diagnosis "an explanation for the patient's symptoms and identification of other significant disease process" (p81).
 
-**Vital statistics, both books:**
+> **Vital statistics:** "It is a systematic approach to collect and compile all the information related to the vital events like birth, death, recognition, social structure, and legislation." (TPD4 p82)
 
-> **TPD4 p82:** "It is a systematic approach to collect and compile all the information related to the vital events like birth, death, recognition, social structure, and legislation."
-
-> **TOP p14:** "a systematic approach to collect and compile in numerical form the information related to vital events. live births, deaths, recognition, social structure and legislation."
+> **Vital statistics:** "a systematic approach to collect and compile in numerical form the information related to vital events. live births, deaths, recognition, social structure and legislation." (TOP p14)
 
 ### Components and the Route to a Diagnosis
 
@@ -3454,7 +3454,7 @@ TPD4 calls the diagnosis "an explanation for the patient's symptoms and identifi
 
 Enter all details **before the appointment**, with the details of the medical practitioner (TPD4 p82).
 
-| Item | Significance in TPD4 (Table 6.1, p82; read from page image) | Added by TOP p14 |
+| Item | Significance in TPD4 (Table 6.1, p82) | Added by TOP p14 |
 | :--- | :--- | :--- |
 | **Date** | Time the patient reported; referred back to at later appointments | Same |
 | **Name** | Rapport, communication, record, medicolegal | Sense of importance and acceptance |
@@ -3523,7 +3523,7 @@ Enter all details **before the appointment**, with the details of the medical pr
 | **Postnatal** | Milestones (crawling, sitting, walking); speech; immunization schedule (TPD4 p83) | Growth and development |
 | **Postnatal, TOP p15** | Breast and bottle feeding time, bottle misuse, type of nipple; habits (duration, frequency, intensity); cooperation; past dental experience; school progress and play with others | Caries, habits, behavior and emotional development |
 
-**Birth problems** (TOP p15; read from page image)
+**Birth problems** (TOP p15)
 
 * **Rh incompatibility:** sensitized maternal antibodies cross the placental barrier and cause **erythroblastosis fetalis**. Teeth show a **"hump"** and characteristic **blue-green discoloration**.
 * **Neonatorum jaundice:** immature RBCs are rapidly destroyed in the spleen; the liver cannot clear the bilirubin; the jaundice is **transient**.
@@ -3837,7 +3837,7 @@ You look at the street, then the outer walls, then the rooms. The child is exami
 
 ### Caries Index: WHO (1987) Criteria
 
-Applied on **each tooth surface** (TOP p16-17, Table 1.2; read from page image)
+Applied on **each tooth surface** (TOP p16-17, Table 1.2)
 
 | Permanent code | Condition or status | Primary code |
 | :--- | :--- | :--- |
@@ -3856,7 +3856,7 @@ Applied on **each tooth surface** (TOP p16-17, Table 1.2; read from page image)
 
 ### Plaque Index (Silness and Loe, 1964)
 
-(TOP p16-17; read from page image)
+(TOP p16-17)
 
 > **Plaque:** "A specific, highly selective entity resulting from a sequential colonization of microorganisms on the surface of the teeth, soft tissues, restorations and appliances." Silness and Loe included materia alba and debris under plaque.
 
@@ -3885,7 +3885,7 @@ Applied on **each tooth surface** (TOP p16-17, Table 1.2; read from page image)
 
 ### Gingival Index (Loe and Silness)
 
-*(TOP p18; read from page image. The book prints 1967; the original paper is usually dated 1963, extra.)*
+*(TOP p18. The book prints 1967; the original paper is usually dated 1963, extra.)*
 
 **Purpose:** severity of gingivitis and its location in **four areas** of a tooth. **Same teeth** as the Plaque Index.
 
@@ -3906,7 +3906,7 @@ Applied on **each tooth surface** (TOP p16-17, Table 1.2; read from page image)
 
 ### Probes
 
-(TOP p18; read from page image)
+(TOP p18)
 
 | Probe | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -4050,7 +4050,7 @@ You taste a few grains to judge the pot. Six index teeth judge the whole mouth.
 
 ### Systematic Approach (Flowchart)
 
-(TOP p24; read from page image)
+(TOP p24)
 
 1. **Collect information:** parental history; prenatal, natal and postnatal history; extraoral and intraoral examination; adjunctive procedures. At this stage a diagnosis from history or a **spot diagnosis** is possible.
 2. **Evaluate and classify** abnormalities, using the characteristics of the disease (etiology, pathogenesis, clinical, radiographic and histopathological features, changes in other tissues). This is the **clinical diagnosis**. Seek additional information if needed.
@@ -4210,7 +4210,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
 
 The **denomination and number of teeth** of mammals are expressed by a formula. Each tooth is an initial letter; the **maxillary** teeth stand above the line and the **mandibular** below. It gives **one side** only, so the total is **doubled** (TPD4 p93).
 
-*(TPD4 Table 7.1, p93; read from page image. Totals are worked out here, extra.)*
+*(TPD4 Table 7.1, p93. Totals are worked out here, extra.)*
 
 | Mammal | I | C | P | M | Total (extra) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -4347,7 +4347,7 @@ A sorter reads the country, then the city, the street and the house. Set, arch, 
 
 ### Zsigmondy-Palmer System
 
-(TPD4 p93-95; Figs 7.1 and 7.2 read from page image)
+(TPD4 p93-95; Figs 7.1 and 7.2)
 
 * The most popular system for much of the 20th century. Also called the **angular, grid or quadrant system**.
 * An **L-shaped mark** shows the quadrant: the **vertical line is the midline**, the **horizontal line the occlusal plane**.
@@ -4394,7 +4394,7 @@ A sorter reads the country, then the city, the street and the house. Set, arch, 
 
 ### Universal System
 
-(TPD4 p96; Figs 7.5 and 7.6 read from page image)
+(TPD4 p96; Figs 7.5 and 7.6)
 
 * Proposed by **Julius Parreidt** (also printed "Perreidt") in 1882, who disliked the repetition of 1-8 in all four quadrants. It did not cover primary teeth and he abandoned it in **2 months** (p93).
 * A **misnomer**: it is used only in the United States.
@@ -4416,7 +4416,7 @@ A sorter reads the country, then the city, the street and the house. Set, arch, 
 
 ### All Systems Side by Side
 
-(TPD4 Figs 7.7 and 7.8, p97-98; read from page image)
+(TPD4 Figs 7.7 and 7.8, p97-98)
 
 | Tooth | FDI | Palmer | Universal |
 | :--- | :--- | :--- | :--- |
@@ -4520,7 +4520,7 @@ Quadrant crosses for the Palmer, FDI and Universal systems, permanent and primar
 
 ### Definitions
 
-*(TPD4 p101; quoted word for word)*
+(TPD4 p101)
 
 > **Radiation:** "A form of energy carried by waves or a stream of particles".
 
@@ -4554,7 +4554,7 @@ Quadrant crosses for the Palmer, FDI and Universal systems, permanent and primar
 
 **Discovery** (TPD4 p100-101): Roentgen, professor of physics at **Wurzburg**, worked with a **Crookes tube** covered with black cardboard in a dark room. A fluorescent plate across the room glowed. He named the unknown ray **X** and imaged his wife Bertha's hand and his shotgun.
 
-(TPD4 p102; read from page image)
+(TPD4 p102)
 
 | Year | Event | Name |
 | :--- | :--- | :--- |
@@ -4645,7 +4645,7 @@ It should also be free from **technical or processing errors** and give sufficie
 
 Exposure forms an invisible **latent image**; chemical processing makes it visible.
 
-**Sizes** (TOP p27; read from page image)
+**Sizes** (TOP p27)
 
 | Film | Use |
 | :--- | :--- |
@@ -4758,7 +4758,7 @@ Electrons are the hammer and the tungsten target is the anvil. The blow gives a 
 
 **Names:** right angle, **long cone**, MacCormack's, Fitzgerald technique. Pioneer: **Dr Gordon Fitzgerald**, "father of modern radiology" (TPD4 p103-104).
 
-> **Principle:** "central ray should be focused perpendicular to long axis of the film with the X-ray film being parallel to long axis of tooth" (TPD4 p103).
+> **Principle:** "central ray should be focused perpendicular to long axis of the film with the X-ray film being parallel to long axis of tooth" (TPD4 p103)
 
 **Purpose:** a true radiographic orientation of teeth and supporting structures (TPD4 p103).
 
@@ -4784,9 +4784,9 @@ Electrons are the hammer and the tungsten target is the anvil. The blow gives a 
 
 **Names:** **short cone**, isometric triangulation technique. Promoted by **Weston Price, 1904** (TPD4 p104). The book also prints "Millers Right angle technique" here; that name belongs to localization in the mandible *(p108; extra)*.
 
-> **Cieszynski's rule of isometry:** "two triangles are equal when they share one complete side and have two equal angles" (TPD4 p104).
+> **Cieszynski's rule of isometry:** "two triangles are equal when they share one complete side and have two equal angles" (TPD4 p104)
 
-> **Principle:** "the film is placed close to the teeth and central ray is directed at right angles to the line bisecting the angle formed by the plane of the film and the long axis of the tooth" (TPD4 p104).
+> **Principle:** "the film is placed close to the teeth and central ray is directed at right angles to the line bisecting the angle formed by the plane of the film and the long axis of the tooth" (TPD4 p104)
 
 * Holders are not needed, but **Renn-Snap** or **Snap-A-Ray** prevent exposure of the patient's hand, film slippage and cone cut.
 * **Head** upright for maxillary teeth; the tooth in the center of the film (TOP p28).
@@ -4808,7 +4808,7 @@ The box on p106 calls this technique "more accurate" and repeats the 20 degree r
 
 Horizontal angulation is **0 degrees** as printed (TPD4 p104); in practice the beam passes through the contacts *(extra)*.
 
-**Vertical angulation in degrees** (TPD4 p104; TOP p28; both read from page images)
+**Vertical angulation in degrees** (TPD4 p104; TOP p28)
 
 | Teeth | TPD4 | TOP |
 | :--- | :--- | :--- |
@@ -4971,7 +4971,7 @@ It needs little skill, as the patient simply bites.
 
 > **Buccal object rule:** "the image of a buccally oriented object appears to move in the opposite direction from a moving X-ray source. And the image of any lingually oriented object appears to move in the same direction as a moving X-ray source." (TPD4 p107)
 
-**Steps** (TPD4 Fig. 8.14, p107; read from page image)
+**Steps** (TPD4 Fig. 8.14, p107)
 
 1. Two radiographs are made of the unerupted tooth.
 2. Sagittal plane perpendicular and ala-tragus line parallel to the floor.
@@ -5080,7 +5080,7 @@ Near poles seem to run backward while far hills seem to travel with you. The buc
 
 ### Radiographic Protocol
 
-When a new patient has no previous radiographs, a **baseline series** may be necessary. The choice is governed by the protocol (TPD4 p108, Table 8.1; read from page image).
+When a new patient has no previous radiographs, a **baseline series** may be necessary. The choice is governed by the protocol (TPD4 p108, Table 8.1).
 
 | Age (years) | Considerations | Radiographs |
 | :--- | :--- | :--- |
@@ -5094,7 +5094,7 @@ When a new patient has no previous radiographs, a **baseline series** may be nec
 
 ### Radiographic Survey
 
-The entire set of films is the **radiographic survey**: 4-, 8-, 12- or 16-film series, individualized by age and caries (TPD4 p108, Table 8.2 and Fig. 8.15; read from page image).
+The entire set of films is the **radiographic survey**: 4-, 8-, 12- or 16-film series, individualized by age and caries (TPD4 p108, Table 8.2 and Fig. 8.15).
 
 | Series | Films |
 | :--- | :--- |
@@ -5282,11 +5282,11 @@ Layouts of the 4-, 8-, 12- and 16-film surveys with the ages at which each is ad
 
 **Cephalometrics:** "It is the study of the dental and skeletal relationships in the head" (TPD4 p111). Used before, during and after treatment. Traced by hand or digitized. TOP says cephalograms are for conventional measurements and **cannot be used** to evaluate craniofacial anomalies (p31). Details in Chapter 31.
 
-**Planes on the TOP tracing** (Fig. 1.7, p31; read from page image): facial, basion-nasion, Frankfort horizontal, anterior nasal spine-Xi, functional occlusal, corpus axis, mandibular (Ricketts), mandibular vertical, facial axis, condylar, sella-articulare, pterygoid root vertical, nasion-sella.
+**Planes on the TOP tracing** (Fig. 1.7, p31): facial, basion-nasion, Frankfort horizontal, anterior nasal spine-Xi, functional occlusal, corpus axis, mandibular (Ricketts), mandibular vertical, facial axis, condylar, sella-articulare, pterygoid root vertical, nasion-sella.
 
 ### Xeroradiography
 
-*(TPD4 p109-110; principle read from page image)*
+(TPD4 p109-110)
 
 * Records X-ray images by the **xerographic copying process**, with **no wet chemicals and no dark room**.
 * **Chester Carlson, 1937.** First dental use (cephalometry, sialography, panoramic): **Pogorzelska-Stronczak**.
@@ -5317,7 +5317,7 @@ Layouts of the 4-, 8-, 12- and 16-film surveys with the ages at which each is ad
 
 A small amount of contrast is injected into the duct of a single gland, then routine projections are taken (TPD4 p110). The dye runs **retrograde** (TOP p32).
 
-**Procedure** (TPD4 p110; read from page image)
+**Procedure** (TPD4 p110)
 
 1. Preoperative radiographs.
 2. Fill the gland with contrast until **discomfort or back pressure** is felt.
@@ -5439,7 +5439,7 @@ Move the camera with the runner and the runner stays sharp while the background 
 
 Rigid rules have been replaced by a philosophy: **as low as reasonably achievable** (TPD4 p111).
 
-> "The concept is one of minimum exposure without specifying a specific dose or level of exposure to radiation that is unacceptable or deemed potentially harmful." (TPD4 p111)
+> **ALARA:** "The concept is one of minimum exposure without specifying a specific dose or level of exposure to radiation that is unacceptable or deemed potentially harmful." (TPD4 p111)
 
 ### Protection of the Patient
 
@@ -5712,7 +5712,7 @@ A child who has seen the camera, touched it and watched a friend pose will smile
 
 ### Definitions
 
-*(TPD4 p117; quoted word for word)*
+(TPD4 p117)
 
 > **Brightness:** "Digital equivalent to density or overall degree of image darkening".
 
@@ -5728,7 +5728,7 @@ A child who has seen the camera, touched it and watched a friend pose will smile
 
 ### Principle
 
-(TPD4 Flowchart 9.1, p118; read from page image)
+(TPD4 Flowchart 9.1, p118)
 
 **Direct imaging (CCD, charge-coupled device)**
 
@@ -5748,7 +5748,7 @@ A child who has seen the camera, touched it and watched a friend pose will smile
 
 ### Intraoral Receptors Compared
 
-(TPD4 Table 9.1, p117; read from page image)
+(TPD4 Table 9.1, p117)
 
 | Feature | Film | CCD | PSP |
 | :--- | :--- | :--- | :--- |
@@ -5899,7 +5899,7 @@ Flow of direct (CCD) and indirect (PSP) digital imaging from X-ray to screen.
 
 ### Components
 
-(TPD4 Table 9.2, p119; read from page image)
+(TPD4 Table 9.2, p119)
 
 | Component | Details |
 | :--- | :--- |
@@ -6098,7 +6098,7 @@ The camera, the wire, the screen and the printer each do one job. RVG has the sa
 
 ### Cone-Beam CT
 
-> **CBCT:** "an imaging technique consisting of X-ray CT where the X-rays are divergent, forming a cone" (TPD4 p121).
+> **CBCT:** "an imaging technique consisting of X-ray CT where the X-rays are divergent, forming a cone" (TPD4 p121)
 
 **Pioneers:** Attilio Tacconi, Piero Mozzo, Daniele Godi, Giordano Ronca (TPD4 p121).
 
@@ -6222,6 +6222,8 @@ CT fan beam giving slices beside CBCT cone beam giving a volume.
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p141) asks for gross motor, fine motor, and social and emotional milestones from birth to 4 years, and for the red flags. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Explain the gross motor and fine motor milestones in a child from birth to 4 years.
@@ -6239,10 +6241,6 @@ CT fan beam giving slices beside CBCT cone beam giving a volume.
 3. Age of walking without support
 4. Goal of gross motor development
 5. Fencer posture.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p141) asks for gross motor, fine motor, and social and emotional milestones from birth to 4 years, and for the red flags.*
 
 ### Meaning, Laws and Types of Milestones
 
@@ -7140,6 +7138,8 @@ The girl sprints first over a smaller hill; the boy starts later and climbs a hi
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p147) asks: define growth and development; the cartilaginous theory with experiments; the functional matrix concept; cybernetics; the growth principle of the mandible. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Define growth and development. Describe the principles of bone growth and Enlow's principles.
@@ -7157,33 +7157,35 @@ The girl sprints first over a smaller hill; the boy starts later and climbs a hi
 3. Theory versus hypothesis
 4. Interstitial growth.
 
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p147) asks: define growth and development; the cartilaginous theory with experiments; the functional matrix concept; cybernetics; the growth principle of the mandible.*
-
 ### Definitions of Growth
 
 > **Growth:** "It is a dynamic process with stable pattern of changes resulting in the increase in physical change of mass during the course of development." (TPD4 Reference, p142)
 
-| Author | Definition, word for word (TPD4 p142) |
-| :--- | :--- |
-| **Stewart (1982)** | "Defined as developmental increase in mass" |
-| **Proffit (1986)** | "Growth refers to increase in size or number" |
-| **Moyers (1988)** (printed "Moyer") | "Changes in amount of living substance" |
-| **Moyers** (printed "Moyer") | "Quantitative aspect of biologic development per unit time" |
-| **Moss** | "Change in any morphological parameter which is measurable" |
-| **Todd (1931)** | "Growth refers to increase in size" |
-| **JS Huxley** | "Self-multiplication of living substance" |
+> **Growth (Stewart, 1982):** "Defined as developmental increase in mass" (TPD4 p142)
+>
+> **Growth (Proffit, 1986):** "Growth refers to increase in size or number" (TPD4 p142)
+>
+> **Growth (Moyers, 1988):** "Changes in amount of living substance" (name printed "Moyer") (TPD4 p142)
+>
+> **Growth (Moyers):** "Quantitative aspect of biologic development per unit time" (name printed "Moyer") (TPD4 p142)
+>
+> **Growth (Moss):** "Change in any morphological parameter which is measurable" (TPD4 p142)
+>
+> **Growth (Todd, 1931):** "Growth refers to increase in size" (TPD4 p142)
+>
+> **Growth (JS Huxley):** "Self-multiplication of living substance" (TPD4 p142)
 
 **TOP Reference wording** (TOP p43)
 
-| Author | Definition, word for word |
-| :--- | :--- |
-| **Stewart (1982)** | "Growth may be defined as a developmental increase in mass, in other words it is a process that leads to an increase in the physical size of cells, tissues, organs or organisms as a whole" |
-| **Proffit (1986)** | "Growth refers to an increase in size or number" |
-| **Moyers (1988)** | "Growth may be defined as the normal changes in the amount of a living substance" |
-| **Stedman (1990)** | "Growth is an increase in the size of a living being or any of its parts, occurring in the process of development" |
-| **Pinkham (1994)** | "Growth signifies an increase, expansion or extension of any given tissue" |
+> **Growth (Stewart, 1982):** "Growth may be defined as a developmental increase in mass, in other words it is a process that leads to an increase in the physical size of cells, tissues, organs or organisms as a whole" (TOP p43)
+>
+> **Growth (Proffit, 1986):** "Growth refers to an increase in size or number" (TOP p43)
+>
+> **Growth (Moyers, 1988):** "Growth may be defined as the normal changes in the amount of a living substance" (TOP p43)
+>
+> **Growth (Stedman, 1990):** "Growth is an increase in the size of a living being or any of its parts, occurring in the process of development" (TOP p43)
+>
+> **Growth (Pinkham, 1994):** "Growth signifies an increase, expansion or extension of any given tissue" (TOP p43)
 
 Growth is **not a random process**; it is dynamic, has a stable pattern and can be predicted with reasonable certainty (TOP p43).
 
@@ -7195,27 +7197,33 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
 
 ### Definitions of Development
 
-| Author | Definition, word for word (TPD4 Reference, p142-143) |
-| :--- | :--- |
-| **Todd (1931)** | "Increase in complexity" |
-| **Todd (1931)** | "Progress toward maturity" |
-| **Moyers (1988)** | "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." |
-| **Pinkham (1994)** | "Development addresses the progressive development of a tissue" |
-| **Enlow** | "A maturational process involving progressive differentiation at the cellular and tissue levels." |
+> **Development (Todd, 1931):** "Increase in complexity" (TPD4 p142)
+>
+> **Development (Todd, 1931):** "Progress toward maturity" (TPD4 p142)
+>
+> **Development (Moyers, 1988):** "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." (TPD4 p142)
+>
+> **Development (Pinkham, 1994):** "Development addresses the progressive development of a tissue" (TPD4 p142)
+>
+> **Development (Enlow):** "A maturational process involving progressive differentiation at the cellular and tissue levels." (TPD4 p143)
 
 **TOP Reference wording** (TOP p43-44)
 
-| Author | Definition, word for word |
-| :--- | :--- |
-| **Todd (1931)** | "Development is an increase in complexity" |
-| **Lowrey (1951)** | "Development is used to indicate an increase in the skill and complexity of functions" |
-| **Proffit (1986)** | "Development is in complexity" *(as printed)* |
-| **Vaughan (1987)** (printed "Vaugham") | "Development embraces other aspects of differentiation of form, but principally involves changes of function, including those largely shaped by interaction with the structural, emotional or social environment" |
-| **Moyers (1988)** | "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death" |
-| **Stedman (1990)** | "The act or process of natural progression from a previous, lower or embryonic stage to a later, more-complex, or adult stage" |
-| **Pinkham (1994)** | "Development addresses the progressive evolution of a tissue" |
+> **Development (Todd, 1931):** "Development is an increase in complexity" (TOP p43)
+>
+> **Development (Lowrey, 1951):** "Development is used to indicate an increase in the skill and complexity of functions" (TOP p43)
+>
+> **Development (Proffit, 1986):** "Development is in complexity" (as printed) (TOP p43)
+>
+> **Development (Vaughan, 1987):** "Development embraces other aspects of differentiation of form, but principally involves changes of function, including those largely shaped by interaction with the structural, emotional or social environment" (name printed "Vaugham") (TOP p43)
+>
+> **Development (Moyers, 1988):** "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death" (TOP p43)
+>
+> **Development (Stedman, 1990):** "The act or process of natural progression from a previous, lower or embryonic stage to a later, more-complex, or adult stage" (TOP p43)
+>
+> **Development (Pinkham, 1994):** "Development addresses the progressive evolution of a tissue" (TOP p44)
 
-> **Summary definition:** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." (TOP p44)
+> **Development (summary):** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." (TOP p44)
 
 **Pinkham differs between the books:** "progressive development of a tissue" in TPD4, "progressive **evolution** of a tissue" in TOP.
 
@@ -7223,12 +7231,13 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
 
 ### Theory, Concept, Hypothesis, Principle
 
-| Term | Meaning, word for word | Source |
-| :--- | :--- | :--- |
-| **Theory** | "A set of ideas formulated to explain something—an opinion; a supposition" | TPD4 Reference, p143 |
-| **Concept** | "An idea; a general notion." | TPD4 p143 |
-| **Hypothesis** | "A supposition put forward as a basis for reasoning or investigation." | TPD4 p143 |
-| **Principle** | "General truth used as a basis of action." | TPD4 p143 |
+> **Theory:** "A set of ideas formulated to explain something—an opinion; a supposition" (TPD4 p143)
+>
+> **Concept:** "An idea; a general notion." (TPD4 p143)
+>
+> **Hypothesis:** "A supposition put forward as a basis for reasoning or investigation." (TPD4 p143)
+>
+> **Principle:** "General truth used as a basis of action." (TPD4 p143)
 
 ### Principles of Bone Growth
 
@@ -7505,7 +7514,7 @@ The blueprint, the engine at the front, or the people at the doors: each theory 
 
 ### Statement of the Hypothesis
 
-> "The functional matrix hypothesis (FMH) claims that the origin, form, position, growth, and maintenance of all skeletal tissues and organs are always secondary, compensatory, and necessary response to chronologically and morphologically prior events or processes that occur in specifically related nonskeletal tissues, organs, or functioning spaces." (TPD4 Reference, p144)
+> **Functional matrix hypothesis (FMH):** "The functional matrix hypothesis (FMH) claims that the origin, form, position, growth, and maintenance of all skeletal tissues and organs are always secondary, compensatory, and necessary response to chronologically and morphologically prior events or processes that occur in specifically related nonskeletal tissues, organs, or functioning spaces." (TPD4 Reference, p144)
 
 * **Melvin Moss, 1962**, built it on the **functional cranial component** of Van der Klaauw (printed "Van Der Klaaus").
 * Control for growth is **not in cartilage or bone** but in adjacent **soft tissues**: neither the nasal septum nor the mandibular condyle is a determinant of growth.
@@ -7849,6 +7858,8 @@ Van Limborgh's scheme: genome and environment leading to five factors acting on 
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p158) asks for the prenatal growth of the face, the postnatal growth of maxilla and of mandible, and the development of the palate. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Describe the periods of prenatal growth with the main events of each.
@@ -7867,10 +7878,6 @@ Van Limborgh's scheme: genome and environment leading to five factors acting on 
 3. Prechordal plate
 4. Quickening
 5. Vernix caseosa.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p158) asks for the prenatal growth of the face, the postnatal growth of maxilla and of mandible, and the development of the palate.*
 
 ### Periods and Definitions
 
@@ -8927,6 +8934,8 @@ The baby arrives with a few programs already running: suck, swallow, cry, gag. T
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks: "Explain the factors affecting growth." All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Explain the factors affecting growth and development.
@@ -8944,10 +8953,6 @@ The baby arrives with a few programs already running: suck, swallow, cry, gag. T
 2. Growth factors
 3. Effect of raised intracranial pressure
 4. Somatomedin.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks: "Explain the factors affecting growth."*
 
 ### Overview and Genetic Factors
 
@@ -9112,6 +9117,8 @@ The seed sets how tall the plant can be. Soil, water and season decide how close
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks for the cephalocaudal gradient and Scammon's curve. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Describe Scammon's curves of growth and their significance.
@@ -9128,10 +9135,6 @@ The seed sets how tall the plant can be. Soil, water and season decide how close
 2. Neural curve
 3. Split growth
 4. Height at 1 year.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks for the cephalocaudal gradient and Scammon's curve.*
 
 ### Pattern
 
@@ -9288,6 +9291,8 @@ Graph of percent of adult size against age with general, neural, genital and lym
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks: "What are growth spurts. Explain adolescent spurts?" All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. What are growth spurts? Explain the adolescent spurt and its clinical applications.
@@ -9304,10 +9309,6 @@ Graph of percent of adult size against age with general, neural, genital and lym
 2. Type B trend
 3. Peak height velocity
 4. Fat spurt.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks: "What are growth spurts. Explain adolescent spurts?"*
 
 ### Definition, Cause and Timing
 
@@ -9569,6 +9570,8 @@ Following one child is a film. Photographing many children once is an album: qui
 
 ### Likely questions
 
+TOP's self-assessment (TOP Reference, p90) asks the first of these. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. What are the different growth assessment parameters?
@@ -9586,10 +9589,6 @@ Following one child is a film. Photographing many children once is an album: qui
 2. Chronologic age
 3. Krogman's ages
 4. Basal metabolic rate and growth.
-
-### Definitions
-
-*TOP's self-assessment (TOP Reference, p90) asks the first of these.*
 
 ### Why Assess, and the Types of Age
 
@@ -9727,6 +9726,8 @@ Two cars of the same year may have run very different distances. The birthday is
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks for a note on hand-wrist radiographs. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Describe the assessment of skeletal age with hand-wrist radiographs.
@@ -9744,10 +9745,6 @@ Two cars of the same year may have run very different distances. The birthday is
 2. RUS score
 3. Greulich and Pyle atlas
 4. Why the left hand.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks for a note on hand-wrist radiographs.*
 
 ### Principle and Advantages
 
@@ -9889,6 +9886,8 @@ The sesamoid is green: the spurt starts. Capping is full speed. Fusion is red.
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks for dental age and Nolla's classification; TOP's self-assessment (TOP Reference, p90) asks: "What is dental age? How will you assess it?" All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Define dental age and explain the methods to evaluate it.
@@ -9905,10 +9904,6 @@ The sesamoid is green: the spurt starts. Capping is full speed. Fusion is red.
 2. Drawbacks of eruption charts
 3. Demirjian stage D
 4. Atlas approach.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks for dental age and Nolla's classification; TOP's self-assessment (TOP Reference, p90) asks: "What is dental age? How will you assess it?"*
 
 ### Definition and Eruption Method
 
@@ -10101,6 +10096,8 @@ Molar development in Demirjian's stages A to H, with the crown and root landmark
 
 ### Likely questions
 
+The chapter's own questionnaire (TPD4 Reference, p174) asks: "Explain mandibular growth forecasting." All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Explain growth prediction in the cranial base, mandible and maxilla.
@@ -10117,10 +10114,6 @@ Molar development in Demirjian's stages A to H, with the crown and root landmark
 2. Corpus axis
 3. Ba-N line
 4. Interincisal angle.
-
-### Definitions
-
-*The chapter's own questionnaire (TPD4 Reference, p174) asks: "Explain mandibular growth forecasting."*
 
 ### Computerized Growth Forecasting
 
@@ -10260,8 +10253,9 @@ It uses averages, helps you plan, and can still be wrong for your street.
 
 ### Definitions and Terms
 
-* **Dentition:** "Dentition means a set of teeth" (TOP Reference, p92).
-* **Teeth in the dental arch:** "used to designate the natural teeth in position in their alveoli" (TOP p92).
+> **Dentition:** "Dentition means a set of teeth" (TOP Reference, p92)
+
+> **Teeth in the dental arch:** "used to designate the natural teeth in position in their alveoli" (TOP p92)
 
 | Basis | Term | Meaning | Example given | Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -10465,13 +10459,15 @@ Row of teeth showing Nolla's ten stages with stage 6 (crown completed) and stage
 
 ### Definitions
 
-| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Word meaning** | "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." | TPD4 Reference, p177 |
-| **Maury Massler and Schour (1941)** | "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." | TPD4 p177 |
-| **Osborne** | "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." | TPD4 p177 |
-| **James K Avery** | "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." | TPD4 p177 |
-| **TOP** | "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." | TOP Reference, p98 |
+> **Word meaning:** "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." (TPD4 p177)
+>
+> **Eruption (Maury Massler and Schour, 1941):** "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." (TPD4 p177)
+>
+> **Eruption (Osborne):** "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." (TPD4 p177)
+>
+> **Eruption (James K Avery):** "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." (TPD4 p177)
+>
+> **Eruption (TOP):** "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." (TOP p98)
 
 * **Emergence** through the gingiva is the first clinical sign of eruption.
 * Eruption is only part of physiologic tooth movement: teeth also move to hold their place in the growing jaws and to compensate for masticatory wear (TPD4 p177).
@@ -10849,7 +10845,8 @@ Three crypts comparing follicle kept, follicle removed and replica with follicle
 
 ### Definition and Need for Two Dentitions
 
-* **Shedding (TPD4):** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD4 Reference, p180; the same wording in TOP Reference, p101)*
+> **Shedding:** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD4 Reference, p180; the same wording in TOP Reference, p101)*
+
 * **Two generations:** deciduous, then permanent. Infant jaws are small and carry limited teeth; teeth cannot grow once formed, so a second set of **larger and more numerous** teeth is needed for adult jaws (TPD4 p180).
 
 ### Pattern of Shedding
@@ -10990,7 +10987,9 @@ The new tenant pushes at the door and the old walls are taken down in stages, wi
 
 ### Definition and Sources of Data
 
-* **Chronology (TOP):** Chronos, time; logos, study. "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." (TOP Reference, p97)
+> **Chronology:** "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." (TOP p97)
+
+* **Chronology, the word:** Chronos, time; logos, study (TOP p97).
 * **Stages of development:** growth, calcification, eruption, attrition, resorption and exfoliation (TOP p97).
 * **Original data:** Logan and Kronfeld, 1933. Later reviews: Massler and Schour 1941; Moorrees, Fanning and Hunt 1963; Kraus and Jordan 1965; Nystrom 1977 (TOP p97).
 * The regular sequence suggests **genetic control**, but nutrition, hormones and disease affect it. Disturbed sequence or age contributes to **malocclusion** (TPD4 Reference, p183).
@@ -11409,7 +11408,8 @@ The teeth keep a record of growth that illness and poor diet disturb less than h
 
 ### Definition and Onset
 
-* **Teething (TOP):** "Teething is a term limited by common usage to eruption of primary dentition." (TOP Reference, p100)
+> **Teething:** "Teething is a term limited by common usage to eruption of primary dentition." (TOP Reference, p100)
+
 * Primary eruption usually begins in the **fifth or sixth month** (TOP p100).
 * The first tooth is a developmental landmark that parents await eagerly. In most cases it causes no distress; sometimes there is minor local irritation, enough to disturb sleep (TOP p100; TPD4 Reference, p188).
 * The enigma of teething is partly historical, and many myths persist in child health (TPD4 p188).
@@ -12020,10 +12020,13 @@ A guest who comes a few months early is still the right guest. Send them away on
 
 ### Definitions
 
-* **Occlusion:** from the Latin *occlusio* *(TPD4 prints "occluso")*, "the relationship between all the components of the masticatory system in normal function, dysfunction and parafunction." *(TOP Reference, p113; TPD4 Reference, p197, prints "masticator system")*
-* **Ideal occlusion (TOP):** "the perfect interdigitation at the upper and lower teeth, which is a result of developmental process consisting of the main three events, jaw growth, tooth formation and eruption." (TOP p113)
-* **Gum pads (TPD4):** "The alveolar process at the time of birth is called the gum pads" (TPD4 p197).
-* **Predentate period (TOP):** "the period from birth to the eruption of the first deciduous teeth in the oral cavity" (TOP p113).
+> **Occlusion:** from the Latin *occlusio* *(TPD4 prints "occluso")*, "the relationship between all the components of the masticatory system in normal function, dysfunction and parafunction." *(TOP Reference, p113; TPD4 Reference, p197, prints "masticator system")*
+
+> **Ideal occlusion:** "the perfect interdigitation at the upper and lower teeth, which is a result of developmental process consisting of the main three events, jaw growth, tooth formation and eruption." (TOP p113)
+
+> **Gum pads:** "The alveolar process at the time of birth is called the gum pads" (TPD4 p197)
+
+> **Predentate period:** "the period from birth to the eruption of the first deciduous teeth in the oral cavity" (TOP p113)
 
 Development of occlusion is conditioned by **genes and environment**, with much individual variation (TPD4 p197). Failure in one part may cause an anomaly or be compensated by another. Occlusion goes on changing through life, so it is **dynamic rather than static** (TOP p113).
 
@@ -12342,7 +12345,7 @@ The gaps between small teeth are like spare chairs set out before larger guests 
 
 ### Definition and Types
 
-**Terminal plane:** "The mesiodistal relation between the distal surfaces of maxillary and mandibular second deciduous molars is called terminal plane." (TPD4 Reference, p199)
+> **Terminal plane:** "The mesiodistal relation between the distal surfaces of maxillary and mandibular second deciduous molars is called terminal plane." (TPD4 Reference, p199)
 
 The distal surface of the second primary molar **guides the first permanent molar** into the arch (TOP Reference, p117). The lower second molar is somewhat wider mesiodistally, which typically gives a flush plane at the end of the primary dentition (TOP p117).
 
@@ -12503,7 +12506,8 @@ Three pairs of second primary molars showing flush, mesial step and distal step 
 
 ### Definitions and Phases
 
-* **Mixed dentition:** "The period during which both the primary and permanent teeth are present in the mouth together is known as mixed dentition." (TPD4 Reference, p201)
+> **Mixed dentition:** "The period during which both the primary and permanent teeth are present in the mouth together is known as mixed dentition." (TPD4 Reference, p201)
+
 * **Successional teeth** replace deciduous teeth; **accessional teeth** erupt behind the primary teeth (TPD4 p201; TOP Reference, p118).
 
 | Phase | Events | Source |
@@ -12669,10 +12673,13 @@ One side of the arch with C, D, E above 3, 4, 5 showing the leeway space, and th
 
 ### Definitions
 
-* **Anomaly (TOP):** "marked deviation from normal" (TOP Reference, p124).
-* **Self-correcting anomalies (TPD4):** "Anomalies, which arise in the child, develop dentition during the period of transition from predentate period to permanent dentition period and get corrected on their own without any dental treatment" *(TPD4 Reference, p208; "develop dentition" is a misprint for "developing dentition")*.
-* **Self-correcting anomalies (TOP):** "the anomalies which arise in the child's developing dentition during the period of transition from that of gum pads stage to the onset of permanent period and get corrected on their own without any dental treatment" (TOP p124).
-* **Ugly duckling stage (TOP):** "The transitional mal-alignment during the exchange period of the upper anterior teeth" (TOP p123).
+> **Anomaly:** "marked deviation from normal" (TOP Reference, p124)
+
+> **Self-correcting anomalies:** "Anomalies, which arise in the child, develop dentition during the period of transition from predentate period to permanent dentition period and get corrected on their own without any dental treatment" *(TPD4 Reference, p208; "develop dentition" is a misprint for "developing dentition")*
+
+> **Self-correcting anomalies:** "the anomalies which arise in the child's developing dentition during the period of transition from that of gum pads stage to the onset of permanent period and get corrected on their own without any dental treatment" (TOP p124)
+
+> **Ugly duckling stage:** "The transitional mal-alignment during the exchange period of the upper anterior teeth" (TOP p123)
 
 ### Ugly Duckling Stage: Mechanism
 
@@ -12941,6 +12948,8 @@ A pilot ticks six boxes; if one fails, the flight is not ready, however good the
 
 ### Likely questions
 
+TPD4 gives no questionnaire for this chapter. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Describe the morphology of the primary anterior teeth.
@@ -12957,9 +12966,9 @@ A pilot ticks six boxes; if one fails, the flight is not ready, however good the
 2. Longer incisal edge of the upper canine
 3. Root of the lower lateral incisor.
 
-### Definitions
+### Why Learn It?
 
-TPD4 gives no questionnaire for this chapter. Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175; the line is dropped in TPD4)*. The measurements are printed on the figures (section 5).
+Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175; the line is dropped in TPD4)*. The measurements are printed on the figures.
 
 ### Maxillary Incisors
 
@@ -13280,8 +13289,9 @@ Disturbances of eruption age, size, shape, number and position are **more common
 
 ### Hypodontia
 
-* **Definition:** "The developmental absence of multiple teeth usually in association with systemic manifestations (Stewart 1982)." (TOP Reference, p104)
-* **Extra:** many books keep hypodontia for one to a few missing teeth and call the absence of many teeth oligodontia.
+> **Hypodontia:** "The developmental absence of multiple teeth usually in association with systemic manifestations (Stewart 1982)." (TOP Reference, p104)
+
+**Extra:** many books keep hypodontia for one to a few missing teeth and call the absence of many teeth oligodontia.
 
 **Etiology** (TOP p104)
 
@@ -13298,7 +13308,7 @@ Disturbances of eruption age, size, shape, number and position are **more common
 
 ### Hyperdontia
 
-* **Definition:** "An excess number of teeth when compared to the normal dental formula." (TOP Reference, p104)
+> **Hyperdontia:** "An excess number of teeth when compared to the normal dental formula." (TOP Reference, p104)
 
 **Etiology** (TOP p104)
 
@@ -13406,13 +13416,19 @@ Too few buns, too many, too small or too big: the recipe is normal, but the coun
 
 (TOP Reference, p106-109)
 
-* **Gemination:** "Gemination can be defined as counting the bifid crown as one tooth, the normal no. of teeth are present and the anomalous tooth has probably only one root canal. (Levitas 1965)"
-* **Fusion:** "Fusion can be defined as an incomplete attempt of two tooth buds to fuse into one."
-* **Concrescence:** "A form of fusion which occurs after root formation, has been completed."
-* **Dens evaginatus:** "A tubercle or protuberance from the involved surface of the affected tooth."
-* **Talon cusp:** "The talons cusp is an uncommon dental anomaly referring to an accessory cusp like structure projecting from the cingulum area or cementoenamel junction of the maxillary or mandibular anterior teeth."
-* **Taurodontism:** "Taurodontism is the enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots. Neville 1994."
-* **Dilaceration:** "Abnormal angulation or bend in the root or less frequently the crown of a tooth."
+> **Gemination:** "Gemination can be defined as counting the bifid crown as one tooth, the normal no. of teeth are present and the anomalous tooth has probably only one root canal. (Levitas 1965)"
+
+> **Fusion:** "Fusion can be defined as an incomplete attempt of two tooth buds to fuse into one."
+
+> **Concrescence:** "A form of fusion which occurs after root formation, has been completed."
+
+> **Dens evaginatus:** "A tubercle or protuberance from the involved surface of the affected tooth."
+
+> **Talon cusp:** "The talons cusp is an uncommon dental anomaly referring to an accessory cusp like structure projecting from the cingulum area or cementoenamel junction of the maxillary or mandibular anterior teeth."
+
+> **Taurodontism:** "Taurodontism is the enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots. Neville 1994."
+
+> **Dilaceration:** "Abnormal angulation or bend in the root or less frequently the crown of a tooth."
 
 ### Joined Teeth
 
@@ -13544,9 +13560,11 @@ Gemination, fusion and concrescence with their pulps, and outlines of talon cusp
 
 (TOP Reference, p109-112)
 
-* **Amelogenesis imperfecta:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
-* **Dentinogenesis imperfecta:** "Dentinogenesis imperfecta is a hereditary developmental disturbance of the dentin that may be seen alone or in conjunction with the systemic hereditary disorder of the bone, osteogenesis imperfecta."
-* **Regional odontodysplasia (ghost teeth):** "Regional odontodysplasia is a localized disorder of the tissues of dental origin resulting in characteristically bizarre clinical and radiographic appearances."
+> **Amelogenesis imperfecta:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
+
+> **Dentinogenesis imperfecta:** "Dentinogenesis imperfecta is a hereditary developmental disturbance of the dentin that may be seen alone or in conjunction with the systemic hereditary disorder of the bone, osteogenesis imperfecta."
+
+> **Regional odontodysplasia (ghost teeth):** "Regional odontodysplasia is a localized disorder of the tissues of dental origin resulting in characteristically bizarre clinical and radiographic appearances."
 
 ### Amelogenesis Imperfecta: Etiology and Classification
 
@@ -13726,7 +13744,7 @@ Tooth sections: normal, three forms of amelogenesis imperfecta, and dentinogenes
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Psychology (TPD4):** "Is the science dealing with human mature function and phenomenon of his soul in the main." (TPD4 Reference, p217)
 
 > **Psychology (TOP):** "is the science dealing with human nature, function and phenomenon of his soul in the main." (TOP Reference, p128)
@@ -13741,7 +13759,7 @@ Tooth sections: normal, three forms of amelogenesis imperfecta, and dentinogenes
 
 > **Behaviour management (Wright, 1975):** "The means by which dental health team effectively and efficiently performs treatment for a child and simultaneously instills a positive dental attitude in the child." It "can also be considered as an attempt to alter the child's behaviour and emotion in a beneficial manner according to the laws of society." (TOP Reference, p128)
 
-[NOTE] The two books differ by one word in each definition ("mature" vs "nature"; "through" vs "between"). Both are quoted as printed.
+The two books differ by one word in each definition ("mature" vs "nature"; "through" vs "between"). Both are quoted as printed.
 
 ### Why Study Child Psychology (TPD4 Reference, p217)
 * Provides background about children's behavior and psychological growth under a variety of environmental conditions; psychological scales for appraising developmental status; norms of growth for comparison; understanding of learning, motivation, maturation and socialization; general principles to evaluate new trends and fads in child care; practical suggestions for guiding psychological growth.
@@ -13794,7 +13812,7 @@ No one theory accounts for the intricate matrix of psychology, but integrated to
 
 **TOP version (p129):** I. Psychodynamic theories - psychosexual (Freud), psychosocial (Eric Erickson), cognitive (Piaget); II. **Behavioural theories** - hierarchy of needs (Maslow), social learning (Bandura), classical conditioning (Pavlov), operant conditioning (Skinner). TOP also describes **Mahler's theory (1933)** of object relations (p132).
 
-[NOTE] **Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231).
+**Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231).
 
 ### Approaches (Perspectives) in Psychology
 
@@ -13896,15 +13914,15 @@ A road map, a metro map and a tourist map all show the same city but help with d
 ### Key Terms (TPD4 Reference, p219-220)
 > **Free association:** "the person should say everything that comes to his mind regardless of how trivial and embarrassing it might be." (TPD4 Reference, p219)
 
-> **Phi neuron** - concerned with condition of emotion; **Psi neuron** - concerned with storage of emotion. "When the emotions reach a certain level, a discharge is sparked off and this overdisplay of emotions is called **archaic discharge**." (TPD4 Reference, p219)
+> **Archaic discharge:** "When the emotions reach a certain level, a discharge is sparked off and this overdisplay of emotions is called archaic discharge." (phi neuron: concerned with condition of emotion; psi neuron: concerned with storage of emotion) (TPD4 Reference, p219)
 
-> **ID (TPD4):** "It is the most primitive part of a personality. It is the basic structure of personality, which serves as a reservoir of instincts. It is present at birth as impulse and strives for immediate pleasure and gratification." (TPD4 Reference, p220)
+> **Id:** "It is the most primitive part of a personality. It is the basic structure of personality, which serves as a reservoir of instincts. It is present at birth as impulse and strives for immediate pleasure and gratification." (TPD4 Reference, p220)
 
 > **Superego (TPD4):** "That part of personality that is internalized representation of the values and morals of society as taught to the child by parents and others. It is essentially an individual conscience, and it judges whether the action is right or wrong." (TPD4 Reference, p220)
 
 > **Ego (TPD4):** "It is the part of self, that is, concerned with overall functioning and organization of personality through its capacity to test reality and utilization of ego-defense mechanism and other functions like memory, language, and creativity." (TPD4 Reference, p220)
 
-> **Anxiety (TOP, Freud):** "The expression of discomfort as a result of conflict between the three components of the psychic structure is defined as anxiety." (TOP Reference, p129)
+> **Anxiety (Freud):** "The expression of discomfort as a result of conflict between the three components of the psychic structure is defined as anxiety." (TOP Reference, p129)
 
 ### About the Theory (TPD4 Reference, p219; TOP Reference, p129)
 * Given in **1905** by **Sigmund Freud**, "father of modern day psychiatry". [NOTE - extra: TPD4 prints "an Australian physician"; Freud was Austrian.]
@@ -13961,11 +13979,11 @@ Freud outlined **five stages** of sexual development (TPD4 also describes a tran
 * **Oedipus complex:** named after the young man in a Greek myth who killed his father and married his mother unaware of their identities (TPD4 p221). TOP: young boys are attached to the mother and consider the father their enemy, so they imitate the father to get the mother's affection; Oedipus, King of Thebes (TOP p129).
 * **Electra complex:** TPD4 - after Agamemnon's daughter, who arranged for her mother to be murdered; the girl notices she lacks her father's organs, experiences **penis envy**, resents her mother, yet identifies with her (TPD4 p221). TOP - Electra helped her brother slay the lover of their father Agamemnon (TOP p129).
 
-[NOTE] The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother.
+The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother.
 
 ### TOP Table 4.1: Freud's Stages of Development
 
-(TOP Reference, p130-131; read from page images)
+(TOP Reference, p130-131)
 
 | Row | Birth | Oral stage | Anal stage |
 | :--- | :--- | :--- | :--- |
@@ -13981,7 +13999,7 @@ Freud outlined **five stages** of sexual development (TPD4 also describes a tran
 | Objectives | Similar to anal stage | Realizes sexual qualities without embarrassment; regulation of drive impulse | Further development of personality; consolidation of sex roles; maturation of ego, mastery over skills | Matures the personality; separation from dependence on parents; acceptance of adult role |
 | Pathology | Loss of urethra control gives shame; competitiveness; ambition | Unresolved - balance between male and female roles does not develop | Lack of or excessive inner control - pathological trait; lack gives immature behaviour, fewer skills | Unresolved traits of previous phases in modified form |
 
-[NOTE] **Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131).
+**Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131).
 
 ### Summary: Assumptions, Applications, Strengths and Limitations
 
@@ -14156,7 +14174,7 @@ Freud's iceberg: conscious, preconscious and unconscious levels at the water lin
 | 7. Generativity vs Stagnation | Middle adulthood | Contribution to continuity of life | Trivialization of one's activities |
 | 8. Ego integrity vs Despair | Late adulthood | Unity in life's accomplishments | Regret over lost opportunities |
 
-### TOP Table 4.4: Erickson's and Freud's Stages Compared (TOP Reference, p135; read from page image)
+### TOP Table 4.4: Erickson's and Freud's Stages Compared (TOP Reference, p135)
 | Age | Erickson's stage | Freud's stage |
 | :--- | :--- | :--- |
 | 0-1 | Basic trust versus mistrust - infant forms the first trusting relationship with the caregiver | Oral |
@@ -14168,7 +14186,7 @@ Freud's iceberg: conscious, preconscious and unconscious levels at the water lin
 | 26-50 | Generativity versus stagnation - rears children or performs creative act, failing which stagnation | - |
 | 50+ | Ego integrity versus despair - integrates earlier stages, sense of integrity | - |
 
-[NOTE] **Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation".
+**Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation".
 
 ### Freud versus Erikson
 
@@ -14254,27 +14272,33 @@ Each level of a game has one boss to beat before the next level opens. Erikson's
 
 ### Definitions
 
-### About the Theory (TPD4 Reference, p225)
-* **Jean Piaget**, world's leading theorist in cognitive development, proposed this theory in **1952**; leading figure of the **Geneva school** since the early 1920s; over **25 books** and **160 articles**.
-* Derived from **asking questions to children** - less interested in correct answers than in how the child arrived at them; development proceeds from an **egocentric** position through predictable expansion of learned experience.
-* TOP: according to Piaget, the environment does not shape child behaviour but the child and adult **actively seek to understand** the environment; adaptation has 3 functional variants (TOP p133).
-
-### Definitions (quote word for word)
+### Definitions
 > **Genetic epistemology:** "the study of acquisition, modification, and growth of abstract ideas on the basis of inherited substrate an intelligent functioning that makes growth possible." (TPD4 Reference, p225)
 
 > **Operation:** "An action, which the child performs mentally and which has the added property of being reversible." (TPD4 Reference, p225)
 
 > **Schema:** "Represent a dynamic process of differentiation and reorganization of knowledge with the resultant evolution of behavior and cognitive functioning apparatus for the age of child. Schemas are categories of knowledge that help us to interpret and understand the world." (TPD4 Reference, p225)
 
-> **Assimilation (TPD4):** "New object or idea interpreted in terms of idea or action, the child has already acquired within his age-specific skills." (TPD4 Reference, p225-226). **TOP:** concerns with observing, recognizing, taking up an object and relating it with earlier experiences or categories (TOP p134).
+> **Assimilation (TPD4):** "New object or idea interpreted in terms of idea or action, the child has already acquired within his age-specific skills." (TPD4 Reference, p225-226)
 
-> **Accommodation (TPD4):** "Accommodation involves altering existing schemas, or ideas, as a result of new information or new experiences." (TPD4 Reference, p225). **TOP:** accounts for changing concepts and strategies as a result of new assimilated information; Piaget calls strategies and mental categories 'schemes' (TOP p134).
+> **Assimilation (TOP):** "Assimilation concerns with observing, recognizing, taking up an object and relating it with earlier experiences or categories." (TOP p134)
 
-> **Equilibrium (TPD4):** "State established as a result of new knowledge to the child." Balance between assimilation and accommodation is achieved through **equilibration** (TPD4 Reference, p226). **TOP:** equilibration refers to changing basic assumptions following adjustments in assimilated knowledge so that the facts fit better (TOP p134).
+> **Accommodation (TPD4):** "Accommodation involves altering existing schemas, or ideas, as a result of new information or new experiences." (TPD4 Reference, p225)
+
+> **Accommodation (TOP):** "Accommodation accounts for changing concepts and strategies as a result of new assimilated information. Piaget calls the strategies and mental categories as 'schemes'." (TOP p134)
+
+> **Equilibrium (TPD4):** "State established as a result of new knowledge to the child." Balance between assimilation and accommodation is achieved through **equilibration** (TPD4 Reference, p226)
+
+> **Equilibrium (TOP):** "Equilibration refers to changing basic assumptions following adjustments in assimilated knowledge so that the facts fit better." (TOP p134)
 
 **Schema has two parts:** the category of knowledge and the process of obtaining it; with experience new information modifies, adds to or changes earlier schemas. **Assimilation is somewhat subjective**, because experience is modified to fit pre-existing beliefs (TPD4 p225). **Equilibration** helps explain how children move from one stage of thought into the next (TPD4 p226).
 
 Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimilation**); creating a separate category for helicopters is **accommodation** (TPD4 p225-226).
+
+### About the Theory (TPD4 Reference, p225)
+* **Jean Piaget**, world's leading theorist in cognitive development, proposed this theory in **1952**; leading figure of the **Geneva school** since the early 1920s; over **25 books** and **160 articles**.
+* Derived from **asking questions to children** - less interested in correct answers than in how the child arrived at them; development proceeds from an **egocentric** position through predictable expansion of learned experience.
+* TOP: according to Piaget, the environment does not shape child behaviour but the child and adult **actively seek to understand** the environment; adaptation has 3 functional variants (TOP p133).
 
 ### The Four Stages
 
@@ -14285,7 +14309,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | **Concrete operational** | 7 to 11 years | 6 to 12 years | Improved reasoning with objects that can be handled; decentres; conservation and reversibility; syllogistic reasoning | Concrete instructions ("this is a retainer, brush like this"); hold the mirror; hold the suction tip |
 | **Formal operational** | Beyond 11 years (abstract reasoning by 11-12) | 11 to 15 years | Abstract concepts; thinks about thinking; new egocentrism; hypothetical problems with systematic search | Understands health, disease and prevention; esthetic and corrective treatment |
 
-[NOTE] **Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence (TOP p737).
+**Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence (TOP p737).
 
 ### Sensorimotor Substages (Table 18.1) (TPD4 Reference, p226)
 | Stage | Age | Schemata | Coordinated reflexes |
@@ -14313,7 +14337,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | Reversibility | Numbers or objects can be changed and returned (if 4+4 = t, t-4 = 4) |
 | Elimination of egocentrism | Viewing things from another's perspective |
 
-### TOP Table 4.3: Sequence of Development (TOP Reference, p134; read from page image)
+### TOP Table 4.3: Sequence of Development (TOP Reference, p134)
 * **Sensorimotor:** every child is born with strategies for interacting with the environment; no capacity yet to represent objects or people mentally; simple reflexes become coordinated (looking along with arm movements gives hand watching); by the **10th month** a variety of elementary schemes develop; object permanence develops through coordinating actions and repeated contacts with the environment.
 * **Pre-operational:** primitive strategies change as the child assimilates and accommodates; uses symbols in language and play; learns to classify; solves problems by intuitive thinking but cannot explain why.
 * **Concrete operation:** thinking becomes logical; complex operations such as addition and subtraction; understands others' point of view.
@@ -14455,7 +14479,7 @@ Developing good habits; breaking habits and elimination of conditioned fear; psy
 
 > **Voice control:** "speaking to child in a firm voice to gain his/her attention, telling him that his present behavior is unacceptable, and directing him as to how he should behave." (TPD4 Reference, p230)
 
-[NOTE] TOP adds: positive and negative reinforcements are the **most suitable** types for a dental office; the other two should be used **with caution** (TOP p133).
+TOP adds: positive and negative reinforcements are the **most suitable** types for a dental office; the other two should be used **with caution** (TOP p133).
 
 ### Social Learning Theory (Bandura, 1963)
 
@@ -14585,7 +14609,7 @@ Pavlov's bell-dog sequence with US, NS, CS and CR labelled, beside Skinner's 2x2
 | 4 | **Esteem** | Self-respect, self-esteem, respect of others; competence, achievement, success, independence | Desire to be acknowledged and appreciated |
 | 5 (apex) | **Self-actualization** | All needs met; finding one's "passion or mission" | Reached by a very small group of people |
 
-[NOTE] **Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135).
+**Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135).
 
 ### Mahler's Theory (1933) - TOP Reference Only
 
@@ -14597,7 +14621,7 @@ This theory **categorises the early childhood object relations** to understand p
 | **2. Normal symbiotic phase** | 3-4 weeks to 4-5 months | Infant slightly aware of the caretaker but both still undifferentiated |
 | **3. Separation-individualisation** | 5 to 36 months | Four subphases (Table 4.2) |
 
-### Table 4.2: Separation-Individualisation Subphases (TOP Reference, p133; read from page image)
+### Table 4.2: Separation-Individualisation Subphases (TOP Reference, p133)
 | Subphase | Age | Characteristics |
 | :--- | :--- | :--- |
 | **Differentiation** | 5-10 months | Infant becomes alert as cognitive and neurological maturation occurs; characteristic anxiety is **stranger anxiety**; differentiates between self and other |
@@ -14605,13 +14629,13 @@ This theory **categorises the early childhood object relations** to understand p
 | **Rapprochement** | 16-24 months | Toddler more aware of physical separateness; shows mother new skills; mother's efforts to help fail, giving **temper tantrums**; **rapprochement crisis** - wants to be soothed but cannot accept help; resolved as skill improves |
 | **Consolidation and object constancy** | 24-36 months | Definite sense of individuality; copes with mother's absence knowing she will return; improved sense of time; tolerates delay |
 
-[NOTE] TOP p132 prints the normal autistic phase as "0 - 1 yrs" while the symbiotic phase starts at 3-4 weeks; the appendix places both under age 0-1 (TOP p737). Recorded as printed.
+TOP p132 prints the normal autistic phase as "0 - 1 yrs" while the symbiotic phase starts at 3-4 weeks; the appendix places both under age 0-1 (TOP p737). Kept as printed.
 
 [NOTE - extra, not in the source: the clinical message drawn from this table, that a toddler of 10-24 months is best treated with the mother in sight, follows from the separation anxiety described here and from Erikson's stage 1-2 dental applications (TPD4 p223).]
 
 ### Comparison of Psychological Theories (TOP Appendix Item 8)
 
-(TOP Reference, p737; read from page image)
+(TOP Reference, p737)
 
 | Age | Mahler | Freud | Piaget | Eric Erickson |
 | :--- | :--- | :--- | :--- | :--- |
@@ -14625,7 +14649,7 @@ This theory **categorises the early childhood object relations** to understand p
 
 (" = continues from the row above. The appendix prints "Normal symbolic phase" for symbiotic.)
 
-[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**.
+This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**.
 
 ### Mahler's Separation-Individualisation Subphases
 
@@ -14706,7 +14730,7 @@ You cannot paint the top floor of a house that has no foundation. A hungry, frig
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Emotion (TPD4):** "Defined as an expression of readiness to establish, maintain, or change one's relation to the environment on a matter of personal importance. It is a conscious mental reaction subjectively experienced as a strong feeling usually directed toward a specific object and typically accompanied by physiological and behavioral changes in the body." (TPD4 Reference, p233)
 
 > **Emotion (TOP):** "Emotion is a state of mental excitement characterised by physiological, behavioural changes and alterations of feelings." (TOP Reference, p137)
@@ -14722,7 +14746,7 @@ Emotional expressiveness through bodily movements, facial expressions and vocali
 * As emotion subsides, the **parasympathetic** energy conserving system returns the body to normal.
 * Hypothalamus and other parts directly influence muscles and organs; indirectly adrenal hormones prepare for **fight or flight**.
 
-### Table 4.5: Different Emotions at Different Stages of Life (TOP Reference, p138; read from page image)
+### Table 4.5: Different Emotions at Different Stages of Life (TOP Reference, p138)
 | Infancy | Maturity | Mature emotions | Old age |
 | :--- | :--- | :--- | :--- |
 | Distress | Anxiety | - | Grief |
@@ -14753,7 +14777,7 @@ Emotional expressiveness through bodily movements, facial expressions and vocali
 | School years | Pressure helps him outgrow crying; decreases rapidly; till 15 years crying very seldom |
 | Young adult | Limited quiet crying in private, for grief or other intense emotions |
 
-### Types of Cry (Elsbach, 1963) (TOP Reference, p137-138; read from page image)
+### Types of Cry (Elsbach, 1963) (TOP Reference, p137-138)
 The different cries can be an asset in diagnosing the behaviour of a child.
 
 | Cry | Features | Why it matters |
@@ -14864,7 +14888,7 @@ A house has different alarms - fire, burglar, low battery - and each needs a dif
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Fear (Dorland Medical Dictionary):** "The unpleasant emotional state consisting of psychological and psychophysiological responses to a real external threat or danger including agitation, alertness, tension, and mobilization of the alarmed reaction." (TPD4 Reference, p233)
 
 > **Fear (Delbridge):** "It is defined as a painful feeling of impending danger, evil, trouble, etc." (TPD4 Reference, p233)
@@ -14943,7 +14967,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
 | Late schooler | By 9, bodily injury; failure, not being liked, competition, punishment; crowds, heights |
 | Adolescent | Social rejection, performance (peer pressure, academics) |
 
-### Table 19.1: Fears Corresponding to Age (TPD4 Reference, p237; read from page image)
+### Table 19.1: Fears Corresponding to Age (TPD4 Reference, p237)
 | 0-2 years | 2-4 years | 4-7 years | 8-10 years | 11-13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | Strangers, loud noises, loss of support, strange objects | Being alone, darkness, animals | Environmental threats, imaginary creatures, animals, frightening movies | Animals, burglar, personal harm / harm others | Animals, personal harm / harm others, separation from parents |
@@ -15140,7 +15164,7 @@ Shaking at a barking dog in front of you is fear; dreading that a dog might be r
 ### Approaches (TPD4 Reference, p237)
 Informative, psychotherapeutic, modeling, behavioral, cognitive and hypnotic approaches. Procedures that enhance **control**: giving choices, helping within treatment or manipulating dental objects, acknowledging the child's experience; many small choices make the child believe his thoughts matter, enhancing coping. Detailed in Chapter 21.
 
-### Table 19.2: Behavior Management Strategies (TPD4 Reference, p237; read from page image)
+### Table 19.2: Behavior Management Strategies (TPD4 Reference, p237)
 | Primary prevention | Secondary prevention | Tertiary behavioral treatment strategies | Pharmacologic management strategies |
 | :--- | :--- | :--- | :--- |
 | *Based on environment* | *Behavioral treatment of fearful children* | *Behavioral treatment of anxious children* | *Behavioral treatment of uncooperative / handicapped children* |
@@ -15264,7 +15288,7 @@ Anxiety toward dentistry has stayed relatively constant over the past **50 years
 | Fear of dental pain (FDP) questionnaire | - | - |
 | Single-item measures | - | - |
 
-[NOTE] Column placement checked on the page image (TPD4 p239). In this book "VAS" stands for **Venham** anxiety scale, not visual analog scale.
+In this book "VAS" stands for **Venham** anxiety scale, not visual analog scale (TPD4 p239).
 
 ### Corah's Dental Anxiety Scale (DAS) and Modified DAS (MDAS)
 
@@ -15276,7 +15300,7 @@ Anxiety toward dentistry has stayed relatively constant over the past **50 years
 * **Advantages:** helps the dentist know what to expect and take measures; **self administered in the waiting room in 2 minutes**.
 * **Criticism:** range of scores **too narrow** for effective use in clinical studies.
 
-### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) *(TPD4 Reference, p240; checked on page image)*
+### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) (TPD4 Reference, p240)
 1. If you had to go to the dentist tomorrow for a check-up, how would you feel about it? (a) look forward to it as a reasonably enjoyable experience; (b) would not care one way or the other; (c) a little uneasy; (d) afraid it would be unpleasant and painful; (e) very frightened of what the dentist would do.
 2. When you are waiting in the dentist's office for your turn in the chair, how do you feel?
 3. When you are in the dentist's chair waiting while the dentist gets the drill ready to begin working on your teeth, how do you feel?
@@ -15291,7 +15315,7 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 | **13-14** | High anxiety |
 | **15-20** | Severe anxiety (or phobia); may be manageable with the dental concerns assessment but might require the help of a mental health therapist |
 
-[NOTE] The book prints no band for scores below 9 *(TPD4 p240, checked on the page image)*. The scoring is not printed on the form patients see.
+The book prints no band for scores below 9 (TPD4 p240). The scoring is not printed on the form patients see.
 
 ### Modified Dental Anxiety Scale (MDAS) (TPD4 Reference, p241-242)
 * In **1995** Corah's DAS was modified by **Humphris et al** to overcome its shortcomings.
@@ -15364,7 +15388,7 @@ Form dated 1978, Kleinknecht, Klepac, Alexander (TPD4 p241).
 | **State (1-20)** | How do you feel right now, at this moment? | 1 not at all; 2 somewhat; 3 moderate; 4 very much | Calm, secure, tense, strained, at ease, upset, presently worrying over misfortunes, satisfied, frightened, comfortable, self-confident, nervous, jittery, indecisive, relaxed, content, worried, confused, steady, pleasant |
 | **Trait (21-40)** | How do you generally feel? | Same 1-4 | Pleasant; nervous and restless; satisfied with myself; wish I could be as happy as others; feel like a failure; rested; calm, cool and collected; difficulties piling up; worry too much over something that does not matter; happy; disturbing thoughts; lack self-confidence; secure; make decisions easily; inadequate; content; unimportant thought bothers me; take disappointments so keenly I cannot put them out of mind; steady person; state of tension or turmoil over recent concerns |
 
-[NOTE] TOP describes trait and state anxiety as types of anxiety (lifelong temperament versus situation-bound episodes) - see the Chapter 19 module (TOP p141).
+TOP describes trait and state anxiety as types of anxiety (lifelong temperament versus situation-bound episodes) - see the Chapter 19 module (TOP p141).
 
 ### DAS versus MDAS versus CFSS-DS
 
@@ -15454,7 +15478,7 @@ Checking the forecast before a trip tells you whether to pack an umbrella. A two
 * For each pair the child indicates which picture more accurately reflects his or her feelings at the time.
 * Score = **number of instances the child selects the high-fear stimulus**.
 
-### Venham's Anxiety Scale (Table 20.4) *(TPD4 Reference, p243-244; checked on page image)*
+### Venham's Anxiety Scale (Table 20.4) (TPD4 Reference, p243-244)
 * **Venham et al (1980)** developed two scales: an **anxiety rating scale** and an **uncooperative behavior rating scale**.
 * Each is a **six-point scale** anchored in objective, specific, readily-observable behavior; one of the most reliable indicators of **observed anxiety**.
 
@@ -15481,12 +15505,12 @@ Checking the forecast before a trip tells you whether to pack an umbrella. A two
 * Faces describe responses to stimuli from going to the dentist to having an injection; each question appears for a matter of seconds, then the child replaces a neutral face with one of seven faces.
 * Has the psychometric properties and engages anxious children in a novel, innovative way.
 
-[NOTE] The chapter states both "five questions" and "a four-item" scale for the SFP (TPD4 p244); both are recorded as printed.
+The chapter states both "five questions" and "a four-item" scale for the SFP (TPD4 p244); both are kept as printed.
 
 ### Anxiety Thermometer (Fig. 20.3, "My fear thermometer") (TPD4 Reference, p244-245)
 * Image of a thermometer; the respondent selects a point to rate anxiety, where **10 = extreme anxiety**. The figure is numbered **1 to 10** with five faces beside it, from smiling at the bottom to terrified at the top (TPD4 p245).
 
-[NOTE] The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book *(TPD4 p244, checked on the page image)*. Not filled in here.
+The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book (TPD4 p244). Not filled in here.
 
 ### Points to Remember (TPD4 Reference, p245)
 * Venham anxiety scale is most effective in **observational** anxiety assessment.
@@ -15523,7 +15547,7 @@ Three subtests:
 
 **Pointing picture situations:** just before going to the dentist; dentist examining the mouth; dentist giving an injection; dentist drilling; lying in bed about to fall asleep / dreaming about dentists. Rings: very happy and not the least afraid; feeling very much afraid; feeling somewhat afraid; feeling very very much afraid (as printed). Each set in **two versions, for boys and for girls**. Can also be used with computer-aided head mounted display of virtual reality.
 
-[NOTE] TOP p145 prints "hand mounted display"; recorded under unsure as a probable misprint for head mounted.
+TOP p145 prints "hand mounted display", a probable misprint for head mounted.
 
 ### Picture and Observational Scales Compared
 
@@ -15612,7 +15636,7 @@ A child too young to describe feelings can still point to a sad or happy face on
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Behavior (TPD4):** "Behavior is any activity that can be observed, recorded, and measured. It is an observable act or any change in the functioning of an organism." (TPD4 Reference, p247)
 
 > **Behaviour (TOP):** "is an observable act, which can be described in similar ways by more than one person. It is defined as any change observed in the functioning of an organism." (TOP Reference, p146)
@@ -16280,7 +16304,7 @@ Too much water, too little water or a cramped pot each make a plant grow differe
 | **7. Handicapped** | Physically, mentally or emotionally handicapped |
 | **8. Emotionally immature** | Young children without sufficient emotional maturity to rationalize the need for treatment and to cope with it |
 
-### Wilson's Classification (1933) (TOP p146; read from page image)
+### Wilson's Classification (1933) (TOP p146)
 | Type | Description |
 | :--- | :--- |
 | **a) Normal or bold** | Brave enough to face new situations, cooperative and friendly with the dentist |
@@ -16294,7 +16318,7 @@ Too much water, too little water or a cramped pot each make a plant grow differe
 * **Category III** - Frightened child
 * **Category IV** - Child who is adverse to authority
 
-### Table 4.6: Child's Behaviour Observed in the Dental Clinic (TOP p147; read from page image)
+### Table 4.6: Child's Behaviour Observed in the Dental Clinic (TOP p147)
 | Co-operative behavior | Lacking co-operation | Disruptive behavior |
 | :--- | :--- | :--- |
 | Positive | Disabled physically | Seductive or demanding |
@@ -16397,7 +16421,7 @@ Frankl's four-part scale bar with ratings 1 to 4, symbols (- -), (-), (+), (++),
 
 ### Classification of Techniques
 
-### Definitions (quote word for word)
+### Definitions
 > **Euphemisms (TOP):** "Euphemisms are substitute words, which can be used in the presence of children." (TOP Reference, p154)
 
 > **Reframing (Benjamin Peretz 1999) (TOP):** "It is defined as taking a situation outside the frame that up to that moment contained the individual in different conditions, and visualize (reframe) it in a way acceptable to the person involved and with this reframing, such that both the original threat and the threatened situation can be safely abandoned." (TOP Reference, p154)
@@ -16409,7 +16433,7 @@ Frankl's four-part scale bar with ratings 1 to 4, symbols (- -), (-), (+), (++),
 | Desensitization; contingency management; visual imagery; modeling; behavior shaping | Physical restraints | Conscious sedation |
 | Assimilation and coping; hypnosis; retraining; distraction; externalization; parental presence or absence; reframing; voice control | - | General anesthesia |
 
-### Classification in TOP Reference (p153; read from page image)
+### Classification in TOP Reference (p153)
 | Non-pharmacological (psychological approach) | Pharmacological |
 | :--- | :--- |
 | **1. Communication** | **1. Pre-medication:** a) sedatives and hypnotics, b) anti-anxiety drugs, c) antihistamines |
@@ -16632,7 +16656,7 @@ A good coach explains the water, lets the child dip a hand, and only then goes i
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Desensitization (TPD4):** "Desensitization is a therapeutic technique that pairs an anxiety-evoking stimulus with a response inhibitory to anxiety." (TPD4 Reference, p257)
 
 > **Behavior shaping (Lenchner and Wright, 1975) (TPD4):** "It is defined as a process which slowly develops a behavior by reinforcing successive approximations of the desired behavior until the desired behavior is expressed." (TPD4 Reference, p258)
@@ -16723,7 +16747,7 @@ Based on **BF Skinner's operant conditioning** (TPD4 p258).
 | **Omission / time-out** | Pleasant stimulus withdrawn | Decreases | Asking the mother to stay out of the operatory |
 | **Punishment** | Unpleasant stimulus presented | Decreases | Voice control, hand over mouth exercise |
 
-[NOTE] The books differ on withdrawing the mother: TPD4 p259 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
+The books differ on withdrawing the mother: TPD4 p259 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
 
 ### Types of Reinforcers (TPD4 p259; TOP p157)
 | Type | Examples | Comment |
@@ -16840,12 +16864,12 @@ Nobody jumps to the top floor. The child climbs from the easy polish to the inje
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Externalization (TPD4):** "It is a process by which child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity." (TPD4 Reference, p259)
 
 > **Coping (TPD4):** "Coping refers to cognitive and behavioral efforts made by individuals to master, tolerate, or reduce stressful situations." (TPD4 Reference, p260)
 
-> **Coping (TOP; author printed "Lazaue 1980"):** "It is the mechanism by which the child copes up with the dental treatment. It is defined as the cognitive and behavioral efforts made by an individual to master, tolerate or reduce stressful situations." (TOP Reference, p158)
+> **Coping (TOP):** "It is the mechanism by which the child copes up with the dental treatment. It is defined as the cognitive and behavioral efforts made by an individual to master, tolerate or reduce stressful situations." *(TOP Reference, p158; author printed "Lazaue 1980")*
 
 > **Hypnosis (TPD4):** "It is defined as a state of mental relaxation and restricted awareness in which subjects are usually engrossed in their inner experiences such as imagery, are less analytical and logical in their thinking, and have enhanced capacity to respond to suggestions in an automatic and dissociated manner." (TPD4 Reference, p263)
 
@@ -17056,7 +17080,7 @@ A passenger absorbed in a film hardly notices the bumps. Distraction, imagery an
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Nonverbal communication:** "Nonverbal communication is the reinforcement and guidance of behavior through appropriate contacts, posture, facial expression and body language." (TPD4 Reference, p254)
 
 > **Descriptive praise:** "This praise emphasizes specific cooperative behaviors (e.g. 'Thank you for sitting still', 'you are doing a great job keeping your hands in your lap') rather than a generalized praise (e.g. 'good job')." (TPD4 Reference, p255)
@@ -17076,7 +17100,7 @@ A passenger absorbed in a film hardly notices the bumps. Distraction, imagery an
 | **Objective 1** | Give children and parents visual information on what to expect during the visit | Familiarize the patient with the dental setting (printed "sitting") and the specific steps of a procedure |
 | **Objective 2** | Give children context, to be able to ask the provider relevant questions before procedures are initiated | Give patient and parents an opportunity to ask questions about the procedure in a safe environment |
 
-[NOTE] Direct observation overlaps with **modeling** (audiovisual or live); the book lists it separately, straight after modeling (TPD4 p258).
+Direct observation overlaps with **modeling** (audiovisual or live); the book lists it separately, straight after modeling (TPD4 p258).
 
 ### Talking With the Child: Nonverbal Communication, Praise and Signaling
 
@@ -17240,7 +17264,7 @@ The child looks at pictures of cyclists, watches a friend, practises on a toy, a
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Voice control (TPD4):** "Sudden and firm commands that are used to get the child's attention and stop the child from his current activity." (TPD4 Reference, p262)
 
 > **Voice control (TOP):** "It is the modification of intensity and pitch of one's own voice in an attempt to dominate the interaction between the dentist and the child." (TOP Reference, p158)
@@ -17249,7 +17273,7 @@ The child looks at pictures of cyclists, watches a friend, practises on a toy, a
 
 > **Implosion therapy (TOP):** "Sudden flooding with a barrage of stimuli which have affected him adversely and the child has no other choice but to face the stimuli until a negative response disappears." (TOP Reference, p158)
 
-> **Hand over mouth, Evangeline Jordan (1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." (TPD4 Reference, p263)
+> **Hand over mouth (Evangeline Jordan, 1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." (TPD4 Reference, p263)
 
 ### Voice Control
 
@@ -17466,7 +17490,7 @@ HOME decision flow with the time limit of 20-30 seconds, and a child outline lab
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Conscious sedation (TPD4):** "A minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or nonpharmacological method or a combination thereof." (TPD4 Reference, p270)
 
 > **Conscious sedation (American Dental Association 1993) (TOP):** "a minimally depressed level of consciousness, that retains the patient's ability to maintain an airway independently and respond appropriately to physical stimulation and verbal command." (TOP Reference, p161)
@@ -17623,7 +17647,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | **Temperature** | May be elevated for the first 24 h; acetaminophen every 3-4 hours and fluids |
 | **Seek advice** | Vomiting beyond **4 h**; temperature beyond 24 h or above **101 degrees F**; difficulty in breathing; any other concern |
 
-[NOTE] TPD4 gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients.
+TPD4 gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients.
 
 ### Research Regarding Conscious Sedation
 
@@ -17640,7 +17664,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | Galeotti et al. | Inhalation conscious sedation is effective and safe **even in very young patients**; could reduce referrals to hospitals for general anesthesia (survey of 688 working sessions, *TPD4 p287*) |
 | Attri et al. | Safe and adequate sedative and analgesic medication makes painful and anxiety provoking situations tolerable |
 
-[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children (TPD4 p276). **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose.
+Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children (TPD4 p276). **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose.
 
 ### Minimal versus Conscious versus Deep Sedation versus General Anesthesia
 
@@ -17753,7 +17777,7 @@ Produce a **quiescent patient** to ensure the best quality of care and help trai
 
 ### Table 4.8: Routes and Agents
 
-(TOP Reference, p162-163; read from page images)
+(TOP Reference, p162-163)
 
 | Route / agent (preparation) | Indications and benefits | Limitations and risks |
 | :--- | :--- | :--- |
@@ -17893,7 +17917,7 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 | Hepatic disease - not bio-transformed anywhere in the body (TPD4 p279) | Respiration on CO2 drive; bleomycin therapy - pulmonary fibrosis (TOP p166) |
 | Epilepsy and other seizures - avoids stress (TPD4 p279) | Claustrophobia; severe behavior problems (TOP p162) |
 
-[NOTE] TPD4 lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
+TPD4 lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
 
 | Advantages (TPD4 p277-278) | Disadvantages (TPD4 p278) |
 | :--- | :--- |
@@ -17903,7 +17927,7 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 
 ### Procedure of Administration, Step by Step
 
-### Steps *(TPD4 p276, flow chart read from page image)*
+### Steps (TPD4 p276)
 1. Thorough inspection of equipment.
 2. Place the mask over the nose.
 3. Fill the bag with **100% oxygen** and deliver to the patient for **2-3 minutes**.
@@ -17925,7 +17949,7 @@ Equipment: Quantiflex machine (TOP p164); colored fragrant nose tips (TOP p173).
 
 ### Planes of Sedation and Clinical Signs
 
-### Planes (TOP p165-166; read from page images)
+### Planes (TOP p165-166)
 | Plane | N2O | Features |
 | :--- | :--- | :--- |
 | **I. Moderate sedation and analgesia** | **5-25%** (95-75% oxygen) | Dizziness; tingling in fingers, toes, cheeks, tongue, back, head or chest; marked relaxation; raised pain threshold; less fear and anxiety; hearing and vision impaired, but pupils normal and contract to light; perioral musculature relaxed. Suggest a floating, light feeling |
@@ -17944,7 +17968,7 @@ Equipment: Quantiflex machine (TOP p164); colored fragrant nose tips (TOP p173).
 * **Subjective symptoms** (head, abdomen, fingers, toes, overall): How do you feel? Do you feel different? How does your head feel? How do your fingers feel?
 * **Psychomotor effects** (TPD4 p277): child draws four figures of the **Bender Visual Motor Gestalt Test** before and 5 minutes after; shows visiomotor capacity.
 
-### Beery Criteria for the Figures (TPD4 p277, Fig. 22.7 read from page image)
+### Beery Criteria for the Figures (TPD4 p277, Fig. 22.7)
 | Figure | Correct if |
 | :--- | :--- |
 | Triangle | Three clearly defined sides; one corner higher than others |
@@ -18085,7 +18109,7 @@ The child feels light and warm, still hears you and can answer, and the feeling 
 | **Barbiturates** | Methohexital, pentobarbital (thiopental in Table 22.2) |
 | **Others** | Chloral hydrate, propofol, dexmedetomidine, ketamine, nitrous oxide |
 
-[WARNING] Doses are quoted as printed for study; check a current formulary before any clinical use (extra).
+Doses are quoted as printed for study; check a current formulary before any clinical use (extra).
 
 ### Opioids
 
@@ -18097,7 +18121,7 @@ All opioids produce **sedation and analgesia** and can cause **respiratory depre
 | **Meperidine (Demerol)** | 3 to 4 min IV; 10 to 15 min IM | 15 min IV; 45 min IM | 2 to 4 h | One-tenth as potent as morphine; synthetic, atropine-like; large doses - tachycardia, tremors, twitching, seizures |
 | **Fentanyl (Sublimaze)** | 30 s IV; 5 to 10 min IM | 10 min IV; 30 to 45 min IM | 30 to 60 min | 100 times more potent than morphine; no histamine release; suppresses stress response; **stiff chest syndrome** at 2 to 10 microgram/kg or higher given rapidly IV; blunts response to hypoxia and hypercarbia |
 
-*(TPD4 p279; the text and Table 22.2 give slightly different onset and peak times - see the table in section 6.)*
+*(TPD4 p279; the text and Table 22.2 give slightly different onset and peak times - see "Table 22.2: Summary of IV Drugs".)*
 
 ### Benzodiazepines
 
@@ -18117,7 +18141,7 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 | **Oral** | **0.5 to 0.75 mg/kg** | Tablet 60 min before; mixture 20 to 30 min before; peak 30 min | Sweetened mixture by cup or needleless syringe into the retromolar area; portal circulation lowers bioavailability |
 | **Intranasal** | **0.2 to 0.4 mg/kg** | Effect within 5 min; onset 10-15 min | Volume limited (cough, sneeze); burning, bitter taste, occasional respiratory depression; not with copious secretions or URTI; hospital environment |
 | **Rectal** | **0.3 to 0.4 mg/kg**, max **10 mg**, under 25 kg | About 10 min before | Agitation, restlessness, disorientation, low oxygen, nausea; ethical concern in some countries; may need hospital setup |
-| **IV** | See section 6 | Fast | Few studies in children; **Angry Child Syndrome** (paradoxical excitement) |
+| **IV** | See Table 22.2 | Fast | Few studies in children; **Angry Child Syndrome** (paradoxical excitement) |
 
 ### Barbiturates and Chloral Hydrate
 
@@ -18140,7 +18164,7 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 
 | Drug | Nature | Dose and action | Points |
 | :--- | :--- | :--- | :--- |
-| **Propofol (Diprivan)** | 2,6 di-isopropophenol; "milk of amnesia" | See section 6 | Sedative dose close to anesthetic dose; Veerkamp et al. 1997 - extractions in nursing bottle caries, given by an anesthetist; further evidence needed; overdose deaths reported |
+| **Propofol (Diprivan)** | 2,6 di-isopropophenol; "milk of amnesia" | See Table 22.2 | Sedative dose close to anesthetic dose; Veerkamp et al. 1997 - extractions in nursing bottle caries, given by an anesthetist; further evidence needed; overdose deaths reported |
 | **Dexmedetomidine (Precedex)** | S-enantiomer of medetomidine; selective, potent alpha-2 adrenergic agonist with a short duration of action | IV **0.2 to 0.7 mcg/kg/h** | Sedative, analgesic, anxiolytic; patient arousable, talks, then returns to sleep; respiration maintained |
 | **Ketamine** | Phencyclidine derivative; first synthesized by Calvin Stevens (Parke-Davis); FDA approval 1970 | IV **1 mg/kg**: sedation in 2 min, lasts 15 to 30 min | **Dissociative anesthesia** between cortical and limbic systems; nystagmus, blank stare; cardiovascular stability, muscle tone and airway reflexes kept |
 
@@ -18179,7 +18203,7 @@ Most commonly used for moderate sedation; amnesic, anxiolytic, anticonvulsive an
 
 **Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others.
 
-[WARNING] Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg.
+Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg.
 
 ### Research on Midazolam
 
@@ -18389,6 +18413,8 @@ Rescue ladder for airway obstruction (reposition, adjuncts, stop drug, bag-mask,
 
 ### Likely questions
 
+This topic is from TOP 4.4. TPD4 has a chapter of its own on general anesthesia (Ch 68): see **General Anesthesia in Children** and the topics after it. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Enumerate the indications for general anesthesia in children. Describe preanesthetic evaluation and premedication. (TOP p174)
@@ -18409,8 +18435,6 @@ Rescue ladder for airway obstruction (reposition, adjuncts, stop drug, bag-mask,
 5. Mallampati classification.
 
 ### Indications
-
-[NOTE] This topic is from TOP Reference 4.4. TPD4 Reference has a separate chapter on general anesthesia (Ch 68), covered in a later batch of this portal.
 
 ### Indications (TOP p167)
 1. Patients with certain physical, mental or medically compromising condition.
@@ -18453,7 +18477,7 @@ Documentation guidelines: American Association of Pediatric Dentistry, 1985 (nam
 | **Renal** | Lower glomerular filtration rate | Delicate fluid electrolyte balance |
 | **Others** | Bleeding disorders; GIT reflux; endocrine and metabolic disorders | Rule out before anesthesia |
 
-### Table 4.11: Normal Paediatric Vital Signs (TOP p169; read from page image)
+### Table 4.11: Normal Paediatric Vital Signs (TOP p169)
 | Age | Heart rate | Blood pressure | Respiratory rate | Tidal volume |
 | :--- | :--- | :--- | :--- | :--- |
 | 3 years | 101 +/- 15 | 100/67 +/- 25/23 | 24 +/- 6 | 112 |
@@ -18493,14 +18517,14 @@ Documentation guidelines: American Association of Pediatric Dentistry, 1985 (nam
 | **Sedatives** | Benzodiazepines, barbiturates; chloral hydrate and meperidine most common oral agents (Davis 1988); midazolam | Barbiturates and opioids cause nausea and vomiting; contraindicated in renal and hepatic impairment |
 | **Anti-emetics** | Hydroxyzine (Vistaril) or metoclopramide | Only if prone to vomiting or sedatives were added; also reduce anxiety and tension |
 
-### Guidelines for Premedication (Steward, 1983) (TOP p170; read from page image)
+### Guidelines for Premedication (Steward, 1983) (TOP p170)
 | Age | Premedication |
 | :--- | :--- |
 | Infants under 1 year | Atropine **0.02 mg/kg** - IV at anesthesia, or IM 30 minutes before |
 | Healthy, 1-3 years | Atropine **0.02 mg/kg** - IV at anesthesia, or IM 30 minutes before |
 | Healthy, over 3 years | Optimal psychological management; if indicated add diazepam suspension, printed as **4 mg/kg**; atropine 0.02 mg/kg as above |
 
-[WARNING] The diazepam figure is quoted as printed in TOP p170. It is far above usual pediatric doses and is probably a misprint (extra); do not use it clinically.
+The diazepam figure is quoted as printed in TOP p170. It is far above usual pediatric doses and is probably a misprint (extra); do not use it clinically.
 
 ### Other Conditions Where Sedation Helps (TOP p170)
 Congestive heart disease (less oxygen consumption and cardiovascular demand); intracranial vascular malformations (prevents dangerous hypertension); mental retardation (difficult induction; let parents accompany).
@@ -18655,10 +18679,10 @@ Timeline of general anesthesia from the 2-week assessment to the 3-month recall,
 
 ### Definitions
 
-### Definition (quote word for word)
-> **Dentally handicapped person, American academy of pediatric dentistry (1996) (TPD4):** "A person should be considered dentally handicapped if he has pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." (TPD4 Reference, p288)
+### Definition
+> **Dentally handicapped person (American Academy of Pediatric Dentistry, 1996):** "A person should be considered dentally handicapped if he has pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." (TPD4 Reference, p288)
 
-[NOTE] The 4th edition prints **"differently-abled"** where the 3rd printed "handicapped" (chapter title, Plummer's reasons, questionnaire). The definition itself still says "dentally handicapped" (TPD4 p288; TPD Reference, p255).
+The 4th edition prints **"differently-abled"** where the 3rd printed "handicapped" (chapter title, Plummer's reasons, questionnaire). The definition itself still says "dentally handicapped" (TPD4 p288; TPD Reference, p255).
 
 ### Principle: Normalizing Life (TPD4 p288)
 Individuals with a disability, developmental or acquired, are entitled to appropriate rehabilitation, to **realize their maximal level of functioning** and to be assisted in "normalizing" their lives.
@@ -18780,12 +18804,12 @@ Dental home in the center with AAPD headings around it, and the ladder: traditio
 
 ### Definitions
 
-### Definitions (quote word for word)
-> **Mental retardation, American Association of Mental Deficiency (AAMD) (TPD4):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." (TPD4 Reference, p288)
+### Definitions
+> **Mental retardation (American Association of Mental Deficiency, AAMD):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." (TPD4 Reference, p288)
 
-> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." (TPD4 Reference, p289)
+> **Cerebral palsy (Nelson):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." (TPD4 Reference, p289)
 
-[NOTE] The term "mental retardation" is used as printed. The current term is intellectual disability (extra). Full medical detail of these conditions belongs to the special-child chapters of this portal; this topic covers behavior management.
+The term "mental retardation" is used as printed. The current term is intellectual disability (extra). Full medical detail of these conditions belongs to the special-child chapters of this portal; this topic covers behavior management.
 
 ### Mental Retardation: Management
 
@@ -18801,7 +18825,7 @@ Dental home in the center with AAPD headings around it, and the ladder: traditio
 
 **Best approaches in short** (TPD4 p292): tell-show-do, short appointment, favorite toy in the operatory.
 
-[NOTE] The list closes with: "There is no mention of general anesthesia" *(TPD4 p289; new line in the 4th edition)*. For any patient with special needs, the AAPD part of the same chapter allows sedation or general anesthesia only when protective stabilization is not feasible or effective (TPD4 p291).
+The list closes with: "There is no mention of general anesthesia" *(TPD4 p289; new line in the 4th edition)*. For any patient with special needs, the AAPD part of the same chapter allows sedation or general anesthesia only when protective stabilization is not feasible or effective (TPD4 p291).
 
 ### Cerebral Palsy: Management
 
@@ -18902,11 +18926,11 @@ A child who tires or loses focus needs one short instruction at a time; a child 
 ### Definitions
 
 ### Definitions
-> **Childhood autism, Kanmer (1944) (TPD4):** "a clinical syndrome in children with inability to relate appropriately to people and situations." (TPD4 Reference, p289)
+> **Childhood autism (Kanmer, 1944):** "a clinical syndrome in children with inability to relate appropriately to people and situations." (TPD4 Reference, p289)
 
-> **Blindness (TPD4):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses, or if the acuity is >20/200 but accompanied by a visual field of no >20°." *(TPD4 Reference, p289; ">" is read as "greater than")*
+> **Blindness (TPD4):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses, or if the acuity is >20/200 but accompanied by a visual field of no >20°." (TPD4 Reference, p289)
 
-[NOTE] TPD4 prints "Kanmer (1944)" (p289), as the 3rd edition did. The name usually given is Leo Kanner, 1943 (extra).
+TPD4 prints "Kanmer (1944)" (p289), as the 3rd edition did. The name usually given is Leo Kanner, 1943 (extra).
 
 ### Childhood Autism
 
@@ -19043,7 +19067,7 @@ Three columns for autism, visual impairment and hearing loss, each with the comm
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Ephebodontics / adolescent dentistry (TOP):** "is the science of dentistry which deals with the children who are in the process of growing up from childhood to manhood or womenhood." (TOP Reference, p175)
 
 > **Adolescence, medically (TOP):** "can be considered as the period beginning with the appearance of the secondary sex characters and terminating with the cessation of somatic growth." (TOP Reference, p175)
@@ -19092,7 +19116,7 @@ Three columns for autism, visual impairment and hearing loss, each with the comm
 | Facial skeleton | Adult twice as large as the newborn; the brain differs by only 50% |
 | Skull bones | **27** (15 single, 8 pairs - as printed) become **22** (6 single, 8 pairs), excluding hyoid and ear bones |
 
-[NOTE] 15 single and 8 pairs add up to 31, not 27. The figures are kept as printed on TOP p176.
+15 single and 8 pairs add up to 31, not 27. The figures are kept as printed on TOP p176.
 
 ### Dental (TOP p176-177)
 | Event | Age |
@@ -19117,7 +19141,7 @@ Three columns for autism, visual impairment and hearing loss, each with the comm
 
 ### Examination of the Adolescent (Table 4.13)
 
-(TOP p181; read from page image)
+(TOP p181)
 
 | Structure | Finding | Comment |
 | :--- | :--- | :--- |
@@ -19227,7 +19251,7 @@ As a psychosocial phase extending over years, adolescence is **unique to man** (
 
 ### Five Typical Personality Types
 
-(TOP p178-179; read from page image and text)
+(TOP p178-179)
 
 | Type | Sense of identity | Features |
 | :--- | :--- | :--- |
@@ -19276,7 +19300,7 @@ Base of acceptance and security to solidify his changing body image and independ
 | **4. Anorexia nervosa** | Mostly females; dependency on a male authority figure | Full attention at visits; without counseling they demand time outside appointments |
 | **5. Illicit drug use** | Mental dissociation, drifting, verbal aberrations, extreme changes in personality | Recognize the variation |
 
-[NOTE] Suspected abuse of a minor also has legal reporting duties that TOP does not discuss (extra).
+Suspected abuse of a minor also has legal reporting duties that TOP does not discuss (extra).
 
 ### Common Behaviour Problems and Suggested Solutions
 
@@ -19365,6 +19389,8 @@ A learner needs his own hands on the wheel with a calm instructor beside him. Gr
 
 ### Likely questions
 
+**See also:** Dental Home (Chapter 3) and First Dental Visit (Chapter 2) in the Introduction and Practice section. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. What are the reasons for starting oral health care in infants? Summarize the various measures involved (TOP self-assessment, p224).
@@ -19382,10 +19408,6 @@ A learner needs his own hands on the wheel with a calm instructor beside him. Gr
 3. Define infant
 4. Teething advice
 5. Recall interval in a high risk child.
-
-### Definitions
-
-**See also:** Dental Home (Chapter 3) and First Dental Visit (Chapter 2) in the Introduction and Practice section.
 
 ### Why Infant Oral Health Care?
 
@@ -19445,7 +19467,7 @@ A difference of **6 to 12 months** can be considered normal.
 
 ### Treatment Based on Risk Assessment
 
-(TOP Reference, p218, Table 6.1; read from page image)
+(TOP Reference, p218, Table 6.1)
 
 | Group | Professional therapy | Home care |
 | :--- | :--- | :--- |
@@ -19552,7 +19574,7 @@ Timeline from birth to first dental visit with microbial events, the four-step a
 
 ### Breast Feeding versus Bottle Feeding
 
-(TOP Reference, p220, Table 6.2; read from page image)
+(TOP Reference, p220, Table 6.2)
 
 | Aspect | Breast feeding | Bottle feeding |
 | :--- | :--- | :--- |
@@ -19852,7 +19874,7 @@ Anticipatory guidance is a map given before the journey. It shows the next town 
 
 ### Definition and Purpose
 
-> "Parent counselling can be defined as educating the parents regarding the child's oral health status, optimal health care and informing them about the prevention of potential dental diseases" (TOP Reference, p225)
+> **Parent counselling:** "Parent counselling can be defined as educating the parents regarding the child's oral health status, optimal health care and informing them about the prevention of potential dental diseases" (TOP Reference, p225)
 
 **Why parents?** Unmet need cannot be controlled by treatment alone; prevention rests on health education. Parents are **role models**, and the child's cooperation is related to the opinion and anxieties of the **maternal figure**. Educators should target mothers.
 
@@ -20006,7 +20028,7 @@ Two-panel card of parental do's and do not's above a row of the six education ar
 
 Gingivitis is frequent. **Rampant decay** may follow nursing caries, or eating patterns after weaning (TOP p226).
 
-### Diet (TOP p226, p228; p226 read from page image)
+### Diet (TOP p226, p228; p226)
 
 * **Frequency** of exposure is the most important factor.
 * **Clearance:** sticky chocolates and toffees are more cariogenic than sugared drinks that clear quickly.
@@ -20169,20 +20191,29 @@ Three-column chart of parent advice at 3 to 6 years, 6 to 12 years and adolescen
 
 ### Definitions
 
-| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Nutrition** (Oxford Dental Dictionary) | "The sum processes concerned in the growth, maintenance and repair of living body as a whole or its constituent parts." | TOP p231 |
-| **Nutrition** (WHO 1971) | "Science of food and its relationships to health. It is concerned primarily with the part played by the nutrients in body growth, development and maintenance." | TOP p231 |
-| **Food** (Oxford Dental Dictionary) | "Any substance which when taken into the body of an organ may be used either to supply energy or to build a tissue." | TOP p231 |
-| **Food** (Nizel 1989) | "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." | TOP p231 |
-| **Diet** (Oxford Dental Dictionary) | "referred to as food and drink regularly consumed." | TOP p231 |
-| **Diet** (Nizel 1989) | "Total oral intake of a substance that provides nourishment and energy." | TOP p231 |
-| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD4 p295, p304 |
-| **Balanced diet** (Chauliac 1984) | "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." | TOP p231 |
-| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD4 p295 |
-| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." | TPD4 p295 |
-| **Specific dynamic action (SDA)** | "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD4 p296 |
-| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD4 p296 |
+> **Nutrition (Oxford Dental Dictionary):** "The sum processes concerned in the growth, maintenance and repair of living body as a whole or its constituent parts." (TOP p231)
+>
+> **Nutrition (WHO, 1971):** "Science of food and its relationships to health. It is concerned primarily with the part played by the nutrients in body growth, development and maintenance." (TOP p231)
+>
+> **Food (Oxford Dental Dictionary):** "Any substance which when taken into the body of an organ may be used either to supply energy or to build a tissue." (TOP p231)
+>
+> **Food (Nizel, 1989):** "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." (TOP p231)
+>
+> **Diet (Oxford Dental Dictionary):** "referred to as food and drink regularly consumed." (TOP p231)
+>
+> **Diet (Nizel, 1989):** "Total oral intake of a substance that provides nourishment and energy." (TOP p231)
+>
+> **Balanced diet:** "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." (TPD4 p295, p304)
+>
+> **Balanced diet (Chauliac, 1984):** "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." (TOP p231)
+>
+> **Basal metabolism:** "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." (TPD4 p295)
+>
+> **Basal metabolic rate (BMR):** "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." (TPD4 p295)
+>
+> **Specific dynamic action (SDA):** "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." (TPD4 p296)
+>
+> **RDA:** "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." (TPD4 p296)
 
 ### How Food Affects Health
 
@@ -20239,7 +20270,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 4. Formulation of new food products
 5. Food provided by community resources: senior centers, home-delivered meals, food stamps
 
-### Daily Calorie and Protein Need by Age (TOP Table 6.6, p234; read from page image)
+### Daily Calorie and Protein Need by Age (TOP Table 6.6, p234)
 | | Toddler | Preschool | School | Adolescent | Adult | Pregnant women |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Calories** | 1200-1500 | 1500 | 1800 | 2500 | 2800 | 2800 |
@@ -20336,7 +20367,7 @@ Stacked bar of the three components of energy need with the SDA percentages, bes
 
 ### Water-Soluble Vitamins
 
-(TPD4 Table 24.1, p296-297; read from page image)
+(TPD4 Table 24.1, p296-297)
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20354,7 +20385,7 @@ Stacked bar of the three components of energy need with the SDA percentages, bes
 
 ### Fat-Soluble Vitamins
 
-(TPD4 Table 24.1, p297; read from page image)
+(TPD4 Table 24.1, p297)
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20363,11 +20394,11 @@ Stacked bar of the three components of energy need with the SDA percentages, bes
 | **E Tocopherol** | Antioxidant; stabilizes cell membrane; prevents fats from decay | Anemia | 10-20 IU | Cereals, soybean, corn, meat, milk, egg | **No oral manifestation** |
 | **K Menadione** | Synthesis of prothrombin and other clotting factors | Clotting disorders | 70-140 µg/day | Lettuce, spinach, cauliflower, cabbage | Increased risk of **bleeding** and candidiasis |
 
-**Unsure wording:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs.
+**Print note:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is taken here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs.
 
 ### Major Minerals
 
-(TPD4 Table 24.2, p298; read from page image)
+(TPD4 Table 24.2, p298)
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -20380,7 +20411,7 @@ Stacked bar of the three components of energy need with the SDA percentages, bes
 
 ### Trace Minerals
 
-(TPD4 Table 24.2, p298; read from page image)
+(TPD4 Table 24.2, p298)
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -20521,7 +20552,7 @@ Tooth, gingiva and bone labelled with the vitamins that affect each, and three t
 
 ### Servings by Age and Sex
 
-*(TPD Reference, p266; uncaptioned chart of the 3rd edition, read from page image. The 4th edition leaves it out)*
+*(TPD Reference, p266; uncaptioned chart of the 3rd edition. The 4th edition leaves it out)*
 
 | Group | 2-3 y | 4-8 y | 9-13 y | Teen F 14-18 | Teen M 14-18 | F 19-50 | M 19-50 | F 51+ | M 51+ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20541,7 +20572,7 @@ Tooth, gingiva and bone labelled with the vitamins that affect each, and three t
 
 ### Indian Food Groups: Protein and Calories per Serving
 
-(TOP Table 6.4, p233; read from page image)
+(TOP Table 6.4, p233)
 
 | Food | Amount a day | Servings | Per serving | Standard cup | Protein | Calories |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20562,7 +20593,7 @@ Tooth, gingiva and bone labelled with the vitamins that affect each, and three t
 
 ### Daily Food Plan by Age
 
-*(TOP Table 6.5, p234; read from page image. Each cell: servings - grams)*
+*(TOP Table 6.5, p234. Each cell: servings - grams)*
 
 | Food | Toddler | Pre-school | School | Adolescent | Adult | Pregnant women |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20679,7 +20710,7 @@ Each food group plays its own position. Eleven bowlers do not make a team, and e
 
 ### Definition and Early Work
 
-> "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." (TPD4 Reference, p300)
+> **Food guide pyramid:** "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." (TPD4 Reference, p300)
 
 * **1894:** first USDA dietary guidelines, by **Dr Wilbur Olin Atwater**.
 * **1904:** Atwater's *Principles of Nutrition and Nutritive Value of Food* advocated **variety, proportionality and moderation**, measuring calories, and an efficient, affordable diet with less fat, sugar and starch.
@@ -20717,13 +20748,13 @@ Each food group plays its own position. Eleven bowlers do not make a team, and e
 | **Meat** | Protein, iron, certain B vitamins; includes eggs, dry beans and peas, peanut butter |
 | **Cereals and breads** | Iron, B vitamins, carbohydrate, protein, fiber |
 
-**Amounts on the basic four chart** (TPD4 Fig. 24.2, p301; read from page image): milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
+**Amounts on the basic four chart** (TPD4 Fig. 24.2, p301): milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
 
 **"Other foods"** (extra servings, butter, margarine, salad dressing, oil, sauces, jellies, syrups) round out meals and satisfy appetite.
 
 ### The Pyramids
 
-### Food Wheel and 1992 Pyramid (TPD4 Fig. 24.4 and 24.5, p301-302; read from page image)
+### Food Wheel and 1992 Pyramid (TPD4 Fig. 24.4 and 24.5, p301-302)
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Bread, cereal, rice and pasta | **6-11** |
@@ -20754,7 +20785,7 @@ On the food wheel the milk segment is marked **2** servings.
 
 **Print note:** the child chart gives ages "2-5" and "4 - II"; the ranges overlap, so the second is probably 6-11.
 
-### Vegetarian Pyramid, Loma Linda University, 2008 (TPD4 Fig. 24.8, p303; read from page image)
+### Vegetarian Pyramid, Loma Linda University, 2008 (TPD4 Fig. 24.8, p303)
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Whole grains / Legumes and soy | 5-12 / 1-3 |
@@ -20873,6 +20904,8 @@ The pyramid is a map that must be explained. The plate is a photograph of dinner
 
 ### Likely questions
 
+**Source note:** this topic is a guideline supplement from the AAPD policy, latest revision 2026 (*Guideline, Diet p1-4*). The two textbooks remain the primary exam answer. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Discuss current dietary recommendations for infants, children and adolescents from a dental viewpoint.
@@ -20890,10 +20923,6 @@ The pyramid is a map that must be explained. The plate is a photograph of dinner
 3. Dental erosion and diet
 4. Smart snack
 5. Role of BMI in the dental clinic.
-
-### Definitions
-
-**Source note:** this topic is a guideline supplement from the AAPD policy, latest revision 2026 (*Guideline, Diet p1-4*). The two textbooks remain the primary exam answer.
 
 ### Infant Feeding and Caries
 
@@ -21274,13 +21303,13 @@ Four-step ladder of cariogenicity by form and time of eating, with a side box of
 
 ### Counting Exposures and Acid Time
 
-> "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." (TOP Reference, p237)
+> **Exposure:** "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." (TOP Reference, p237)
 
 **Total acid time = total exposures x 20 minutes** (TOP p237; TPD4 p307)
 
 The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical level for an average of 20 minutes after sucrose enters the mouth (TOP p237). It gives the patient only a **rough idea** of the risk (TOP p238).
 
-### Worked Example (TOP Table 6.8, p237; read from page image)
+### Worked Example (TOP Table 6.8, p237)
 | Time | Eaten | Sugar exposures |
 | :--- | :--- | :--- |
 | **7.30 am, breakfast** | 3 idly; milk with 2 t sugar | Milk with sugar |
@@ -21302,7 +21331,7 @@ The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical
 
 ### Dental Health Diet Score
 
-(TPD4 Reference, p306; table read from page image)
+(TPD4 Reference, p306)
 
 A simple scoring procedure that can disclose a potential dietary problem likely to affect dental health.
 
@@ -21349,7 +21378,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 
 ### Checking Adequacy: The Diet Workbook
 
-Count servings in each food group and compare with the recommended number (TOP p238). The sample workbook does this over 5 days (TPD4 Fig. 25.1, p307; read from page image):
+Count servings in each food group and compare with the recommended number (TOP p238). The sample workbook does this over 5 days (TPD4 Fig. 25.1, p307):
 
 | Group | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Average | Should have | Difference |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -21526,7 +21555,7 @@ Nobody knows where the money goes until it is written down. The diary shows wher
 
 ### Diet Prescription, Menu and Substitutes
 
-### Sample Prescription (TPD4 Fig. 25.1, p307; read from page image)
+### Sample Prescription (TPD4 Fig. 25.1, p307)
 * **Continue eating:** milk group, bread-cereal group. **Eat more of:** meat group (eggs, cheeseburger, bologna, tuna fish); vegetable-fruit group (apples, peaches, tomato juice, raw carrot).
 
 | Time | Suggested menu |
@@ -21550,7 +21579,7 @@ Nobody knows where the money goes until it is written down. The diary shows wher
 Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato chips, whole wheat biscuits, unsweetened dry cereal; unsweetened cold meats; cheese cubes; pizza, toast; fresh fruit, salad; carrot, celery and cucumber; baked and fried potatoes; hamburgers, hot dogs; unsweetened or freshly squeezed juice; sugarless gum; sandwiches.
 
 * The substitute must satisfy the **dentist** (less cariogenic) and the **patient** (taste). Make the list jointly.
-* **Katz and others, 1981:** "nuts and cheese tend to diminish the pH in plaque after the ingestion of acetic foods or those containing sugar" *(verbatim, TOP p238)*. **Print note:** the sense intended is probably that they reduce the pH **drop** *(extra: not in the source)*.
+* **Katz and others, 1981:** "nuts and cheese tend to diminish the pH in plaque after the ingestion of acetic foods or those containing sugar" (TOP p238). **Print note:** the sense intended is probably that they reduce the pH **drop** *(extra: not in the source)*.
 * It is not fair to cut all sugar. **Intelligent use:** at mealtime, followed by oral hygiene. A **compromise** from very to less cariogenic is acceptable.
 
 ### Motivation and Recall
@@ -21666,15 +21695,19 @@ Flowchart of the eight-step counseling visit with a two-week loop back to a new 
 
 ### Definitions
 
-| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Pit** (Ash, 1993) | "It is defined as a small pinpoint depression located at the junction of developmental grooves or at terminals of those grooves." | TPD4 p311; TOP p241 |
-| **Central pit** | "The central pit describes a landmark in the central fossae of the molars where developmental grooves join" | TOP p241 |
-| **Fissure** (Orbans, 1954) | "Fissure is defined as deep clefts between adjoining cusps." | TPD4 p311 |
-| **Fissure** (Orbans, 1990) | "It is defined as deep clefts between adjoining cusps. They provide areas for retention of caries producing agents. These defects occur on occlusal surfaces of the molars and premolars, with tortuous configurations that are difficult to assess from the surfaces. These areas are impossible to keep clean and highly susceptible to advancement of the carious lesion." | TOP p241 |
-| **Pit and fissure sealant** (Simonsen RJ, 1978) | "This term is used to describe a material that is introduced into the occlusal pits and fissures of caries-susceptible teeth, thus forming a micromechanically bonded, protective layer cutting access of caries-producing bacteria from their source of nutrients." | TPD4 p311 (Simonsen is its reference 1; named in the text of TPD p280) |
-| **Fissure sealant** (Welbury, Raadal, Lygidakis; EAPD, 2004, as cited in TPD4; the 3rd edition gives the EAPD Policy Document, 2003, TPD p280) | "It is a material that is placed in the pits and fissures of teeth in order to prevent or arrest the development of dental caries." | TPD4 p311 |
-| **Fissure sealants** | "Fissure sealants are defined whereby pits and fissures that occur principally on the occlusal surfaces of the molar and premolar teeth are occluded by application of fluid materials, which are then polymerized." | TOP p241 |
+> **Pit (Ash, 1993):** "It is defined as a small pinpoint depression located at the junction of developmental grooves or at terminals of those grooves." (TPD4 p311; TOP p241)
+>
+> **Central pit:** "The central pit describes a landmark in the central fossae of the molars where developmental grooves join" (TOP p241)
+>
+> **Fissure (Orbans, 1954):** "Fissure is defined as deep clefts between adjoining cusps." (TPD4 p311)
+>
+> **Fissure (Orbans, 1990):** "It is defined as deep clefts between adjoining cusps. They provide areas for retention of caries producing agents. These defects occur on occlusal surfaces of the molars and premolars, with tortuous configurations that are difficult to assess from the surfaces. These areas are impossible to keep clean and highly susceptible to advancement of the carious lesion." (TOP p241)
+>
+> **Pit and fissure sealant (Simonsen RJ, 1978):** "This term is used to describe a material that is introduced into the occlusal pits and fissures of caries-susceptible teeth, thus forming a micromechanically bonded, protective layer cutting access of caries-producing bacteria from their source of nutrients." (Simonsen is reference 1 of TPD4; named in the text of TPD p280) (TPD4 p311)
+>
+> **Fissure sealant (Welbury, Raadal and Lygidakis; EAPD, 2004):** "It is a material that is placed in the pits and fissures of teeth in order to prevent or arrest the development of dental caries." (as cited in TPD4; the 3rd edition gives the EAPD Policy Document, 2003, TPD p280) (TPD4 p311)
+>
+> **Fissure sealants:** "Fissure sealants are defined whereby pits and fissures that occur principally on the occlusal surfaces of the molar and premolar teeth are occluded by application of fluid materials, which are then polymerized." (TOP p241)
 
 **Fissure versus groove:** pits and fissures are **enamel faults**, narrow shafts or cracks whose blind ends point more or less towards the dentino-enamel junction. **Grooves** are shallow linear depressions formed by the perfect joining of the different lobes (TOP p241).
 
@@ -21701,7 +21734,7 @@ Flowchart of the eight-step counseling visit with a two-week loop back to a new 
 
 **Answer: Nagano, 1961: V, U, I, IK and others**; the bottleneck shape is the **I type**. The books: five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
 
-### Penetration of a Sealant: Bikerman's Equation (TPD4 p312; read from page image)
+### Penetration of a Sealant: Bikerman's Equation (TPD4 p312)
 **1.50 z² = (S · γ · cos θ ÷ 6 η) × t**
 
 | Symbol | Meaning | Effect on depth *(extra: read off the equation)* |
@@ -21717,7 +21750,7 @@ Flowchart of the eight-step counseling visit with a two-week loop back to a new 
 
 ### Histopathology of Fissure Caries
 
-(TPD4 Reference, p313; flowchart read from page image)
+(TPD4 Reference, p313)
 1. First evidence is at the **orifice** of the fissure: **two bilateral lesions** in enamel on opposing cuspal inclines.
 2. The lesion progresses and the **depth of the fissure wall** becomes involved.
 3. The two lesions **coalesce into one at the base** of the fissure.
@@ -21857,7 +21890,7 @@ Five fissure types after Nagano with percentages, and a three-stage strip of fis
 | **Third** | Visible blue light | 430-490 µm as printed (**probable misprint for nm**) | Helioseal |
 | **Fourth** | Fluoride releasing | - | Seal right (Pulpdent) |
 
-### TOP Reference: Mitchell and Gordon (1990) (p241-242; read from page image)
+### TOP Reference: Mitchell and Gordon (1990) (p241-242)
 1. **Polymerization methods:** (a) self activation, mixing two components; (b) light activation. The four generations are listed under (b): ultraviolet light, self cure, visible light, fluoride releasing.
 2. **Resin systems:** BIS-GMA; urethane acrylate.
 3. **Filled and unfilled.**
@@ -21885,7 +21918,7 @@ BIS-GMA is the base resin of most commercial sealants; urethane dimethacrylate a
 7. Minimum irritation to tissues.
 8. Cariostatic action.
 
-### Table 26.1: Properties of an Ideal Sealant (TPD4 p315; read from page image)
+### Table 26.1: Properties of an Ideal Sealant (TPD4 p315)
 | Property | Ideal | Self cured | Light cured, unfilled | Light cured, filled |
 | :--- | :--- | :--- | :--- | :--- |
 | Penetration | High | Medium | Low-high | Low-medium |
@@ -22058,7 +22091,7 @@ Classification tree of sealants on five bases with one example each, and a ratin
 
 **Clinical judgement is based on:** age; oral hygiene; familial and individual caries history; fluoride environment and history; dietary habits; tooth type and morphology (TOP p242).
 
-### Clinical Guidelines, Fig. 6.5 (TOP p243; read from page image)
+### Clinical Guidelines, Fig. 6.5 (TOP p243)
 1. **Patient:** extensive caries in primary teeth: seal **all first permanent molars**. Special needs: medically compromised, mentally or physically handicapped, disadvantaged social background.
 2. **Tooth:** occlusal caries on one first permanent molar: seal the remaining sound ones. One or more first molars affected: seal **second permanent molars** as soon as sufficiently erupted. Seal **within 2 years of eruption**.
 3. **Do not seal if:** fissure caries-free for 4 years or longer; tooth cannot be isolated; proximal caries.
@@ -22081,7 +22114,7 @@ Classification tree of sealants on five bases with one example each, and a ratin
 
 ### Pit and Fissure Treatment Alternatives
 
-(TPD4 Reference, p315; read from page image)
+(TPD4 Reference, p315)
 
 | Diagnosis | Findings | Treatment |
 | :--- | :--- | :--- |
@@ -22096,7 +22129,7 @@ Classification tree of sealants on five bases with one example each, and a ratin
 ### Principle (TPD4 Reference, p316)
 Sealants for high-risk individuals or groups are part of an overall program: **twice-daily brushing** with toothpaste of at least **1,000 ppm fluoride**, and dietary advice. Maintenance matters; recall for high-risk children should **not exceed 12 months**.
 
-### The Cycle (TPD4 p323; flowchart read from page image)
+### The Cycle (TPD4 p323)
 1. **Caries risk assessment.** Not high risk: recall at an interval based on risk.
 2. **High risk:** assess the tooth.
 
@@ -22106,7 +22139,7 @@ Sealants for high-risk individuals or groups are part of an overall program: **t
 | **Sound, or demineralization confined to enamel** | Check moisture control. **Adequate:** resin-based sealant, check retention, recall within **12 months**. **Not adequate:** fluoride varnish, resin-based sealant or GIC; check retention of sealants; review within **6 months** |
 | **Suspicious** | Consider an additional test (radiograph; printed 'Radiographer'). **Caries into dentin:** restore. **No caries:** go to moisture control. **Not sure:** fluoride varnish, resin-based sealant (check retention) or open the suspicious fissure; review within **6 months**, then reassess |
 
-**Box note** *(TPD p293; the 4th edition prints only the flowchart, titled "A nonoperative approach to the management of suspicions lesions")*: a nonoperative approach to suspicious lesions is advocated. Intact sealants can slow or arrest them. Varnish can prevent caries, but specific evidence for suspicious lesions is lacking. Follow-up is essential for both.
+**Box note** *(TPD p293; TPD4 p323 prints only the flowchart, titled "A nonoperative approach to the management of suspicions lesions")*: a nonoperative approach to suspicious lesions is advocated. Intact sealants can slow or arrest them. Varnish can prevent caries, but specific evidence for suspicious lesions is lacking. Follow-up is essential for both.
 
 ### Sealant versus Preventive Restoration versus Restoration
 
@@ -22523,7 +22556,8 @@ Table 2 of the guideline names permanent molars only for the first two; its text
 Difficult isolation, partly erupted tooth: **hydrophilic** material such as GI. Dry site and long retention wanted: **resin-based** sealant. Follow the manufacturer's instructions; monitor materials with higher retention loss more often.
 
 ### Background Figures (p2)
-* **Noncavitated lesion:** "initial caries lesion development, before cavitation occurs. Noncavitated lesions are characterized by a change in color, glossiness, or surface structure as a result of demineralization before there is macroscopic breakdown in surface tooth structure."
+> **Noncavitated lesion:** "initial caries lesion development, before cavitation occurs. Noncavitated lesions are characterized by a change in color, glossiness, or surface structure as a result of demineralization before there is macroscopic breakdown in surface tooth structure."
+
 * NHANES 2011-2012: caries experience in permanent teeth **21 percent** at 6-11 years, **58 percent** at 12-19. At least one sealant: **41 percent** at 9-11, **43 percent** at 12-19 years.
 * **Primary prevention:** sealing sound fissures. **Secondary prevention:** arresting noncavitated lesions.
 
@@ -22619,12 +22653,13 @@ Bar chart of complete sealant retention from 92 percent at 1 year to 28 percent 
 
 ### Definitions
 
-| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Bacterial dental plaque** (WHO 1978) | "a specific but highly variable structural entity resulting from colonization and growth of microorganism consisting of various species and strains embedded on an extracellular matrix." | TPD4 p326 |
-| **Dental plaque** | "the nonmineralized microbial accumulation that adheres tenaciously to tooth surfaces, restorations, and prosthetic appliances; shows structural organization with predominance of filamentous forms; and is composed of an organic matrix derived from salivary glycoproteins and extracellular microbial products and cannot be removed by rinsing or water spray." | TPD4 p326 |
-| **Plaque control** | "Plaque control is the removal of plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces." | TPD4 p326 |
-| **Disclosing solution** | "It is a preparation in liquid, tablet, or lozenges that contains a dye or other coloring agent used to identify bacterial plaque deposits for instruction, evaluation, and research." | TPD4 p327 |
+> **Bacterial dental plaque (WHO, 1978):** "a specific but highly variable structural entity resulting from colonization and growth of microorganism consisting of various species and strains embedded on an extracellular matrix." (TPD4 p326)
+>
+> **Dental plaque:** "the nonmineralized microbial accumulation that adheres tenaciously to tooth surfaces, restorations, and prosthetic appliances; shows structural organization with predominance of filamentous forms; and is composed of an organic matrix derived from salivary glycoproteins and extracellular microbial products and cannot be removed by rinsing or water spray." (TPD4 p326)
+>
+> **Plaque control:** "Plaque control is the removal of plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces." (TPD4 p326)
+>
+> **Disclosing solution:** "It is a preparation in liquid, tablet, or lozenges that contains a dye or other coloring agent used to identify bacterial plaque deposits for instruction, evaluation, and research." (TPD4 p327)
 
 ### Types of Plaque and Why They Matter
 
@@ -22659,7 +22694,7 @@ Done by **professional removal**, by **patient-performed hygiene**, or both (TPD
 
 **Indications** (TPD4 p327): patient education; instruction about plaque control; self-assessment by the patient; evaluation of plaque control measures; assessment of the clinician; preparation of plaque indices.
 
-### Formulations (TPD4 p327; read from page image)
+### Formulations (TPD4 p327)
 | Name | Preparation |
 | :--- | :--- |
 | **Skinner solution** | Diluted tincture of iodine; water 15.0 mL |
@@ -22756,14 +22791,14 @@ Plain dye tells you someone walked there. Two-tone dye tells you when: red marks
 
 ### Definition and History
 
-> "A dentifrice is a substance used with a toothbrush to remove bacterial plaque, material alba, and debris from the gingiva and teeth for cosmetic and sanitary prevention and therapeutic purposes." (TPD4 Reference, p328)
+> **Dentifrice:** "A dentifrice is a substance used with a toothbrush to remove bacterial plaque, material alba, and debris from the gingiva and teeth for cosmetic and sanitary prevention and therapeutic purposes." (TPD4 Reference, p328)
 
 * **Ebers Papyrus**, Egyptian medical manual of about **1500 BC**, mentions dentifrice.
 * **Hippocrates** was the first to recommend dentifrices (TPD4 p328).
 
 ### Composition
 
-(TPD4 Reference, p328; table read from page image)
+(TPD4 Reference, p328)
 
 | Component | Percent | Use | Example |
 | :--- | :--- | :--- | :--- |
@@ -22916,7 +22951,7 @@ Toothpaste tube in proportional bands with the use and example of each component
 | **Head** | Working part; tufts of bristles or filaments |
 | **Shank** | Connects head and handle |
 
-| ADA specification (TPD4 p330; read from page image) | Value |
+| ADA specification (TPD4 p330) | Value |
 | :--- | :--- |
 | **Length** | 1 to 1.25 inches |
 | **Width** | 5/16 to 3/8 inch |
@@ -23084,7 +23119,7 @@ Manual toothbrush labelled head, shank and handle with ADA values, four circles 
 
 ### The Techniques
 
-(TPD4 Reference, p335; table read from page image)
+(TPD4 Reference, p335)
 
 | Method | Bristle placement | Motion | Advantages and disadvantages |
 | :--- | :--- | :--- | :--- |
@@ -23101,7 +23136,7 @@ Manual toothbrush labelled head, shank and handle with ADA values, four circles 
 
 ### When to Brush: Jenkins Concept
 
-(TPD4 Reference, p332, p344; graph read from page image)
+(TPD4 Reference, p332, p344)
 
 * Jenkins suggested that brushing **before a meal is optimal**.
 * **Reason:** saliva is a good **remineralizing agent**; it neutralizes and buffers the low pH caused by acidic foods and fermentable carbohydrates. Brushing **after** meals may remove saliva and reduce remineralization.
@@ -23243,7 +23278,7 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 
 ### Technique of Flossing
 
-### General Application (TPD4 p337; flowchart read from page image)
+### General Application (TPD4 p337)
 1. In healthy, properly contoured tissue the floss can go **2 to 3 mm below the tip of the papilla** without damage.
 2. Hold it firmly in a **diagonal or oblique** position.
 3. Guide it past the contact with a **gentle motion**.
@@ -23257,7 +23292,7 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 3. Use a gentle **zig-zag** motion. Do not snap. Contour around the side of the tooth.
 4. Slide up and down and under the gumline; a clean section for each tooth.
 
-### Circle Method *(TPD4 p337, p338; steps read from page image)*
+### Circle Method (TPD4 p337, p338)
 1. Take about **10 to 12 inches**; make a circle, about the size of an **orange**, that fits the fingers without the thumbs.
 2. **Double knot** it so that it does not slip; keep the knot to the left of the working area.
 3. Place the middle, ring and little fingers of both hands inside and keep it taut.
@@ -23312,7 +23347,8 @@ The usual interdental aids are **dental floss, interproximal brush, wooden tips,
 
 (TPD4 Reference, p339-340)
 
-* **Definition:** "Irrigation is the targeted application of a pulsated or steady stream of water or other irrigant for a cleansing and therapeutic purpose which can be done by the patient or the clinician."
+> **Oral irrigation:** "Irrigation is the targeted application of a pulsated or steady stream of water or other irrigant for a cleansing and therapeutic purpose which can be done by the patient or the clinician."
+
 * Cleans adherent bacteria and debris more effectively than brush and rinse; useful around **orthodontic appliances and fixed prostheses**.
 * As an adjunct to brushing it slows plaque and calculus and reduces gingival inflammation.
 * **Target:** loosely attached **subgingival** plaque.
@@ -23437,7 +23473,7 @@ A cloth cleans the front of a bookshelf. Tight books need a thin card slid betwe
 * **Spectrum:** gram-positive and gram-negative bacteria, yeasts, dermatophytes, some lipophilic viruses.
 * **Dose effect:** low concentration **bacteriostatic**, high concentration **bactericidal**.
 
-### Antibacterial Action *(flowchart read from page image)*
+### Antibacterial Action
 1. The bacterial cell is **negatively** charged.
 2. Cationic chlorhexidine is rapidly attracted and adsorbs to phosphate-containing compounds.
 3. The integrity of the cell membrane is altered.
@@ -23453,7 +23489,7 @@ Binds to teeth, mucosa, pellicle and saliva. After one rinse **saliva is antibac
 2. **Adsorption of plaque:** binds the bacterial surface in sublethal amounts.
 3. **Formation of plaque:** precipitates agglutination factors in saliva and displaces calcium from the matrix.
 
-> "Substantivity is the ability of an agent to be retained in the oral cavity and slowly released in its active form over an extended period of time." (TPD4 p341)
+> **Substantivity:** "Substantivity is the ability of an agent to be retained in the oral cavity and slowly released in its active form over an extended period of time." (TPD4 p341)
 
 **Disadvantages:** yellowish staining of teeth; alteration in taste.
 
@@ -23755,7 +23791,7 @@ The numbers 1 to 5 are added here for recall *(extra: the source uses bullets)*.
 
 ### Positions for Home Care
 
-(TPD4 Reference, p349, Fig 28.6; read from page image)
+(TPD4 Reference, p349, Fig 28.6)
 
 | Position | How it is done | Why |
 | :--- | :--- | :--- |
@@ -24031,7 +24067,7 @@ A shop sells one size. A tailor looks at the person first: a strap for the hand 
 ### Cycle (TOP Reference, p247)
 Enters the air by **volcanic action** and by wind lifting soil and water; returns as **dust, rain, snow and fog**; reaches water by **leaching** from soil and minerals.
 
-### Concentrations in TOP Fig. 6.8a (p248; read from page image)
+### Concentrations in TOP Fig. 6.8a (p248)
 | Lithosphere | Biosphere | Hydrosphere | Atmosphere |
 | :--- | :--- | :--- | :--- |
 | Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: 0.16 mg/m3 (as printed) |
@@ -24041,11 +24077,11 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 
 **Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
 
-[NOTE] Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it.
+Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it.
 
 ### Fluorosis Belts: India and the World
 
-### India (Susheela; range in drinking water, ppm) (TPD4 p353; read from page image)
+### India (Susheela; range in drinking water, ppm) (TPD4 p353)
 | Districts affected | States |
 | :--- | :--- |
 | **70-100 percent** | **Rajasthan** 0.10-10.0; **Gujarat** 1.5-13.0; **Andhra Pradesh** 0.4-29.0 |
@@ -24053,7 +24089,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 | **1-40 percent** | Jammu and Kashmir 0.5-4.21; West Bengal 1.1-14.47; Odisha 0.60-9.20; Kerala 0.2-5.40 |
 | **Not known** | Himachal Pradesh, Sikkim, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya, Goa |
 
-### Fluoride belts in TOP Fig. 6.11 (p269; read from page image)
+### Fluoride belts in TOP Fig. 6.11 (p269)
 | State | Districts affected | Maximum fluoride |
 | :--- | :--- | :--- |
 | Rajasthan | 27 | 40 |
@@ -24069,7 +24105,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 
 Endemic belts have ground water with **more than 4.00 ppm** (TOP p268).
 
-### Countries with endemic fluorosis (UNICEF) (TPD4 p353; read from page image)
+### Countries with endemic fluorosis (UNICEF) (TPD4 p353)
 Mexico, Argentina, Algeria, Libya, Morocco, Egypt, Senegal, Palestine, Jordan, Syria, Turkey, Iraq, Iran, United Arab Emirates, Ethiopia, Uganda, Kenya, Tanzania, Pakistan, India, Sri Lanka, Bangladesh, Thailand, China, Japan, Australia, New Zealand.
 
 ### Fluoride Content of Foods: TPD4 Reference
@@ -24094,7 +24130,7 @@ Mean content in ppm of common Indian foods; Lakdawala and Punekar, 1973 (TPD4 p3
 
 ### Fluoride Content of Foods: TOP Reference
 
-**Principal source is water.** Also plants, marine animals and dust. Dried mackerel and dried salmon **84.5 ppm**; potatoes **6.4 ppm**; tea average **97 ppm** (TOP p252). Tandon and Thomas 1989 (p253-255; tables read from page images):
+**Principal source is water.** Also plants, marine animals and dust. Dried mackerel and dried salmon **84.5 ppm**; potatoes **6.4 ppm**; tea average **97 ppm** (TOP p252). Tandon and Thomas 1989 (p253-255):
 
 ### Cold beverages (Table 6.12)
 | Drink | ppm | In 200 ml (micrograms, *extra: unit not printed*) |
@@ -24466,7 +24502,7 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
 | Mechanism | How it works |
 | :--- | :--- |
 | **1. Improved crystallinity** | Increases crystal size with less strain in the lattice, by converting **amorphous calcium phosphate into crystalline hydroxyphosphate** |
-| **2. Void theory** | Fluoride fills missing hydroxyl sites (see section 4) |
+| **2. Void theory** | Fluoride fills missing hydroxyl sites (see "Void Theory") |
 | **3. Acid solubility** | Fluorapatite (solubility constant printed **10.60**) is less soluble than hydroxyapatite (**10.55**), so more stable |
 | **4. Enzyme inhibition** | Inhibits **enolase**, a metalloenzyme, by complexing its divalent cation; inhibits glucose transport; also nonmetalloenzymes such as **phosphatases**: less acid |
 | **5. Suppressing the flora** | **Stannous fluoride** oxidizes the **thiol** group in bacteria and inhibits metabolism |
@@ -24619,12 +24655,13 @@ Void theory (calcium triangle with hydroxyl, void and fluoride) and the entry of
 
 ### Definitions
 
-| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Water fluoridation** | "It is defined as the upward adjustment of the concentration of fluoride ion in public water supply in such way that the concentration of fluoride ion in the water may be consistently maintained at one part per million (ppm) by weight." | TPD4 p357 |
-| **Community water fluoridation** | "Community water fluoridation in the process of adjusting the amount of fluoride in a community water supply to an optimum level for the prevention of dental caries." ("in" is printed for "is") | TOP p257 |
-| **Community water fluoridation** | "the process of adjusting the fluoride in community water supplies to optimal concentration for preventing caries" | AAPD Guideline, Policy p1 |
-| **School water fluoridation** | "School water fluoridation is the adjustment of the fluoride concentration of a school's water supply for caries prevention." | TOP p258 |
+> **Water fluoridation:** "It is defined as the upward adjustment of the concentration of fluoride ion in public water supply in such way that the concentration of fluoride ion in the water may be consistently maintained at one part per million (ppm) by weight." (TPD4 p357)
+>
+> **Community water fluoridation:** "Community water fluoridation in the process of adjusting the amount of fluoride in a community water supply to an optimum level for the prevention of dental caries." ("in" is printed for "is") (TOP p257)
+>
+> **Community water fluoridation:** "the process of adjusting the fluoride in community water supplies to optimal concentration for preventing caries" *(AAPD Guideline, Policy p1)*
+>
+> **School water fluoridation:** "School water fluoridation is the adjustment of the fluoride concentration of a school's water supply for caries prevention." (TOP p258)
 
 ### Compounds and Equipment
 
@@ -25460,7 +25497,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
 
 ### Fluoride Mouth Rinses
 
-(TOP Reference, p267-268; Table 6.21 read from page image)
+(TOP Reference, p267-268; Table 6.21)
 * Simple and frequent exposure at school or home; NaF, APF and SnF2 rinses cut caries by **20 to 50 percent**.
 * **Non-prescribed:** 0.05 percent NaF, about 225 ppm; swish vigorously **1 minute, once a day**, spit.
 * **Prescribed:** 0.2 percent NaF, about 900 ppm; supervised, **once a week**, 1 minute.
@@ -25499,7 +25536,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
 
 ### Reports on Slow Release
 
-(TOP Reference appendix 14b, 14c, p743-744; read from page images)
+(TOP Reference appendix 14b, 14c, p743-744)
 
 | Study | Material | Effect |
 | :--- | :--- | :--- |
@@ -25601,13 +25638,15 @@ A plant does better with a steady drip than with a bucket once a month. Paste tw
 
 ### Definitions
 
-| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Acute toxicity** | "Ingestion of large doses of fluoride at one time." | TPD4 p366 |
-| **Probably toxic dose (PTD)** | "Defined as the threshold dose that could cause serious or life-threatening systemic signs and symptoms" | TPD4 p366 |
-| **Chronic toxicity** | "It is defined as ingestion of variant doses of fluoride over a prolonged period of time." | TPD4 p367 |
-| **Chronic toxicity** | "Chronic toxicity is due to a long term ingestion of a smaller amount of fluoride which usually effect the hard tissue and kidney." | TOP p268 |
-| **Dental fluorosis** | "Dental fluorosis is a developmental disturbance of dental enamel, caused by successive exposures to high concentrations of fluoride during tooth development, leading to enamel with lower mineral content and increased porosity." | TPD4 p367 |
+> **Acute toxicity:** "Ingestion of large doses of fluoride at one time." (TPD4 p366)
+>
+> **Probably toxic dose (PTD):** "Defined as the threshold dose that could cause serious or life-threatening systemic signs and symptoms" (TPD4 p366)
+>
+> **Chronic toxicity:** "It is defined as ingestion of variant doses of fluoride over a prolonged period of time." (TPD4 p367)
+>
+> **Chronic toxicity:** "Chronic toxicity is due to a long term ingestion of a smaller amount of fluoride which usually effect the hard tissue and kidney." (TOP p268)
+>
+> **Dental fluorosis:** "Dental fluorosis is a developmental disturbance of dental enamel, caused by successive exposures to high concentrations of fluoride during tooth development, leading to enamel with lower mineral content and increased porosity." (TPD4 p367)
 
 ### Acute Toxicity: Doses
 
@@ -25621,7 +25660,7 @@ A plant does better with a steady drip than with a bucket once a month. Paste tw
 
 **Answer: act on 5 mg/kg**, the probably toxic dose. The TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** (p367).
 
-### CLD and STD by age (Table 6.23b) (TOP p270; read from page image)
+### CLD and STD by age (Table 6.23b) (TOP p270)
 | Age (years) | Weight (lb) | CLD (mg) | STD (mg) |
 | :--- | :--- | :--- | :--- |
 | 2 | 22 | 320 | 80 |
@@ -25677,7 +25716,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
 
 **Types:** dental and skeletal fluorosis (TPD4 p367).
 
-### Table 6.22 (TOP p268; read from page image)
+### Table 6.22 (TOP p268)
 | Effect | Dosage | Duration |
 | :--- | :--- | :--- |
 | Dental fluorosis | 2 times optimal | Until 5 years (excluding third molars) |
@@ -25697,7 +25736,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
 | **Nervous** | Nervousness, depression, tingling of fingers and toes, thirst, frequent urination; Li et al.: low IQ in children exposed to high fluoride |
 | **Other** | Arthritis, cataract, thyroid problems, fractures, urinary and gallstones |
 
-### Effect on enamel formation by plasma peak (TOP appendix 14a, p743; read from page image)
+### Effect on enamel formation by plasma peak (TOP appendix 14a, p743)
 | Stage | Fluoride (micromol/L) | Effect |
 | :--- | :--- | :--- |
 | **Cell proliferation** | 1 and above; 3 and above | Cell inhibition, cell death; delayed differentiation, epithelial-mesenchymal interaction affected (row alignment is loose in print) |
@@ -25736,7 +25775,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
 Named: Dean, Thylstrup and Fejerskov, Horowitz, Moller, FDI (TPD4 p367).
 
 ### Dean's index
-**1934**; all tooth surfaces, good natural light, child facing a window (TPD4 p369). TOP gives the **1945** version (p744; read from page image).
+**1934**; all tooth surfaces, good natural light, child facing a window (TPD4 p369). TOP gives the **1945** version (p744).
 
 | Score | Grade | TPD4 criteria (p369) | TOP description (p744) |
 | :--- | :--- | :--- | :--- |
@@ -25876,10 +25915,9 @@ One tablet cures, a full bottle harms. Too much at once is an emergency; a littl
 
 ### Definition and Background
 
-| Definition (verbatim) | Source |
-| :--- | :--- |
-| "It is the process of removing excess, naturally occurring fluorides from drinking water in order to reduce the prevalence and severity of dental fluorosis." | TPD4 p369 |
-| "Defluoridation is a scientific means to improve the quality of water with high fluoride concentration by adjusting the optimum level in drinking water." | TOP p270 |
+> **Defluoridation:** "It is the process of removing excess, naturally occurring fluorides from drinking water in order to reduce the prevalence and severity of dental fluorosis." (TPD4 p369)
+>
+> **Defluoridation:** "Defluoridation is a scientific means to improve the quality of water with high fluoride concentration by adjusting the optimum level in drinking water." (TOP p270)
 
 * **WHO 1963** optimum: **0.7 to 1.2 ppm** (TPD4 p369). Target: **less than 1 mg/L** (TOP p270).
 * **NEERI, Nagpur**, began in **1961** (TPD4 p369).
@@ -26031,6 +26069,8 @@ Domestic Nalgonda bucket with the three chemicals in sequence and the times.
 
 ### Likely questions
 
+The molecular targets and trials of the caries vaccine are in the Chapter 38 topic; this topic covers TOP section 6.6. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Discuss newer methods of caries prevention.
@@ -26049,10 +26089,6 @@ Domestic Nalgonda bucket with the three chemicals in sequence and the times.
 3. Microdentistry
 4. Teledentistry
 5. Transgenic plants.
-
-### Definitions
-
-*The molecular targets and trials of the caries vaccine are in the Chapter 38 topic; this topic covers TOP section 6.6.*
 
 ### Antiplaque Agents
 
@@ -26091,7 +26127,7 @@ Domestic Nalgonda bucket with the three chemicals in sequence and the times.
 
 ### Caries Vaccine: Definition and Basis
 
-**Definition** *(TOP p276; read from page image):* "a suspension of attenuated or killed micro-organisms administered for the prevention, amelioration or treatment of infectious diseases" (Stedman's dictionary, 1990).
+> **Vaccine:** "a suspension of attenuated or killed micro-organisms administered for the prevention, amelioration or treatment of infectious diseases" (Stedman's dictionary, 1990). (TOP p276)
 
 * **Concept:** mutans streptococci are the key organisms, so prevent their **colonization**.
 * **How it works:** first exposure makes **B and T memory cells**; a later attack meets a faster, stronger **secondary immune response**.
@@ -26438,7 +26474,8 @@ Cavitated lesion with SDF: silver ions killing bacteria (zombie effect), silver 
 
 (TPD4 Reference, p1052-1053)
 
-* **Definition:** "Placement of GIC over the SDF-treated lesion is termed as silver modified atraumatic restorative technique (SMART)."
+> **Silver modified atraumatic restorative technique (SMART):** "Placement of GIC over the SDF-treated lesion is termed as silver modified atraumatic restorative technique (SMART)."
+
 * **Timing:** place the glass ionomer **several hours or days** after SDF, because the **ammonia** in the wet medicament can be **corrosive to glass**.
 * **Composite over SDF:** silver particles in the tubules may cause **bonding problems**.
 * **Indirect pulp capping:** in one **in vivo** study SDF remineralized as well as glass ionomer and calcium hydroxide; an **in vitro** study reported the opposite. More research is needed.
@@ -26557,13 +26594,15 @@ You first paint the rust stopper and let it dry. Fill it with putty too soon and
 
 ### Definitions
 
-| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Boucher OC** | "a tendency toward an act or an act that has become a repeated performance, relatively fixed, consistent, easy to perform, and almost automatic." | TPD4 Reference, p379 |
-| **Dorland (1957)** | "a fixed or constant practice established by frequent repetition." | TPD4 p379; TOP Reference, p434 |
-| **Buttersworth (1961)** | "frequent or constant practice or acquired tendency which has been fixed by frequent repetitions." | TPD4 p379; TOP p434 ("repetition") |
-| **Mathewson (1982)** | "Oral habits are learned patterns of muscular contractions." | TPD4 p379; TOP p434 |
-| **TOP's own** | "a settled tendency in response to a specific cause resulting from repeated learning." | TOP p434 |
+> **Habit (Boucher OC):** "a tendency toward an act or an act that has become a repeated performance, relatively fixed, consistent, easy to perform, and almost automatic." (TPD4 p379)
+>
+> **Habit (Dorland, 1957):** "a fixed or constant practice established by frequent repetition." (TPD4 p379; TOP p434)
+>
+> **Habit (Buttersworth, 1961):** "frequent or constant practice or acquired tendency which has been fixed by frequent repetitions." (TOP prints "repetition") (TPD4 p379; TOP p434)
+>
+> **Habit (Mathewson, 1982):** "Oral habits are learned patterns of muscular contractions." (TPD4 p379; TOP p434)
+>
+> **Habit (TOP's own):** "a settled tendency in response to a specific cause resulting from repeated learning." (TOP p434)
 
 ### Why Habits Matter
 
@@ -26619,7 +26658,7 @@ You first paint the rust stopper and let it dry. Fill it with putty too soon and
 
 ### TOP Classification by Cause (Flow Chart 9.1)
 
-(TOP Reference, p435, read from page image)
+(TOP Reference, p435)
 
 | Group | Subgroup | Examples |
 | :--- | :--- | :--- |
@@ -26630,7 +26669,7 @@ You first paint the rust stopper and let it dry. Fill it with putty too soon and
 
 ### Interplay of Habits
 
-(TPD4 Reference, p397, flowchart read from page image)
+(TPD4 Reference, p397)
 
 Habits feed each other, so one child may show three together.
 
@@ -26737,8 +26776,9 @@ Walk the same line across a lawn every day and a path appears; soon the feet fol
 
 ### Definition and Classification
 
-* **TPD4 Reference (p380):** "Thumb sucking is defined as the placement of the thumb in varying depths into the mouth."
-* **TOP Reference (p435):** "Thumb sucking can be defined as placement of the thumb into various depths into the mouth." Thumb and finger sucking together are **digit sucking**; non-nutritive sucking also involves pacifiers, hair, etc.
+> **Thumb sucking:** "Thumb sucking is defined as the placement of the thumb in varying depths into the mouth." (TPD4 Reference, p380)
+
+> **Thumb sucking:** "Thumb sucking can be defined as placement of the thumb into various depths into the mouth." Thumb and finger sucking together are **digit sucking**; non-nutritive sucking also involves pacifiers, hair, etc. (TOP Reference, p435)
 
 | Type | Meaning |
 | :--- | :--- |
@@ -26762,7 +26802,7 @@ Walk the same line across a lawn every day and a path appears; soon the feet fol
 
 ### Johnson's Classification of NNS Habits (1993)
 
-(TOP Reference, p436-437, Table 9.8, read from page image)
+(TOP Reference, p436-437, Table 9.8)
 
 | Level | Who and when |
 | :--- | :--- |
@@ -26809,7 +26849,7 @@ Walk the same line across a lawn every day and a path appears; soon the feet fol
 
 ### Epidemiology
 
-(TOP Reference, p438, Table 9.9, read from page image)
+(TOP Reference, p438, Table 9.9)
 
 | Variable | Finding | Study |
 | :--- | :--- | :--- |
@@ -26868,7 +26908,7 @@ Walk the same line across a lawn every day and a path appears; soon the feet fol
 
 ### Dentofacial Changes
 
-*(TPD4 Reference, p383, flowchart; TOP Reference, p443, Table 9.10, Johnson and Larson 1993; both read from page images)*
+*(TPD4 Reference, p383, flowchart; TOP Reference, p443, Table 9.10, Johnson and Larson 1993)*
 
 | Area | Changes |
 | :--- | :--- |
@@ -27244,12 +27284,13 @@ Snatch a toy and the child holds tighter. Offer another one, like the roller of 
 
 ### Definitions
 
-| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Tulley (1969)** | "the forward movement of the tongue tip between the teeth to meet the lower lip during deglutition and in sounds of speech, so that the tongue lies interdentally" | TPD4 Reference, p388; TOP Reference, p446 ("becomes interdental") |
-| **Brauer (1965)** | "A tongue thrust was said to be present if the tongue was observed thrusting between, and the teeth did not close in centric occlusion during deglutition." | TOP p446 |
-| **Barber (1975)** | "Tongue thrust is an oral habit pattern related to the persistence of an infantile swallow pattern during childhood and adolescence and thereby produces an open bite and protrusion of the anterior tooth segments." | TOP p446 |
-| **Schneider (1982)** | Tongue thrust is placement of the tongue between the anterior teeth and against the lower lip during swallowing | TOP p446-447, line partly covered in the scan, so not quoted word for word |
+> **Tongue thrust (Tulley, 1969):** "the forward movement of the tongue tip between the teeth to meet the lower lip during deglutition and in sounds of speech, so that the tongue lies interdentally" (TOP prints "becomes interdental") (TPD4 p388; TOP p446)
+>
+> **Tongue thrust (Brauer, 1965):** "A tongue thrust was said to be present if the tongue was observed thrusting between, and the teeth did not close in centric occlusion during deglutition." (TOP p446)
+>
+> **Tongue thrust (Barber, 1975):** "Tongue thrust is an oral habit pattern related to the persistence of an infantile swallow pattern during childhood and adolescence and thereby produces an open bite and protrusion of the anterior tooth segments." (TOP p446)
+>
+> **Tongue thrust (Schneider, 1982):** "Tongue thrust is a forward placement of the tongue between the anterior teeth and against the lower lip during swallowing." (TOP p446-447)
 
 It is the **most controversial** of all oral habits (TPD4 p388).
 
@@ -27638,7 +27679,8 @@ First practise the new movement slowly and on purpose, then do it so often that 
 
 ### Definition and Classification
 
-* **Sassouni (1971):** "habitual respiration through the mouth instead of nose" (TPD4 Reference, p392; TOP Reference, p453).
+> **Mouth breathing (Sassouni, 1971):** "habitual respiration through the mouth instead of nose" (TPD4 Reference, p392; TOP Reference, p453)
+
 * **Merle (1980)** suggested the term **oro-nasal breathing** (TOP p453).
 
 ### Finn, 1987 (TPD4 p392; TOP p453)
@@ -27872,11 +27914,11 @@ The tongue is the pole that holds the palate wide. Mouth breathing drops the pol
 
 ### Definitions
 
-| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Ramfjord (1966)** | "the habitual grinding of teeth when an individual is not chewing or swallowing." | TPD4 Reference, p394; TOP Reference, p457 |
-| **Rubina (1986)** | "Bruxism is the term used to indicate nonfunctional contact of teeth which may include clenching, gnashing, grinding and tapping of teeth." | TOP p457 |
-| **Vanderas (1995)** | "Nonfunctional movement of the mandible with or without an audible sound occurring during the day or night." | TOP p458 |
+> **Bruxism (Ramfjord, 1966):** "the habitual grinding of teeth when an individual is not chewing or swallowing." (TPD4 p394; TOP p457)
+>
+> **Bruxism (Rubina, 1986):** "Bruxism is the term used to indicate nonfunctional contact of teeth which may include clenching, gnashing, grinding and tapping of teeth." (TOP p457)
+>
+> **Bruxism (Vanderas, 1995):** "Nonfunctional movement of the mandible with or without an audible sound occurring during the day or night." (TOP p458)
 
 ### Types and Occurrence
 
@@ -28021,8 +28063,10 @@ The engine runs all night against a locked brake: the pads (teeth), the hinges (
 
 ### Lip Habit: Definition and Classification
 
-* **TPD4 Reference (p394):** "a habit that involves manipulation of lips and perioral structures".
-* **TOP Reference (p461):** "Habits that involve manipulation of the lips and perioral structures are termed as lip habits."
+> **Lip habit:** "a habit that involves manipulation of lips and perioral structures". (TPD4 Reference, p394)
+
+> **Lip habit:** "Habits that involve manipulation of the lips and perioral structures are termed as lip habits." (TOP Reference, p461)
+
 * Either lip, **lower lip** predominates. Lip sucking is a **compensatory** activity from excessive overjet and difficulty in closing the lips in deglutition (TOP p461).
 
 | Type | Description |
@@ -28067,7 +28111,8 @@ The engine runs all night against a locked brake: the pads (teeth), the hinges (
 
 (TOP Reference, p463)
 
-* **Definition:** "an abnormal habit of keeping or biting the cheek muscles in between the upper and lower posterior teeth."
+> **Cheek biting:** "an abnormal habit of keeping or biting the cheek muscles in between the upper and lower posterior teeth."
+
 * **Features:** ulcer at the **level of occlusion**, open bite, tooth malposition in the buccal segment.
 * **Treatment:** removable **crib** or vestibular screen.
 
@@ -28090,8 +28135,11 @@ Mild cases need **no treatment** (TOP). Make the child aware; no scolding, naggi
 
 ### Self-Injurious Habits: Definition and Types
 
+> **Self-injurious habits:** "Repetitive acts that result in physical damage to the individual" (TPD4 Reference, p396; TOP Reference, p465)
+
+> **Self-injurious habits:** "Self-injurious habits are those in which the patient enjoys inflicting damage to himself." (TOP Reference, p463)
+
 * **Synonyms:** masochistic, sado-masochistic, self-mutilating habits *(both)*.
-* **Definition:** "Repetitive acts that result in physical damage to the individual" (TPD4 Reference, p396; TOP Reference, p465). The patient enjoys inflicting damage to himself (TOP p463).
 * Rare in normal children; **10 to 20 percent** in mentally retarded children *(both)*.
 
 | Etiology | Detail |
@@ -28558,9 +28606,9 @@ All values in degrees.
 | **Incisor-mandibular plane angle** | Long axis of the lower incisor with the mandibular plane | 1.4 | -8.5 to 7 | **Increased:** lower incisor proclination |
 | **Upper incisor to A-Pog** | Linear: incisal edge of maxillary central incisor to line A-Pog | 2.7 mm | -1 to 5 mm | **More:** upper incisor proclination |
 
-**Occlusal plane as Downs described it:** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." (p405)
+> **Occlusal plane (Downs):** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." (p405)
 
-**Interincisal angle, as introduced by WB Downs:** "A measurement of the degree of procumbency of the incisor teeth" (p405).
+> **Interincisal angle (Downs):** "A measurement of the degree of procumbency of the incisor teeth" (p405)
 
 ### Reference Table and Print Points
 
@@ -28741,7 +28789,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
 
 ### Tweed Analysis
 
-"A set of three angular measurements (which constitute what has come to be known as the **Tweed triangle**), introduced by CH Tweed in **1946**." (TPD4 Reference, p409)
+> **Tweed analysis:** "A set of three angular measurements (which constitute what has come to be known as the Tweed's triangle), introduced by CH Tweed's in 1946" (TPD4 p409)
 
 | Angle | Formed by | Mean |
 | :--- | :--- | :--- |
@@ -28863,13 +28911,17 @@ Nasion is the pole; A and B are flags hanging from it. ANB is the gap between th
 
 ### Definitions
 
-(TOP Reference, p371; read from the page image)
+(TOP Reference, p371)
 
-* **Incipient:** "Beginning to exist or coming to existence."
-* **Malocclusion:** "Such malposition and contact of maxillary and mandibular teeth as to interfere with the highest efficiency during excursive movements of jaws which are essential for mastication and normal functions."
-* **Incipient malocclusion:** "A incipient malocclusion may be defined as a condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship."
-* **Diagnosis:** "Diagnosis is the study and interpretation of data concerning a clinical problem in order to determine the presence or absence of an abnormality."
-* **Graber (1994):** "the goal of the diagnostic process is to produce a list of all the patient's problems and to state them clearly and concisely" (p372).
+> **Incipient:** "Beginning to exist or coming to existence."
+
+> **Malocclusion:** "Such malposition and contact of maxillary and mandibular teeth as to interfere with the highest efficiency during excursive movements of jaws which are essential for mastication and normal functions."
+
+> **Incipient malocclusion:** "A incipient malocclusion may be defined as a condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship."
+
+> **Diagnosis:** "Diagnosis is the study and interpretation of data concerning a clinical problem in order to determine the presence or absence of an abnormality."
+
+> **Diagnosis (Graber, 1994):** "the goal of the diagnostic process is to produce a list of all the patient's problems and to state them clearly and concisely" (p372)
 
 ### Types of Incipient Malocclusion
 
@@ -28957,7 +29009,7 @@ Nasion is the pole; A and B are flags hanging from it. ANB is the gap between th
 | **Cotton (butterfly) test**, cotton over the upper lip below the nostrils | Cotton **flutters down**; also detects unilateral nasal blocking | No flutter |
 | **Water test**, mouth filled with water | Retained with ease | Finds it difficult |
 
-**Speech difficulties indicating dental problems (Bell 1980)** (Table 9.2, p379; read from the page image)
+**Speech difficulties indicating dental problems (Bell 1980)** (Table 9.2, p379)
 
 | Speech sound | Type | Dental problem |
 | :--- | :--- | :--- |
@@ -28971,7 +29023,7 @@ Nasion is the pole; A and B are flags hanging from it. ANB is the gap between th
 
 ### Functional Assessment: Swallowing and Occlusal Interference
 
-**Differential diagnosis of swallowing types** (TOP Reference, Table 9.3, p379; read from the page image)
+**Differential diagnosis of swallowing types** (TOP Reference, Table 9.3, p379)
 
 | Signs and symptoms | Infantile | Mature | Simple tongue thrust | Complex tongue thrust | Retained infantile |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -29123,7 +29175,7 @@ An incipient malocclusion is a dark cloud, not yet a storm. History, structure a
 2. After the permanent **maxillary incisors** begin to erupt: **age 6.5**.
 3. After the permanent **maxillary lateral incisors** begin to erupt: **age 7.5 to 8**.
 
-**Leighton's prediction (1971)** (p382; read from the page image)
+**Leighton's prediction (1971)** (p382)
 
 | Spacing in deciduous dentition | Chance of crowding in permanent dentition |
 | :--- | :--- |
@@ -29164,7 +29216,7 @@ An incipient malocclusion is a dark cloud, not yet a storm. History, structure a
 
 By **3 years** the occlusion of the 20 primary teeth is usually established (TOP Reference, p383).
 
-**Second primary molar relationship** (Table 9.4, p384; read from the page image)
+**Second primary molar relationship** (Table 9.4, p384)
 
 | Primary terminal plane | Initial permanent first molar occlusion | Final occlusion |
 | :--- | :--- | :--- |
@@ -29201,7 +29253,7 @@ Each column is a share of all children, so read the columns down; the final colu
 | **Supernumerary teeth** | About **0.3 percent** of children in the primary dentition |
 | **Ectopic eruption** | See definition below. Commonest at the **upper first permanent molar**, resorbing the deciduous second molar roots; also mandibular anteriors |
 
-**Ectopic eruption, definition:** "The situation where the erupting permanent tooth causes resorption of primary tooth due to improper direction of eruption can be termed as ectopic eruption." (p387)
+> **Ectopic eruption:** "The situation where the erupting permanent tooth causes resorption of primary tooth due to improper direction of eruption can be termed as ectopic eruption." (p387)
 
 **Functional malocclusion** (p386-387): interferences prompt a reflex shift of the mandible to a position dictated by the cusps. Important because it can affect future growth and distort the alveolar arches.
 
@@ -29212,7 +29264,7 @@ Each column is a share of all children, so read the columns down; the final colu
 **Factors influencing drift**
 
 * **Crowding:** directly related to the rate and extent of drift. Little or none in an uncrowded arch; quick in a crowded arch.
-* **Tooth extracted** (table, p386; read from the page image)
+* **Tooth extracted** (table, p386)
 
 | Primary tooth extracted | Mesial drift | Distal drift |
 | :--- | :--- | :--- |
@@ -29323,8 +29375,9 @@ Each stage bends the tree a little: birth, feeding, habits, lost teeth. A small 
 
 (TPD4 Reference, p411)
 
-* **Graber (1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
-* **Proffit and Ackerman (1980):** "the prevention of potential interference with occlusal development."
+> **Preventive orthodontics (Graber, 1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
+
+> **Preventive orthodontics (Proffit and Ackerman, 1980):** "the prevention of potential interference with occlusal development."
 
 **Preventive or interceptive?** The same procedure can be either; the **timing** differs. Extracting a supernumerary tooth **before** it displaces others is preventive; extracting it **after** signs of malocclusion appear is interceptive. The definitions of `TOP Reference` are in the Chapter 35 topic on preventive and interceptive orthodontics.
 
@@ -29425,7 +29478,9 @@ Should ideally begin in the **prenatal period** and continue till at least **6 y
 
 ### Space Maintenance
 
-**Definition** (TPD4 Reference, p416): "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
+> **Space maintainer:** "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." (TPD4 Reference, p416)
+
+Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
 
 **Factors affecting planning** (p416): time elapsed since tooth loss; dental age; thickness of bone covering the unerupted teeth; sequence of eruption; delayed eruption of permanent teeth; congenital absence of a permanent tooth.
 
@@ -29528,9 +29583,11 @@ Nothing is wrong with the traffic yet. You only remove fallen branches, keep the
 
 (TPD4 Reference, p418)
 
-* **American Association of Orthodontists:** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
-* **Graber:** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
-* **Ackerman and Proffit (1980):** "Elimination of existing interferences with the key factors involved in the development of the dentition."
+> **Interceptive orthodontics (American Association of Orthodontists):** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
+
+> **Interceptive orthodontics (Graber):** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
+
+> **Interceptive orthodontics (Ackerman and Proffit, 1980):** "Elimination of existing interferences with the key factors involved in the development of the dentition."
 
 **TOP's concept** (TOP Reference, p412): it revolves around **minor problems** during development of the dentition which, if untreated, may increase in complexity. Procedures start once the problem is detected, at an early stage, so it is the **secondary level of prevention**. Common problems: space regaining, crowding, crossbites, midline diastemas and orthopedic guidance.
 
@@ -29608,7 +29665,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
 
 **Habits** (TPD4 Reference, p421): actions involving the teeth and other oral or perioral structures, "repeated often enough to have a profound and deleterious effect on the dentofacial structures." Details in Chapter 30.
 
-**Chart of common habits** (Fig. 32.20, p421; read from the page image)
+**Chart of common habits** (Fig. 32.20, p421)
 
 | Habit | Clinical features | Management shown |
 | :--- | :--- | :--- |
@@ -29893,18 +29950,18 @@ Scale of crowding in millimetres with the management at each level, and disking 
 
 ### Definitions and Classification
 
-**TPD4:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." (TPD4 Reference, p418)
+> **Anterior crossbite:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." (TPD4 Reference, p418)
 
-**TOP:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." (TOP Reference, p419)
+> **Anterior crossbite:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." (TOP Reference, p419)
 
 **Classification**
 
 * **TPD4** (p418), anterior: **dentoalveolar, functional, skeletal**.
-* **TOP** (p419, chart read from the page image): anterior or posterior; unilateral or bilateral; true or functional; combination of the above.
+* **TOP** (p419): anterior or posterior; unilateral or bilateral; true or functional; combination of the above.
 
 ### Etiology
 
-May be dental, skeletal or a combination (TOP Reference, Table 9.6, p420; read from the page image)
+May be dental, skeletal or a combination (TOP Reference, Table 9.6, p420)
 
 | Anterior crossbite | Posterior crossbite |
 | :--- | :--- |
@@ -30083,13 +30140,13 @@ Tongue blade therapy at 45 degrees and Catalan's lower inclined plane correcting
 
 ### Definition
 
-**Maxillary midline diastema:** "a space greater than 0.5 mm between the proximal surfaces of adjacent teeth." (TOP Reference, p426)
+> **Maxillary midline diastema:** "a space greater than 0.5 mm between the proximal surfaces of adjacent teeth." (TOP Reference, p426)
 
 A common complaint. Incidence varies culturally, racially and with age.
 
 ### Etiology and Treatment Plan
 
-(TOP Reference, Table 9.7, p425; read from the page image)
+(TOP Reference, Table 9.7, p425)
 
 | Etiology | Treatment plan |
 | :--- | :--- |
@@ -30216,9 +30273,11 @@ Midline diastema with a low frenum, and the result after closure, frenectomy and
 
 ### Definitions
 
-* **TPD4:** "A myofunctional appliance is defined as an appliance that harnesses the natural forces of the orofacial musculature and transmits it to the teeth and alveolar bone in a predetermined direction." (TPD4 Reference, p424)
-* **Frankel (1974):** "A functional appliance can be defined as a removable or fixed appliance which favourably changes the soft tissue environment." (TOP Reference, p428)
-* **Mills (1991):** "A functional appliance can be defined as a removable or fixed appliance which changes the position of the mandible so as to transmit forces generated by the stretching of the muscles, fascia and/or periosteum, through the acrylic and wirework to the dentition and the underlying skeletal structures." (TOP p428)
+> **Myofunctional appliance:** "A myofunctional appliance is defined as an appliance that harnesses the natural forces of the orofacial musculature and transmits it to the teeth and alveolar bone in a predetermined direction." (TPD4 Reference, p424)
+
+> **Functional appliance (Frankel, 1974):** "A functional appliance can be defined as a removable or fixed appliance which favourably changes the soft tissue environment." (TOP Reference, p428)
+
+> **Functional appliance (Mills, 1991):** "A functional appliance can be defined as a removable or fixed appliance which changes the position of the mandible so as to transmit forces generated by the stretching of the muscles, fascia and/or periosteum, through the acrylic and wirework to the dentition and the underlying skeletal structures." (TOP p428)
 
 **Fixed orthodontic versus functional** (TOP p428): fixed appliances generate **mechanical** forces on teeth; functional appliances tap **neuromuscular activity** to alter stresses on teeth and jaw bones.
 
@@ -30448,7 +30507,7 @@ Classification tree of functional appliances with one example of each type.
 
 ### Vestibular Screen: Fabrication
 
-*(TPD4 Reference, fabrication flow chart, p426; read from the page image)*
+*(TPD4 Reference, fabrication flow chart, p426)*
 
 1. Take impressions of the upper and lower arch and make **plaster models**.
 2. Articulate the models and cover the **labial surfaces** with **2 to 3 mm of wax**.
@@ -30582,7 +30641,9 @@ Loose fit, so the patient moves the mandible forward to engage it: **elevator mu
 
 ### Construction Bite
 
-**Definition** (TPD4 Reference, p427): "The construction bite is an intermaxillary wax record used to relate the mandible to the maxilla in three dimensions of space." The mandible is moved forward and the bite opened.
+> **Construction bite:** "The construction bite is an intermaxillary wax record used to relate the mandible to the maxilla in three dimensions of space." (TPD4 Reference, p427)
+
+The mandible is moved forward and the bite opened.
 
 | Author | Horizontal | Vertical |
 | :--- | :--- | :--- |
@@ -31156,7 +31217,7 @@ Worn **full time**, average **6 to 9 months**. Overjet and overbite are normally
 
 ### Clark Cephalometric Analysis
 
-*(TPD4 Reference, box, p432; norms read from the page image; new in the 4th edition)*
+*(TPD4 Reference, box, p432; new in the 4th edition)*
 
 * **Coben (1955):** superimposing tracings on the **anterior cranial base** ignores growth at the primary growth site in the base of the skull, the **spheno-occipital synchondrosis**, which has the fundamental influence on facial growth.
 * Growth of the head is observed more accurately by superimposition at **basion**.
@@ -31394,7 +31455,7 @@ Headgear and chin cap are reins that hold a jaw back. The pendulum is a swing th
 
 ### Definition and Types
 
-**Definition** (TPD4 Reference, p436): "Model analysis can be defined as the study of maxillary and mandibular arches in all the three planes of space (sagittal, vertical, transverse) and is a valuable tool in orthodontic diagnosis and treatment planning."
+> **Model analysis:** "Model analysis can be defined as the study of maxillary and mandibular arches in all the three planes of space (sagittal, vertical, transverse) and is a valuable tool in orthodontic diagnosis and treatment planning." (TPD4 Reference, p436)
 
 * Shows the occlusion from all aspects; allows measurement of teeth, dental arches and basal bone for **space analysis**.
 * Main advantage over other aids: a **three-dimensional view**.
@@ -31419,7 +31480,7 @@ The primary dentition column is new in the 4th edition.
 
 **Uses** (p436): is the arch narrow or normal; is lateral expansion needed; how much expansion is possible at premolars and molars.
 
-**Procedure** *(flow chart, p437; read from the page image)*
+**Procedure** *(flow chart, p437)*
 
 | Step | Value | How |
 | :--- | :--- | :--- |
@@ -31550,7 +31611,7 @@ Upper arch with premolar width A, molar width B and Korkhaus perpendicular C.
 
 ### Arch Perimeter Analysis: Procedure
 
-An **upper arch** analysis of the difference between basal bone and tooth material *(TPD4 Reference, p438; flow chart read from the page image)*. It gives the extent of the discrepancy.
+An **upper arch** analysis of the difference between basal bone and tooth material (TPD4 Reference, p438). It gives the extent of the discrepancy.
 
 1. **Tooth material:** add the mesiodistal widths of all teeth from **second premolar to second premolar** (54321/12345).
 2. **Arch perimeter:** lay a **brass wire** from the buccal line angle of one upper first permanent molar, along the premolar contacts and through the **incisive papilla** on an imaginary repositioned arch form, through the opposite premolars, to the mesiobuccal line angle of the other first molar.
@@ -31574,7 +31635,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
 
 **Idea** (TPD4 Reference, p439): crowding is not only due to tooth size but also to an inadequate **apical base**: a deficiency in arch **width** rather than arch length. He devised a formula to see whether the **apical base** can accommodate the teeth: he related the total width of the **12 teeth anterior to the second molars** to the arch width at the first premolars. Done in **both arches**.
 
-**Procedure** *(flow chart, p439-440; read from the page image)*
+**Procedure** *(flow chart, p439-440)*
 
 | Measure | How |
 | :--- | :--- |
@@ -31689,7 +31750,7 @@ Arch with the brass wire, plus scales for discrepancy and PMBAW percent.
 
 ### Bolton's Analysis: Procedure
 
-Also called **Bolton's tooth size ratio analysis** *(TPD4 Reference, p438-439; flow chart read from the page image)*. He studied the interarch effects of tooth size discrepancy. An average proportion between upper and lower teeth creates a normal **overjet and overbite**.
+Also called **Bolton's tooth size ratio analysis** (TPD4 Reference, p438-439). He studied the interarch effects of tooth size discrepancy. An average proportion between upper and lower teeth creates a normal **overjet and overbite**.
 
 1. **Sum of mandibular 12** and **sum of maxillary 12:** all teeth mesial to the second permanent molars.
 2. **Overall ratio = mandibular 12 / maxillary 12 x 100**
@@ -31731,7 +31792,7 @@ Also called **Bolton's tooth size ratio analysis** *(TPD4 Reference, p438-439; f
 
 ### Peck and Peck Index
 
-*(TPD4 Reference, p440; flow chart read from the page image)*
+(TPD4 Reference, p440)
 
 * Done on the **lower arch**. Persons with ideal incisor alignment had a smaller mesiodistal and a comparatively larger labiolingual width than persons with crowding.
 * Measure each lower incisor: mesiodistal (**MD**) and labiolingual or faciolingual (**LL/FL**) width.
@@ -31853,7 +31914,7 @@ TOP gives the same proportion as its radiographic method (TOP Reference, p395).
 
 ### Hixon and Oldfather's Method
 
-*(TPD4 Reference, p440; flow chart read from the page image)*
+(TPD4 Reference, p440)
 
 1. Mesiodistal widths of the mandibular **central and lateral incisor** from the cast.
 2. Width of the **premolars** from periapical radiographs, **paralleling technique**.
@@ -31864,7 +31925,7 @@ The chart is not printed in TPD4 Reference. It is in TOP (TOP Reference, p395), 
 
 ### Nance Carey's Analysis
 
-*(TPD4 Reference, p440; flow chart read from the page image)*
+(TPD4 Reference, p440)
 
 1. Measure the mesiodistal width of the **erupted** permanent teeth.
 2. Measure each **unerupted** canine and premolar on **IOPA** radiographs.
@@ -31874,7 +31935,7 @@ The chart is not printed in TPD4 Reference. It is in TOP (TOP Reference, p395), 
 
 ### Tanaka-Johnston Analysis (1974)
 
-*(TPD4 Reference, p443-444; flow chart read from the page image)*
+(TPD4 Reference, p443-444)
 
 1. From one first permanent molar to the other, measure the arch in **segments** over the contact points.
 2. Add them: **total arch circumference**.
@@ -32021,7 +32082,7 @@ A shadow is bigger than the hand. If you know the real hand and its shadow, you 
 
 **Principle** (TPD4 Reference, p441): there is a high correlation between the sizes of different teeth in the same individual, so the teeth present predict the unerupted ones.
 
-**Procedure** *(flow chart, p441; read from the page image)*
+**Procedure** *(flow chart, p441)*
 
 1. Measure the mesiodistal width of the **mandibular incisors**.
 2. **Lower space:** distal of the **aligned** lateral incisor to mesial of the first permanent molar.
@@ -32043,7 +32104,7 @@ A shadow is bigger than the hand. If you know the real hand and its shadow, you 
 
 ### Mandibular Canine and Premolars (Table 34.1 A)
 
-*(TPD4 Reference, p442; checked on the page image.)* The top row is the sum of the four **mandibular** incisors in mm; the first column is the probability level.
+(TPD4 Reference, p442) The top row is the sum of the four **mandibular** incisors in mm; the first column is the probability level.
 
 **Males**
 
@@ -32352,14 +32413,17 @@ Lower arch divided into anterior, middle and posterior areas.
 
 ### Definitions
 
-| Term | Definition | Source |
-| :--- | :--- | :--- |
-| **Preventive orthodontics (Graber, 1966)** | "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." | TPD4 Reference, p446; TOP Reference, p388 |
-| **Preventive orthodontics (Profitt and Ackerman, 1980)** | "prevention of potential interference with occlusal development." | TOP p388 |
-| **Preventive orthodontics (TOP's own)** | "a comprehensive monitoring of the developing dentition in a child and applying suitable measures to guide it to normal occlusion." | TOP p388 |
-| **Interceptive orthodontics (American Association of Orthodontists, 1969)** | "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." | TPD4 p446; TOP p388 |
-| **Interceptive orthodontics (Profitt and Ackerman, 1980)** | "the elimination of existing interferences with the key factors involved in development of dentition." | TOP p388 |
-| **Interceptive orthodontics (TOP's own)** | "an early intervention in the developing dentition to minimize the developing malocclusion or eliminate the potential factors interfering with normal occlusion." | TOP p388 |
+> **Preventive orthodontics (Graber, 1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." (TPD4 p446; TOP p388)
+>
+> **Preventive orthodontics (Profitt and Ackerman, 1980):** "prevention of potential interference with occlusal development." (TOP p388)
+>
+> **Preventive orthodontics (TOP's own):** "a comprehensive monitoring of the developing dentition in a child and applying suitable measures to guide it to normal occlusion." (TOP p388)
+>
+> **Interceptive orthodontics (American Association of Orthodontists, 1969):** "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." (TPD4 p446; TOP p388)
+>
+> **Interceptive orthodontics (Profitt and Ackerman, 1980):** "the elimination of existing interferences with the key factors involved in development of dentition." (TOP p388)
+>
+> **Interceptive orthodontics (TOP's own):** "an early intervention in the developing dentition to minimize the developing malocclusion or eliminate the potential factors interfering with normal occlusion." (TOP p388)
 
 ### Prevention versus Interception
 
@@ -32490,7 +32554,7 @@ Prevention repairs the roof while the sky is clear. Interception runs in with a 
 * **Path of least resistance:** created when support is lost by extraction or a missing tooth.
 * **Position of the center of rotation of the mandible (Smyd):** the more the axis of mandibular rotation is lowered in respect to the occlusal plane, the less horizontal thrust is transmitted to teeth in occlusion.
 
-**Balance of forces (TOP Fig. 9.9, p394, read from page image)**
+**Balance of forces (TOP Fig. 9.9, p394)**
 
 | Site | Outer force | Tongue force |
 | :--- | :--- | :--- |
@@ -32559,7 +32623,7 @@ Prevention repairs the roof while the sky is clear. Interception runs in with a 
 | **Second year** | 1.8 mm | 4.5 mm | 2.7 mm | 3.1 mm |
 | **Third year** | 3.2 mm | 8.0 mm | 3.3 mm | 4.5 mm |
 
-**Unilateral space loss due to premature extraction, mm** (TOP Table 4c, p391, read from page image)
+**Unilateral space loss due to premature extraction, mm** (TOP Table 4c, p391)
 
 | Study | Max D | Max E | Max D+E | Mand D | Mand E | Mand D+E |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -32822,7 +32886,7 @@ Arch length, from the distal surface of one second primary molar around to the o
 
 ### Space Discrepancy Analysis
 
-(TOP Reference, p395, chart read from page image)
+(TOP Reference, p395)
 
 Compare **space required** with **space available**, by radiographs, study models or both. Do **at least two** of the following.
 
@@ -32949,15 +33013,19 @@ Space analysis measures the wall and the sofa. If the sofa is wider, holding the
 
 ### Definitions
 
-| Term | Definition | Source |
-| :--- | :--- | :--- |
-| **Space maintenance (JC Brauer, 1941)** | "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." | TPD4 Reference, p447 |
-| **Space maintenance (TOP)** | "the provision of an appliance (active or passive) which is concerned only with the control of space loss without taking into consideration, measures to supervise the development of dentition." | TOP Reference, p396 |
-| **Space control (Gainsforth, 1955)** | "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." | TPD4 p447 |
-| **Space supervision (Moyers)** | "when the judgment of the dentist determines that the individual patient's occlusion will have a better chance of obtaining optimum development through supervised intervention of the transitional dentition than without clinician directed supervision." | TPD4 p447 |
-| **Space management (control)** | "includes measures that diagnose and prevent/intercept situations, so as to guide the development of dentition and occlusion." | TOP p396 |
-| **Space maintainer (Boucher)** | "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." | TPD4 p447 |
-| **Space maintainers (TOP)** | "appliances used to maintain space or regain minor amounts of space lost, so as to guide the unerupted tooth into a proper position in the arch." | TOP p396 |
+> **Space maintenance (JC Brauer, 1941):** "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." (TPD4 p447)
+>
+> **Space maintenance (TOP):** "the provision of an appliance (active or passive) which is concerned only with the control of space loss without taking into consideration, measures to supervise the development of dentition." (TOP p396)
+>
+> **Space control (Gainsforth, 1955):** "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." (TPD4 p447)
+>
+> **Space supervision (Moyers):** "when the judgment of the dentist determines that the individual patient's occlusion will have a better chance of obtaining optimum development through supervised intervention of the transitional dentition than without clinician directed supervision." (TPD4 p447)
+>
+> **Space management (control):** "includes measures that diagnose and prevent/intercept situations, so as to guide the development of dentition and occlusion." (TOP p396)
+>
+> **Space maintainer (Boucher):** "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." (TPD4 p447)
+>
+> **Space maintainers (TOP):** "appliances used to maintain space or regain minor amounts of space lost, so as to guide the unerupted tooth into a proper position in the arch." (TOP p396)
 
 ### Objectives and Requirements
 
@@ -32981,7 +33049,7 @@ Space analysis measures the wall and the sofa. If the sofa is wider, holding the
 
 ### Classification (TPD4)
 
-(TPD4 Reference, p450, table read from page image)
+(TPD4 Reference, p450)
 
 | Hitchcock | Raymond C Thourow | Hinrichsen |
 | :--- | :--- | :--- |
@@ -32993,7 +33061,7 @@ Space analysis measures the wall and the sofa. If the sofa is wider, holding the
 
 ### Classification (TOP)
 
-(TOP Reference, p396, read from page image)
+(TOP Reference, p396)
 
 | Group | Divisions |
 | :--- | :--- |
@@ -33038,7 +33106,7 @@ Space analysis measures the wall and the sofa. If the sofa is wider, holding the
 
 ### Fixed Space Maintainers: General Points
 
-"Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." (TPD4 Reference, p452)
+> **Fixed space maintainers:** "Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." (TPD4 p452)
 
 | Advantages (TPD4 p452) | Disadvantages (TPD4 p452) |
 | :--- | :--- |
@@ -33212,7 +33280,7 @@ A space maintainer is a bag on a train seat: it keeps the place until the rightf
 
 ### Direct Band Construction Step by Step
 
-(TPD4 Reference, p454, flowchart read from page image; figures p454-456)
+(TPD4 Reference, p454; figures p454-456)
 
 1. **Place separators** interdentally.
 2. **Select** the band material.
@@ -33367,7 +33435,7 @@ Correctly seated molar band with its occlusal and gingival margins, seam positio
 
 ### Definition and Indications
 
-**Definition:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." (TPD4 Reference, p460)
+> **Band and loop space maintainer:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." (TPD4 Reference, p460)
 
 **Indications** (TPD4 p460)
 
@@ -33549,7 +33617,7 @@ The band is the hinge and the loop is a doorstop with a hole in it, so the new t
 
 ### Lingual Arch: Description and Indications
 
-**Description:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." (TPD4 Reference, p463)
+> **Lingual arch:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." (TPD4 Reference, p463)
 
 * TOP: fixed, nonfunctional, passive. It controls anteroposterior movement and prevents distortion of arch perimeter by controlling lingual collapse (TOP Reference, p401).
 * A round stainless steel or precious alloy wire adapted to the lingual surfaces and anchored to bands on the **first permanent molars**; rarely the second deciduous molars (TOP p401).
@@ -33617,7 +33685,7 @@ The band is the hinge and the loop is a doorstop with a hole in it, so the new t
 
 ### Nance Palatal Arch
 
-**Definition:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." (TPD4 Reference, p464)
+> **Nance palatal arch:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." (TPD4 Reference, p464)
 
 * **History:** developed by Nance in **1947**, who first named it the "Preventive lingual wire" (TPD4 p464; TOP Reference, p405).
 * **Indications:** holds the maxillary first permanent molars after **bilateral** premature loss of primary teeth, with no loss of space and a favorable mixed dentition analysis (TPD4 p465); may be combined with a **habit breaking appliance** on the button (TOP p407).
@@ -33634,7 +33702,7 @@ The band is the hinge and the loop is a doorstop with a hole in it, so the new t
 
 ### Transpalatal Arch
 
-**Description:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary first permanent molars when primary molars require extraction." (TPD4 Reference, p465)
+> **Transpalatal arch:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary first permanent molars when primary molars require extraction." (TPD4 Reference, p465)
 
 **History:** first reported by **Goshgarian (1972)**; construction described by Hill et al (1975) and Tsamtsouries and White (1977) (TPD4 p465).
 
@@ -33937,7 +34005,7 @@ The vertical arm stands under the gum like a buffer at the end of a track, so th
 
 ### Indirect Technique
 
-(TPD4 Reference, p472, flowchart read from page image)
+(TPD4 Reference, p472)
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutment teeth for steel crowns.
@@ -33949,7 +34017,7 @@ The vertical arm stands under the gum like a buffer at the end of a track, so th
 
 ### Direct Technique: Double Abutment
 
-(TPD4 Reference, p473, flowchart read from page image)
+(TPD4 Reference, p473)
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutments and adapt steel crowns.
@@ -33964,7 +34032,7 @@ The vertical arm stands under the gum like a buffer at the end of a track, so th
 
 ### Direct Technique: Cantilever
 
-(TPD4 Reference, p474, flowchart read from page image)
+(TPD4 Reference, p474)
 
 1. Examine the patient and check the occlusion.
 2. **No preparation** is required because a first permanent molar is used. Adapt a stainless steel crown and crimp.
@@ -34103,7 +34171,7 @@ Functional space maintainers: double abutment with crowns and pontic, and cantil
 
 ### Definition and Construction
 
-**Definition:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." (TPD4 Reference, p476)
+> **Removable space maintainers:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." (TPD4 Reference, p476)
 
 * In most cases a **removable partial denture** with acrylic base, wrought wire clasp and artificial teeth serves the purpose (TOP Reference, p408).
 * Rarely, for prolonged use, a **cast chrome-cobalt framework** may be considered (TOP p408).
@@ -34286,7 +34354,7 @@ Eight small arches showing the missing segments in Brauer's classification.
 
 **In short** (TPD4 Reference, p479): a U assembly is fitted in a tube. The band, tube and wire are placed in the mouth to find the length of the push coil springs, which are compressed enough for the assembly to fit the space.
 
-**Full steps** *(TPD Reference, p446, flowchart read from page image; not in the 4th edition)*
+**Full steps** *(TPD Reference, p446; not in the 4th edition)*
 
 1. Select and fit a **seamless orthodontic band or crown** on the abutment.
 2. Mark the **mesial surface** for the **U assembly**, which may be welded or soldered.
@@ -34538,11 +34606,11 @@ A prefabricated maintainer is a shirt off the peg: quick to get, but it may not 
 
 ### Definitions
 
-| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **TPD4 Reference** | "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." | TPD4 Reference, p484 |
-| **Dewel (1969)** | "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" | TPD4 p484 |
-| **TOP** | "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" | TOP Reference, p417 |
+> **Serial extraction (TPD4):** "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." (TPD4 p484)
+>
+> **Serial extraction (Dewel, 1969):** "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" (TPD4 p484)
+>
+> **Serial extraction (TOP):** "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" (TOP p417)
 
 **TOP's three aims, with examples** (p417)
 
@@ -35035,8 +35103,10 @@ Three lower quadrants comparing serial, timely and Wilkinson's extractions.
 
 ### Definitions and Types
 
-* **Lischer** (TPD4 Reference, p490): orthodontic appliance is "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure."
-* **Graber** (p490): "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction."
+> **Orthodontic appliance (Lischer):** "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure." (TPD4 Reference, p490)
+
+> **Removable orthodontic appliance (Graber):** "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction." (p490)
+
 * **First one:** **Charles Hawley, 1908**, the Hawley's appliance (p490).
 
 **Types (Graber and Neumann)** (p490)
@@ -35165,7 +35235,7 @@ Straps hold it on (clasps), the bag carries everything (base plate), and what is
 
 ### Definition, Action and Requirements
 
-**Definition** (TPD4 Reference, p491): "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures."
+> **Clasp:** "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures." (TPD4 Reference, p491)
 
 **Mode of action** (p491): between the maximum circumference of a tooth and its anatomical neck lie sloped surfaces, the **undercuts**. Clasps engage them.
 
@@ -35399,7 +35469,7 @@ The arrowheads are two fingertips gripping the corners of the tooth. The bridge 
 
 ### Springs: Definition and Classification
 
-**Definition** (TPD4 Reference, p494): "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement."
+> **Spring:** "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement." (TPD4 Reference, p494)
 
 | Basis (p494) | Types |
 | :--- | :--- |
@@ -35427,7 +35497,7 @@ The arrowheads are two fingertips gripping the corners of the tooth. The bridge 
 
 ### Canine Retractors: Classification
 
-**Definition** (TPD4 Reference, p495): "Springs that bring about distal movement of canines are called as canine retractors."
+> **Canine retractors:** "Springs that bring about distal movement of canines are called as canine retractors." (TPD4 Reference, p495)
 
 * **Location:** buccal, palatal.
 * **Design:** helical, looped.
@@ -35762,7 +35832,7 @@ Palatal views of the Hawley's appliance and its three modifications.
 
 ### Definition and Principle
 
-**Definition** (TPD4 Reference, p496): "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**.
+> **Vestibular (oral) screen:** "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**. (TPD4 Reference, p496)
 
 **Principle** (p496)
 
@@ -35870,19 +35940,19 @@ Oral screen with 50 holes being closed in stages.
 
 ### Definitions
 
+### Definitions
+> **Dental caries:** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." (TPD4 Reference, p501)
+
+> **Dental caries (Ernest Newbrun, 1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." (TPD4 Reference, p501)
+
+> **Dental caries (Shafer, 1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." (TPD4 Reference, p501)
+
+> **Dental caries (Ostrom, 1980):** "a process of enamel or dentin dissolution that is caused by microbial action at the tooth surface and is mediated by physiochemical flow of water dissolved ions." (TOP Reference, p185)
+
+> **Dental caries (Hume, 1993):** "caries is essentially a progressive loss by acid dissolution of the apatite [mineral] component of the enamel then the dentin, or of the cementum then dentin." (TOP Reference, p185)
+
 ### Origin of the Word
 Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Greek** word **'ker'** meaning **death** (TPD4 p501; TOP p185).
-
-### Definitions (quote word for word)
-> **General definition (TPD4):** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." (TPD4 Reference, p501)
-
-> **Ernest Newbrun (1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." (TPD4 Reference, p501)
-
-> **Shafer (1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." (TPD4 Reference, p501)
-
-> **Ostrom (1980):** "a process of enamel or dentin dissolution that is caused by microbial action at the tooth surface and is mediated by physiochemical flow of water dissolved ions." (TOP Reference, p185; read from page image)
-
-> **Hume (1993):** "caries is essentially a progressive loss by acid dissolution of the apatite [mineral] component of the enamel then the dentin, or of the cementum then dentin." (TOP Reference, p185; read from page image)
 
 ### Interpretation of the Carious Process (TOP Reference, p185-186)
 | Specialist | Sees caries as |
@@ -35929,7 +35999,7 @@ TOP states three factors but describes four headings, A to D (TOP Reference, p18
 2. **Smooth surface caries** (proximal and cervical). Occlusal and smooth surface caries can be classed together as **crown caries**.
 3. **Root caries** in older age groups; the predisposing factor appears to be **recession of the gingival margin**.
 
-### Table 5.1: Root Caries Based on the Extent of Lesion - Billings (1986) (TOP p187; read from page image)
+### Table 5.1: Root Caries Based on the Extent of Lesion - Billings (1986) (TOP p187)
 | Grade | Surface texture | Defect | Pigmentation |
 | :--- | :--- | :--- | :--- |
 | **1 Initial** | Soft, can be penetrated with a dental explorer | No surface defect | Variable, light tan to brown |
@@ -35967,7 +36037,7 @@ TOP states three factors but describes four headings, A to D (TOP Reference, p18
 
 ### Classification II: TOP Reference by Progression and Chronology
 
-### C. Based on Progression (TOP Reference, p187; read from page image)
+### C. Based on Progression (TOP Reference, p187)
 | Type | Features |
 | :--- | :--- |
 | **Arrested caries** | With a shift in oral conditions even advanced lesions may arrest. Dentin shows marked **brown pigmentation and induration**: the so-called **'eburnation of dentin'** |
@@ -36102,7 +36172,7 @@ Classification tree of dental caries showing the TPD4 bases (occurrence, speed, 
 * **3.3-4.8:** New Zealand, France, Sweden, Netherlands, Ireland, Finland, Norway, Denmark.
 * Wall (1984): Australia rapidly approaching the **WHO target of 3 DMFT in the 12 year age group**.
 
-### Table 5.2: Prevalence of Caries in Children Aged 12 *(TOP p189; Annual Statistics Mond 1987; read from page image)*
+### Table 5.2: Prevalence of Caries in Children Aged 12 *(TOP p189; Annual Statistics Mond 1987)*
 | Country | Year | DMF | Decayed | Missing | Filled |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Argentina | 1961 / 1985 | 4.5 / 3.2 | 3.2 / 2.0 | 1.0 / 0.2 | 0.3 / 1.0 |
@@ -36143,7 +36213,7 @@ Classification tree of dental caries showing the TPD4 bases (occurrence, speed, 
 | **5-6 years** | Shourie 1941 Delhi 50.8; Chaudhary 1967 Lucknow 52.3; Tiwari and Chawla 1977 Chandigarh 70.6; Damle et al 1982 Haryana 74.0; Chopra 1985 Delhi 34.1; Gupta et al 1987 Karnataka 50.8; Sharma et al 1988 Shillong 88.33; Norboo et al 1998 Leh 74.6; Menon and Indushekhar 1999 Karnataka 2.56 |
 | **12 years** | Shourie 1941 Delhi 54.8; Gill 1968 Lucknow 43.8; Damle et al 1982 Haryana 89.5; Tiwari et al 1985 Orissa 63.8; Sahoo et al 1986 Orissa 67.9; Chawla et al 1993 Chandigarh 31.4; Damle and Patel 1994 Bombay 80.1; Norboo et al 1998 Leh 47.7; Rodriguez and Damle 1998 Bombay 63.4; Menon and Indushekhar 1999 Karnataka 31.0; Singh et al 1999 Haryana 33.1 |
 
-### Table 5.3: Prevalence in India (TOP p190; read from page image)
+### Table 5.3: Prevalence in India (TOP p190)
 | Author, year | Age | Place | Prevalence (%) |
 | :--- | :--- | :--- | :--- |
 | Shourie K L 1941 | 7-13 | India | 55.50 |
@@ -36174,7 +36244,7 @@ Classification tree of dental caries showing the TPD4 bases (occurrence, speed, 
 | Singh et al 1997 | 12-16 | Haryana | 78-83 |
 | Gopinath et al 1999 | 3-12 | Thiruvallur | 59.1 |
 
-### Table 5.4: Preschool Children (TOP p190; read from page image)
+### Table 5.4: Preschool Children (TOP p190)
 | Author, year | Age | Place | Prevalence |
 | :--- | :--- | :--- | :--- |
 | Navin and Tandon 1986 | 5 years | Manipal | 71.11% |
@@ -36217,7 +36287,7 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
 | Better training of dentists | 10 | 90 |
 | Better instrumentation | 30 | 70 |
 
-### Five Groups of Reasons (TOP Fig. 5.2, p188; read from page image)
+### Five Groups of Reasons (TOP Fig. 5.2, p188)
 | Group | Items |
 | :--- | :--- |
 | **Fluoride** | In water, toothpaste, varnish, gels, foods, in school |
@@ -36501,9 +36571,9 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
 | **Agent** | Cariogenic microflora, localized to specific sites | Produces the substances that destroy the inorganic part and then break down the organic moieties |
 | **Substrate** | Suitable local substrate | Nutrition and energy that let the flora colonize, grow and metabolize |
 
-**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** (p506). In Fig. 38.12 the three circles sit inside a ring of **saliva**: flow rate, pH, buffering capacity and composition *(read from page image)*.
+**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** (p506). In Fig. 38.12 the three circles sit inside a ring of **saliva**: flow rate, pH, buffering capacity and composition.
 
-### Determinants of Dental Caries (TPD4 p509; read from page image)
+### Determinants of Dental Caries (TPD4 p509)
 | Primary factor | Secondary factors | Bacterial metabolite | Mechanism | Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Plaque** | Oral hygiene; oral flora; saliva (pH, composition, flow, buffer); fluoride in plaque; diet; transmissibility | Organic acids | Dissolve ... organic phase (as printed) | Major |
@@ -36531,7 +36601,7 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
 * Caries is **not the result of a single acid attack**; it is the outcome of an **imbalance in the demineralization-remineralization cycle** operating continuously in the oral cavity (TPD4 Reference, p507).
 * Factors are either **caries promoting** (demineralization) or **caries inhibiting** (remineralization). All are present in every mouth in **different proportions**, which sets the direction of the cycle.
 
-### The Caries Evolution (Fig. 38.13, TPD4 p507; read from page image)
+### The Caries Evolution (Fig. 38.13, TPD4 p507)
 Caries process plotted against time:
 
 **Adhesion -> colonization -> de- and remineralization -> white spot -> enamel lesion -> dentin lesion -> pulpal lesion**
@@ -36658,9 +36728,11 @@ Every sugar snack is a withdrawal of mineral and every quiet hour is a deposit b
 4. Liquefaction foci
 5. Dentinal sclerosis.
 
-### Definitions
+### Why Learn It?
 
-**Why learn it?** Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations** (TPD4 Reference, p509).
+(TPD4 p509)
+
+Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations**.
 
 ### Enamel Caries: Shape and Zones
 
@@ -37201,7 +37273,7 @@ Antibody mediated aggregation and clearance, blocking of colonization, inactivat
 | **Glucosyltransferases** | gtfB, gtfC, gtfD, gtfI, gtfS |
 | **Glucan binding proteins** | GbpA, GbpB, GbpC |
 
-### Possible Mechanisms of Antibody-Mediated Intervention (p519; read from page image)
+### Possible Mechanisms of Antibody-Mediated Intervention (p519)
 | Isotype | Step in pathogenesis | Mode of action | Antibody specificity |
 | :--- | :--- | :--- | :--- |
 | **IgA** (printed HgA) | Adherence to salivary pellicle | Blocking of adhesin-receptor interaction | AgI/II |
@@ -37410,7 +37482,7 @@ Three-stage diagram of mutans pathogenesis (attachment AgI/II, accumulation GTF 
 
 ### Theories as Given in TOP Reference
 
-TPD4's account is in the Chapter 38 topic 'Theories of Dental Caries'. TOP groups them differently and adds details (TOP Reference, p192-193; read from page image).
+TPD4's account is in the Chapter 38 topic 'Theories of Dental Caries'. TOP groups them differently and adds details (TOP Reference, p192-193).
 
 | Group | Theory | What TOP adds |
 | :--- | :--- | :--- |
@@ -37446,7 +37518,7 @@ Caries is a **prolonged imbalance** in which factors favouring demineralization 
 ### Remineralization (p194)
 * Reversal if the pH is **neutral** with enough calcium and phosphate: neutrality is reached by **buffering**, or calcium and phosphate inhibit dissolution through the **common ion effect**. Partly dissolved crystals are rebuilt.
 
-### Cycle by pH *(McIntyre et al 1998; TOP p194; read from page image)*
+### Cycle by pH *(McIntyre et al 1998; TOP p194)*
 | pH | Event |
 | :--- | :--- |
 | **6.8 to 6.0** | Hydrogen ions react with phosphate ions in saliva and plaque |
@@ -37513,7 +37585,7 @@ Cariogenicity varies with **frequency of ingestion, physical form, chemical comp
 * **Post-eruptive maturation:** the erupted tooth is not fully mature; saliva helps it become less prone to caries.
 * Calcium and phosphate exist as **ultrafilterable** (can precipitate) and **non-ultrafilterable** (bound to statherin and proline-rich proteins, which block crystal growth).
 
-### Table 5.5: Mechanisms of Salivary Factors (p198; read from page image)
+### Table 5.5: Mechanisms of Salivary Factors (p198)
 | Factor | Mineralization | Bacteria | Aggregation or adherence | pH |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bicarbonate** | - | - | - | Main buffer in saliva |
@@ -37638,7 +37710,7 @@ Fuel, a spark, something to burn and enough time make a fire. Remove any one and
 
 ### Definitions
 
-### Definitions (quote word for word)
+### Definitions
 > **Caries risk assessment:** "Caries risk assessment can be defined as a procedure to predict future caries development before the clinical onset of the disease." (TPD4 Reference, p525)
 
 > **Caries activity test:** "Caries activity test are defined as tests that estimate the actual state of disease activity (progression/regression)." (TPD4 Reference, p525)
@@ -37647,7 +37719,7 @@ Fuel, a spark, something to burn and enough time make a fire. Remove any one and
 
 > **Risk indicator:** "Risk indicator is a factor or circumstance that is indirectly associated with the disease like socioeconomic factors and epidemiologic factors." (TPD4 Reference, p525)
 
-> **Caries susceptibility and activity (TOP):** "Caries susceptibility refers to the number of new lesions that may develop in an individual over a period of time while caries activity suggests the number of lesions that an individual has at the time of recording (new and old)." (TOP Reference, p201; read from page image)
+> **Caries susceptibility and activity (TOP):** "Caries susceptibility refers to the number of new lesions that may develop in an individual over a period of time while caries activity suggests the number of lesions that an individual has at the time of recording (new and old)." (TOP Reference, p201)
 
 > **Caries-risk assessment (AAPD):** "Caries-risk assessment is the determination of the likelihood of the increased incidence of caries (ie, new cavitated or incipient lesions) during a certain time period or the likelihood that there will be a change in the size or activity of lesions already present." (AAPD Guideline, p2)
 
@@ -37684,7 +37756,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
 
 ### Risk Factors in Children
 
-### Fig. 39.1: 'Nonexclusive' Contributory Disease Model (TPD4 Reference, p526; read from page image)
+### Fig. 39.1: 'Nonexclusive' Contributory Disease Model (TPD4 Reference, p526)
 | Branch | Factors |
 | :--- | :--- |
 | **Infectious agent** | S. mutans (serotype, quantity); others: lactobacilli, Actinomyces, other streptococci |
@@ -37695,7 +37767,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
 | | **Socioeconomic status, fluoride exposures, dental visit frequency, cultural practices** |
 | | **Other:** xerostomia, antibiotics, orthodontic appliances |
 
-### Table 5.6: High and Low Risk Child (TOP Reference, p200; read from page image)
+### Table 5.6: High and Low Risk Child (TOP Reference, p200)
 | History | High risk child | Low risk child |
 | :--- | :--- | :--- |
 | **Social** | Low socioeconomic status; high caries in siblings; poor dental awareness; low motivation | Middle or upper class; low caries in siblings; conscious of dental health; high motivation |
@@ -37709,7 +37781,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
 
 ### Caries Susceptibility of Teeth and Surfaces
 
-Descending order (TOP Reference, p201; read from page image):
+Descending order (TOP Reference, p201):
 
 | Dentition | Most to least susceptible |
 | :--- | :--- |
@@ -37817,7 +37889,7 @@ A balance with high-risk features (low socioeconomic status, xerostomia, solid s
 
 **Screening variant:** wooden spatulas contaminated with saliva are pressed directly on selective agar; colonies on a set area are counted. No transport, dilution or plating.
 
-### 2. Chair-side Method: Strip Mutans (Dentocult SM) (p527; flowchart read from page image)
+### 2. Chair-side Method: Strip Mutans (Dentocult SM) (p527)
 **Basis:** mutans streptococci grow on **hard surfaces**, in a selective broth of **high sucrose with bacitracin**.
 **Kit:** test strips, bacitracin discs, tubes with broth, paraffin, standard chart.
 
@@ -37834,7 +37906,7 @@ A balance with high-risk features (low socioeconomic status, xerostomia, solid s
 
 ### Mutans Streptococci: Selective and Adherence Methods
 
-### 4. Selective Method (Kristoffersson and Bratthall) (TPD4 Reference, p527; flowchart read from page image)
+### 4. Selective Method (Kristoffersson and Bratthall) (TPD4 Reference, p527)
 Shows mutans at **specific sites**. Equipment: sterile toothpicks, Ringer solution, platinum loop, mitis-salivarius agar with **sulphadimetine**, incubator.
 
 1. Collect plaque from the **gingival third of the buccal** surface; insert toothpicks into the approximal spaces.
@@ -37879,7 +37951,7 @@ All rest on one fact: **bacitracin inhibits all other oral streptococci except m
 * Estimates **acidogenic and aciduric** bacteria by colonies on **LBS agar (Rogosa)**. Count is higher in the **early morning before breakfast and brushing** (TPD4 p528).
 * **Equipment:** saliva-collecting bottles, paraffin, two 9-mL tubes of saline, two agar plates, two bent glass rods, incubating facilities, Quebec counter, pipettes.
 
-### Laboratory Method (TPD4 p528; flowchart read from page image)
+### Laboratory Method (TPD4 p528)
 1. Obtain saliva by chewing paraffin.
 2. Shake with **glass beads** to break up aggregates.
 3. Mix with buffer; **1 mL** of the **10^-2 and 10^-3** dilutions with **10 mL melted SL-agar**.
@@ -37989,9 +38061,11 @@ Two flow strips: Strip Mutans (15 min, 1 min, 48 hours, class 0-3) and Dentocult
 4. Bromcresol green
 5. Diazoresorcinol.
 
-### Definitions
+### Best Evaluated Tests
 
-The best evaluated caries activity tests are **Snyder, Alban, Reductase and Swab** (TPD4 Reference, p533).
+(TPD4 p533)
+
+The best evaluated caries activity tests are **Snyder, Alban, Reductase and Swab**.
 
 ### Snyder Test
 
@@ -38000,7 +38074,7 @@ Measures the ability of salivary microorganisms to form **organic acids** from c
 
 **Equipment:** saliva-collecting bottles, paraffin, tube of Snyder glucose agar with bromcresol green, pipettes, incubator.
 
-### Procedure *(flowchart read from page image)*
+### Procedure
 1. Collect saliva **before breakfast** by chewing paraffin.
 2. Melt a tube of Snyder glucose agar and cool to **50 C**.
 3. Shake the saliva vigorously for **3 minutes**.
@@ -38017,7 +38091,7 @@ Measures the ability of salivary microorganisms to form **organic acids** from c
 
 ### Alban, Swab and Reductase Tests
 
-### Alban Test (TPD4 Reference, p529; flowchart read from page image)
+### Alban Test (TPD4 Reference, p529)
 A **simplified substitute for the Snyder test**: simple, cost effective, motivational.
 
 1. **60 g** of Snyder test agar in **1 liter** of water.
@@ -38047,7 +38121,7 @@ A **simplified substitute for the Snyder test**: simple, cost effective, motivat
 | **4.5-4.6** | Slightly active |
 | **Over 4.6** | Inactive |
 
-### Reductase Test (p529; flowchart read from page image)
+### Reductase Test (p529)
 Measures the activity of the **reductase enzyme** of salivary bacteria: the rate at which **diazoresorcinol** changes from **blue to red to colorless**. Kit: **Treatex** (CW Erwin and Co.).
 
 1. Chew flavored paraffin; expectorate into the calibrated tube.
@@ -38071,7 +38145,7 @@ Measures the activity of the **reductase enzyme** of salivary bacteria: the rate
 * **Measures** the milliliters of acid needed to lower saliva through an arbitrary interval such as **pH 7.0 to 6.0**, or acid or base to bring color indicators to their end point.
 * **Equipment:** pH meter and titration equipment, **0.05 N lactic acid, 0.05 N base**, paraffin, sterile glass jars with a small amount of **oil**.
 
-### Laboratory Method (p530; flowchart read from page image)
+### Laboratory Method (p530)
 1. Collect **10 mL** (printed 10 mm) of stimulated saliva **under oil**, at least **1 hour after eating**.
 2. Measure **5 mL** into a beaker.
 3. Correct the pH meter to room temperature; adjust saliva to **pH 7.0** with lactic acid or base.
@@ -38189,7 +38263,7 @@ Color chart: Snyder tubes yellow at 24, 48, 72 hours; reductase blue, orchid, re
 
 **Reading it:** bigger green is better; small green = low chance of avoiding caries = **high risk**. For the other sectors, smaller is better. It shows high, intermediate or low risk, the responsible factors, and where action will have the best effect. It **expresses caries risk only**.
 
-### Example in the Book (Fig. 39.2, p531; read from page image)
+### Example in the Book (Fig. 39.2, p531)
 Green 56%, diet 9%, bacteria 18%, susceptibility 9%, circumstances 9%.
 
 ### The Ten Factors Scored
@@ -38314,7 +38388,7 @@ A first step to bring evidence into a concise, practical tool for dental and non
 
 ### Current AAPD Forms (2022 Revision)
 
-Supplement to the textbooks *(AAPD Guideline, p1-3; forms read from page image)*. Assessment starts with the **age 1 visit**.
+Supplement to the textbooks (AAPD Guideline, p1-3). Assessment starts with the **age 1 visit**.
 
 **Why assess?** It treats the **disease process** instead of its outcome; explains the factors for the patient; individualizes preventive and restorative treatment and its frequency; anticipates progression or stabilization (p1).
 
@@ -38465,7 +38539,7 @@ Three-step ladder of low, moderate and high caries risk with CAT criteria on one
 
 ### Classification
 
-### Diagnostic Aids of Caries Used in Pediatric Dentistry (TPD4 Reference, p536; read from page image)
+### Diagnostic Aids of Caries Used in Pediatric Dentistry (TPD4 Reference, p536)
 | Group | Conventional methods |
 | :--- | :--- |
 | **Visual** | Eyes; magnifying lens |
@@ -38484,7 +38558,7 @@ Three-step ladder of low, moderate and high caries risk with CAT criteria on one
 | **Lasers** | DIAGNOdent; Midwest Caries ID; dye enhanced laser fluorescence; D-Carie mini |
 | **Miscellaneous** | Species specific monoclonal antibodies; intraoral television camera; infrared thermography |
 
-### Table 5.7: Methods of Caries Detection (TOP Reference, p204; read from page image)
+### Table 5.7: Methods of Caries Detection (TOP Reference, p204)
 | In vivo | In vitro |
 | :--- | :--- |
 | 1. Visual examination | **Single tooth measurements:** chemical analysis |
@@ -38504,7 +38578,7 @@ Three-step ladder of low, moderate and high caries risk with CAT criteria on one
 * Lussi, Whitehead, Wilson and Ricketts: not an ideal means, as most lesions go undetected.
 * Criteria: **white spot, discolouration and frank cavitation** (TOP Reference, p203).
 
-### ICDAS: International Caries Detection and Assessment System (TPD4 p536; read from page image)
+### ICDAS: International Caries Detection and Assessment System (TPD4 p536)
 Proposed in **2002**; 'continues to remain the leading international system for caries diagnosis even today' (ICDAS, 2013).
 
 | Code | Finding |
@@ -38908,7 +38982,7 @@ Two serial radiographs of one tooth subtracted to give zero, above zero (progres
 * **Working:** a small laser gives **655 nm** red light, carried to one of **two tips** (pits and fissures; smooth surfaces). The tip both **emits** the excitation light and **collects** the fluorescence; the value shows on **two LED displays** (TPD4 p539-540). The figure also shows an acoustic signal (p540).
 * **Scale:** **0 to 99**, higher means more caries (TPD4 p540); TOP gives **-9 to 99**, with -9 the healthiest (TOP p206).
 
-### Diagnostic Interpretation (TPD4 p540; read from page image)
+### Diagnostic Interpretation (TPD4 p540)
 | Signal | Inference |
 | :--- | :--- |
 | **0-4** | No caries, or histological caries limited to the **outer half of enamel** |
@@ -39080,7 +39154,7 @@ Both developed and tested in **1980** (TPD4 Reference, p540).
 | **Reading** | **0 to 9**, directly proportional to demineralization | **Colored lights** |
 | **Comment** | - | Small, handy, accurate; but limited to the size of the probe, technique sensitive, and does not show arrested or active status |
 
-### Values of the Caries Meter (TPD4 p540; read from page image)
+### Values of the Caries Meter (TPD4 p540)
 | Light | Electric impedance (K) | Status of tooth | Recommended treatment |
 | :--- | :--- | :--- | :--- |
 | **Green** | Above 600 K | No caries | No treatment |
@@ -39223,14 +39297,14 @@ Tooth section with four lesion depths labeled green, yellow, orange and red with
 
 ### Definitions
 
-### Definitions (quote word for word)
-> **ECC, Davies (1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." (TPD4 Reference, p546)
+### Definitions
+> **ECC (Davies, 1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." (TPD4 Reference, p546)
 
-> **ECC, Abid Ismail (1998):** "ECC is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." (TPD4 Reference, p546)
+> **ECC (Abid Ismail, 1998):** "ECC is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." (TPD4 Reference, p546)
 
-> **ECC, AAPD:** "The disease of ECC is the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3-5, one or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." (TPD4 Reference, p546)
+> **ECC (American Academy of Pediatric Dentistry):** "The disease of ECC is the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3-5, one or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." (TPD4 Reference, p546)
 
-> **ECC, AAPD as modified in 2014:** "ECC is defined as the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child under the age of six." (TPD4 Reference, p547) Its definition of S-ECC is unchanged.
+> **ECC (AAPD, as modified in 2014):** "ECC is defined as the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child under the age of six." (TPD4 Reference, p547) Its definition of S-ECC is unchanged.
 
 > **Nursing caries (TOP):** "Nursing caries is an unique pattern of dental caries in very young children due to prolonged and improper feeding habits." (TOP Reference, p208)
 
@@ -39244,7 +39318,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 * **1978:** joint statement 'Nursing Bottle Caries' by the pedodontic and pediatric academies *(AAPD Policy, p1)*.
 * **1994, Centers for Disease Control and Prevention conference:** recommended the less specific term **ECC**, since the link between bottle habits and caries was **not absolute** (TPD4 p546).
 
-### Table 5.8: Terminologies and Definitions (TOP Reference, p209; read from page image)
+### Table 5.8: Terminologies and Definitions (TOP Reference, p209)
 | Term | Author and year | Definition as given |
 | :--- | :--- | :--- |
 | **Nursing caries** | Winter et al, 1966 | An unique pattern of dental decay in young children due to prolonged nursing habit |
@@ -39265,7 +39339,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 
 ### Classification of ECC
 
-Classification by **Wyne** (the 3rd edition printed Wayne H) (TPD4 Reference, p547; TOP Reference, Table 5.9, p210; read from page images).
+Classification by **Wyne** (the 3rd edition printed Wayne H) (TPD4 Reference, p547; TOP Reference, Table 5.9, p210).
 
 | Type | Teeth | Age | Cause |
 | :--- | :--- | :--- | :--- |
@@ -39275,7 +39349,7 @@ Classification by **Wyne** (the 3rd edition printed Wayne H) (TPD4 Reference, p5
 
 ### Developmental Stages
 
-### TPD4 Table (TPD4 Reference, p547-548; read from page image)
+### TPD4 Table (TPD4 Reference, p547-548)
 | Stage | Age | Features |
 | :--- | :--- | :--- |
 | **I. Initial reversible** | **10-18 months** | Chalky white demineralization cervically, occasionally interproximally. **No pain** |
@@ -39283,7 +39357,7 @@ Classification by **Wyne** (the 3rd edition printed Wayne H) (TPD4 Reference, p5
 | **III. Deep lesion** | **24-36 months** | Can be reached in **10-14 months** depending on eruption, sweetener and frequency. **Molars** affected; frequent pain; **pulpal involvement of maxillary incisors** |
 | **IV. Traumatic** | **36-48 months** | Teeth so weak that **small forces fracture** them; parents may report trauma. Molars have pulpal problems; **maxillary incisors nonvital** |
 
-### TOP Appendix (TOP Reference, p738; read from page image)
+### TOP Appendix (TOP Reference, p738)
 | Stage | Average age | Maxillary anterior teeth | First primary molars |
 | :--- | :--- | :--- | :--- |
 | **1. Initial** | 10-20 months | Opaque-white demineralization, cervical or interproximal | - |
@@ -39318,7 +39392,7 @@ Increased caries risk even in the **permanent dentition**; susceptibility to oth
 
 ### Prevalence
 
-| Country (TOP Reference, Table 5.10, p210; read from page image) | Year | Prevalence |
+| Country (TOP Reference, Table 5.10, p210) | Year | Prevalence |
 | :--- | :--- | :--- |
 | England | 1967-1982 | 3.1 to 12.0% |
 | United States | 1976-1987 | 1.0 to 53.1% |
@@ -39430,7 +39504,7 @@ Maxillary incisors in four stages of ECC (white, brown, deep, fractured) with ag
 
 In infants the flora and host defence are still being established, and the teeth are newly erupted, immature and may be hypoplastic, so ECC may have **unique risk factors** (TPD4 Reference, p547).
 
-### Flowchart (TPD4 p547; read from page image)
+### Flowchart (TPD4 p547)
 Sugars (cariogenicity, frequency, oral clearance) -> **fermentable carbohydrates + cariogenic bacteria** -> **acids** -> **demineralization** -> **tooth surface** -> **ECC**.
 
 | Influence | Acts on |
@@ -39647,7 +39721,7 @@ Flowchart of ECC: sugars plus cariogenic bacteria to acids, demineralization, to
 | **Stress** | Greater in families with financial and social instability. **Brown:** parents' dental anxiety relates positively to children's caries. Effect on immunity, coping or behavior needs study |
 | **Acid fruit drink** | Acid lowers oral pH; with sugar it enhances fermentation and demineralization |
 
-### Background Factors Associated with ECC (TPD4 p552; read from page image)
+### Background Factors Associated with ECC (TPD4 p552)
 | Authors | Socioeconomic and maternal | Diet, feeding and hygiene |
 | :--- | :--- | :--- |
 | **Thitasomakul et al. (2009)** | Children aged 12-18 months; low income; mothers without a daily intake of milk; no calcium in pregnancy; mother's poor oral health; mothers with only primary school education; mothers with **10 or more decayed teeth** | Breastfed; not fed cooked rice or commercial cereal by 3 months; soft drinks at 9 months; local traditional desserts at 9 months; vegetables started later than 6 months; sweetened food; sugary food by 5 months; soft drinks; sugary snacks; teeth not brushed at 9 months |
@@ -39763,7 +39837,7 @@ Tooth at the centre of three rings: host (immunity, immature or defective enamel
 * **Screen from the first year of life**; target high-risk children with varnish, fluoridated dentifrice, supplements, sealants, diet counseling and chlorhexidine (TPD4 Reference, p553).
 * **Three approaches** (p553): (1) community-based education of mothers; (2) examination and preventive care in clinics; (3) dietary and self-care habits at home.
 
-| Target (TPD4 p553; read from page image) | Interventions |
+| Target (TPD4 p553) | Interventions |
 | :--- | :--- |
 | **All infants and babies** | Education; fluoride dentifrices; prenatal fluoride supplements (as printed) |
 | **All infants before 1 year** | Early detection |
@@ -39771,7 +39845,7 @@ Tooth at the centre of three rings: host (immunity, immature or defective enamel
 | **High-ECC risk communities** | Education |
 | **Community** | Water fluoridation |
 
-### Table 41.1: Risk-Based Treatment (TPD4 p554; read from page image)
+### Table 41.1: Risk-Based Treatment (TPD4 p554)
 | No signs or low risk | Signs or high risk |
 | :--- | :--- |
 | Fluoridated dentifrices; review of dietary and oral hygiene | Fluoride varnish; sealants; chlorhexidine varnish; xylitol pacifiers; fluoridated supplements and dentifrices; dietary counseling |
@@ -39804,7 +39878,7 @@ Changes in feeding practice are **modest** even with community involvement (p553
 
 ### Fluoride Schedule
 
-### Table 41.2: Supplement Dosage, mg F per Day (TPD4 Reference, p554; read from page image)
+### Table 41.2: Supplement Dosage, mg F per Day (TPD4 Reference, p554)
 | Age (years) | Water < 0.3 ppm | 0.3-0.7 ppm | > 0.7 ppm |
 | :--- | :--- | :--- | :--- |
 | **0-2** | 0.25 | 0.00 | 0.00 |
@@ -39966,7 +40040,7 @@ Timeline of ECC prevention from the mother's treatment to age 6 with dental home
 
 ### Treatment Protocol (TOP Appendix)
 
-(TOP Reference, p739; read from page image)
+(TOP Reference, p739)
 
 | Part | Measures |
 | :--- | :--- |
@@ -39983,7 +40057,7 @@ From diet counseling to prosthodontic rehabilitation: **GIC and composites**, en
 
 ### Old and New Models of Caries Management
 
-| 20th century conventional model (TOP Reference, p738; read from page image) | 21st century recent model |
+| 20th century conventional model (TOP Reference, p738) | 21st century recent model |
 | :--- | :--- |
 | Develop treatment plan at first visit | Provisional diagnosis and risk assessment |
 | Assume that all lesions are active | Determine caries activity over time |
@@ -40082,10 +40156,10 @@ Three-column plan of the first, second and third visits in nursing caries with a
 
 ### Definitions
 
-### Definitions (quote word for word)
-> **Rampant caries, Massler (1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." (TPD4 Reference, p557)
+### Definitions
+> **Rampant caries (Massler, 1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." (TPD4 Reference, p557)
 
-> **Rampant caries, Winter et al. (1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." (TPD4 Reference, p557) They associated it with rapid destruction of crowns and frequent involvement of the pulp. (TPD4 prints the year as 1996; the 3rd edition and the terminology list give 1966.)
+> **Rampant caries (Winter et al., 1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." (TPD4 Reference, p557) They associated it with rapid destruction of crowns and frequent involvement of the pulp. (TPD4 prints the year as 1996; the 3rd edition and the terminology list give 1966.)
 
 > **Rampant caries by number:** "Rampant caries is the appearance of more than five new lesions in an individual of any age group in a year." (TPD4 Reference, p557)
 
@@ -40127,7 +40201,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
 
 ### Nursing versus Rampant Caries
 
-### Table 5.11 (TOP Reference, p214; read from page image)
+### Table 5.11 (TOP Reference, p214)
 | Feature | Nursing caries | Rampant caries |
 | :--- | :--- | :--- |
 | **Nature** | Specific form of rampant caries | Acute, widespread caries with early pulpal involvement of teeth usually immune |
@@ -40250,7 +40324,7 @@ Two tooth charts comparing nursing caries (sound mandibular incisors) with rampa
 
 Choice depends on fluoride in drinking water and stage of the dentition (TPD4 Reference, p559).
 
-### Table 42.1: Water Fluoride 0.3 to 0.7 ppm (TPD4 p559; read from page image)
+### Table 42.1: Water Fluoride 0.3 to 0.7 ppm (TPD4 p559)
 | Type | 0-2 years | 2-3 years | 3-13 years | > 13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | **Dietary supplement** | Not indicated | **0.25 mg F daily** | **0.5 mg F daily** | Not indicated |
@@ -40276,7 +40350,7 @@ Begins once rampant caries is **under control** (TPD4 Reference, p559).
 
 ### Age Specific Prevention
 
-(TPD4 Reference, p561; read from page image)
+(TPD4 Reference, p561)
 
 | Age | Advice | Therapy | Control |
 | :--- | :--- | :--- | :--- |
@@ -40289,7 +40363,7 @@ Begins once rampant caries is **under control** (TPD4 Reference, p559).
 
 [NOTE: professional fluoride is every 6 months in this table but four times a year in Table 42.1, which is for children who already have rampant caries.]
 
-### Rampant Caries Control Program (RCCP) (TPD4 p561; read from page image)
+### Rampant Caries Control Program (RCCP) (TPD4 p561)
 Established in **January 2003** at the **University of Iowa College of Dentistry** for patients with high caries activity, to help them **control the disease throughout life** (Guzman-Armstrong and Warren 2007).
 
 | Component of disease control | Content |
@@ -40578,7 +40652,7 @@ Available as **single mix or multi mix** syringes.
 
 ### Mode of Action
 
-### Flow Chart 43.1 (TPD4 Reference, p566; read from page image)
+### Flow Chart 43.1 (TPD4 Reference, p566)
 1. On mixing, amino acids **bind chlorine and form chloramines at high pH**.
 2. Several reactions act together to disrupt the fiber structure of collagen.
 3. The three amino acids are **differently charged**: electrostatic attraction to different areas of the proteins in carious dentin.
@@ -40607,7 +40681,7 @@ Combined electronic instrument for power-operated, minimally invasive removal wi
 
 ### Clinical Procedure
 
-(TPD4 Reference, p568; read from page image)
+(TPD4 Reference, p568)
 1. **Mix** the two components thoroughly; put the required amount in a container.
 2. Pick up gel with a Carisolv instrument and apply to carious dentin.
 3. **Soak** the caries generously.
@@ -40628,7 +40702,7 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
 
 ### Caridex versus Carisolv
 
-| Characteristic (TPD4 Reference, p569; read from page image) | Caridex | Carisolv |
+| Characteristic (TPD4 Reference, p569) | Caridex | Carisolv |
 | :--- | :--- | :--- |
 | **Solution 1** | 1% NaOCl | 0.5% NaOCl |
 | **Solution 2** | 0.1 M aminobutyric acid, glycine, NaCl, 0.1 M NaOH | 0.1 M glutamic acid, leucine, lysine, NaCl, NaOH |
@@ -40640,7 +40714,7 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
 | **Equipment** | Applicator unit | Basic hand instruments |
 | **Active time after mixing** | 1 hour | 20 minutes |
 
-### Research Studies on Carisolv (TPD4 p569; read from page image)
+### Research Studies on Carisolv (TPD4 p569)
 | Study | Compared | Finding |
 | :--- | :--- | :--- |
 | **Kumar J et al. 2012** | Carisolv and Papacarie | Time **11.67 +/- 3.25** and **10.48 +/- 2.96 minutes**. Papacarie removed a higher mean volume of carious tissue; difference not significant |
@@ -40775,7 +40849,7 @@ Papacarie is compared with Carisolv in the studies of Kumar, El-Tekeya, Pires Co
 
 ### Clinical Procedure
 
-(TPD4 Reference, p569; read from page image)
+(TPD4 Reference, p569)
 1. **Radiograph** of the target tooth.
 2. **Prophylaxis** with rubber cup and pumice slurry.
 3. Rinse with air/water spray or a wet cotton pellet.
@@ -40885,8 +40959,9 @@ Six-step strip of papain gel use from prophylaxis to restoration, showing bubble
 
 ### Definition
 
-* **Operative dentistry (TPD4 Reference, p575):** "Operative dentistry is the art and science of the diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function, and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient."
-* **Pediatric operative dentistry** is "a dynamic combination of ever improving materials and new techniques" (TPD4 p575).
+> **Operative dentistry:** "Operative dentistry is the art and science of the diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function, and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient." (TPD4 Reference, p575)
+
+> **Pediatric operative dentistry:** "a dynamic combination of ever improving materials and new techniques" (TPD4 p575)
 * **GV Black, 1924:** outlined several steps for preparing carious permanent teeth for amalgam. The same steps are used in primary teeth, slightly modified (TPD4 p575).
 
 ### Importance of Primary Teeth
@@ -40912,7 +40987,7 @@ Six-step strip of papain gel use from prophylaxis to restoration, showing bubble
 
 ### General and Crown Differences
 
-TPD4 rows are from Table 44.1 (p576-577); TOP rows are from Table 7.1 (p281-282, read from page images).
+TPD4 rows are from Table 44.1 (p576-577); TOP rows are from Table 7.1 (p281-282).
 
 | Feature | Primary | Permanent | Source |
 | :--- | :--- | :--- | :--- |
@@ -41252,14 +41327,21 @@ Black writes only the address of the damage: which street, which door. Mount and
 
 ### Definitions of the Forms
 
-* **Outline form (TPD4 Reference, p578):** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces."
-* **Primary resistance form (TPD4 p578):** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth."
-* **Resistance form (TOP Reference, p287):** "It is the shape given to the cavity to enable the tooth as well as the restoration to withstand the stresses of mastication to which it is subjected."
-* **Primary retention form (TPD4 p578):** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces."
-* **Retention form (TOP p288):** "It is comprised of those factors of cavity design that prevent the restoration from being displaced."
-* **Convenience form (TPD4 p578):** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth."
-* **Convenience form (TOP p288):** "It includes shaping the cavity to facilitate access for instrumentation, for condensation, adaptation and finishing."
-* **Finishing the enamel walls (TOP p288):** "It is the further development of specific cavosurface design and degree of smoothness that will bring about the maximum effectiveness of the restorative material being used."
+> **Outline form:** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces." (TPD4 Reference, p578)
+
+> **Primary resistance form:** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth." (TPD4 p578)
+
+> **Resistance form:** "It is the shape given to the cavity to enable the tooth as well as the restoration to withstand the stresses of mastication to which it is subjected." (TOP Reference, p287)
+
+> **Primary retention form:** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces." (TPD4 p578)
+
+> **Retention form:** "It is comprised of those factors of cavity design that prevent the restoration from being displaced." (TOP p288)
+
+> **Convenience form:** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth." (TPD4 p578)
+
+> **Convenience form:** "It includes shaping the cavity to facilitate access for instrumentation, for condensation, adaptation and finishing." (TOP p288)
+
+> **Finishing the enamel walls:** "It is the further development of specific cavosurface design and degree of smoothness that will bring about the maximum effectiveness of the restorative material being used." (TOP p288)
 
 ### Steps of Tooth Preparation
 
@@ -41370,7 +41452,7 @@ Black writes only the address of the damage: which street, which door. Mount and
 
 ### Iatrogenic Factors Affecting the Pulp
 
-(TOP Reference, p289, Table 7.2b; read from page image)
+(TOP Reference, p289, Table 7.2b)
 
 | Factor | Effect | Prevention |
 | :--- | :--- | :--- |
@@ -41388,7 +41470,7 @@ Black writes only the address of the damage: which street, which door. Mount and
 | **Polishing** | Frictional heat | Wet field |
 | **Orthodontic treatment** | Apical vessels disturbed; severe cases, necrosis | Force below **50 to 70 g** |
 
-**Unsure:** the high speed pressure limit reads "12 ounces" on the scan but is larger than the low speed limit and carries a pen mark over the digit. Check another copy before quoting it.
+**Print note:** the two pressure limits are probably exchanged, because high speed needs the lighter pressure (extra). Check another book before quoting them.
 
 ### Resistance Form versus Retention Form
 
@@ -41757,7 +41839,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 | Tooth | Clamp (TOP p294) |
 | :--- | :--- |
-| Partially erupted permanent molar | "154A" as it reads on the scan (**unsure**), 8A Ivory |
+| Partially erupted permanent molar | "154A" as printed, probably 14A; 8A Ivory |
 | Fully erupted permanent molar | 14, 8 Ivory |
 | Second primary molar | 26, 27 SS White; 3 Ivory |
 | First primary molar, bicuspid, permanent canine | 2, 2A Ivory |
@@ -41773,8 +41855,6 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 * **Floss** (waxed in TOP), **template**, scissors (TPD4 p585; TOP p292).
 
 ### Clamp Chart (TPD4 p583, Fig 44.10)
-
-*(Read from page image)*
 
 | Clamp | Use |
 | :--- | :--- |
@@ -41800,7 +41880,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 ### Punching the Holes in the Primary Dentition
 
-The dam is routinely placed over **c, d, e**. Marking is by this method or by a ready template (TOP Reference, p294-295; read from page image).
+The dam is routinely placed over **c, d, e**. Marking is by this method or by a ready template (TOP Reference, p294-295).
 
 | Step | Maxillary arch | Mandibular arch |
 | :--- | :--- | :--- |
@@ -41836,7 +41916,7 @@ The dam is routinely placed over **c, d, e**. Marking is by this method or by a 
 (TPD4 Reference, p587-588)
 
 * **Quick dam or Insta-dam:** pre-attached frame; easy; quick; radiographs simpler; rectangle or circle.
-* **InstaDam steps (TPD4 p587, Fig 44.20, read from page image; the maker calls it a 9 second system):**
+* **InstaDam steps (TPD4 p587, Fig 44.20; the maker calls it a 9 second system):**
   1. Preframed dam, bubblegum flavor, choice of colors.
   2. Punch a hole on the bigger side, which is the working side. Engage the clamp wings in the hole. An autoclavable stick in the prepunched holes of the frame acts as a handle while placing suction or taking radiographs.
   3. Engage the forceps in the clamp and carry the whole assembly to the mouth.
@@ -41959,9 +42039,11 @@ The tooth wears a raincoat, the hanger keeps the coat stretched and the clip kee
 
 ### Definitions
 
-* **Matricing (TPD4 Reference, p579):** "Matricing is a procedure whereby a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix."
-* **Matricing (TOP Reference, p297):** "Matricing is the procedure whereby a temporary wall is created opposite to axial walls, surrounding areas of tooth structure that were lost during preparation."
-* **Wedge (TPD4 p580-581):** "a piece of wood, metal, etc., one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways."
+> **Matricing:** "Matricing is a procedure whereby a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix." (TPD4 Reference, p579)
+
+> **Matricing:** "Matricing is the procedure whereby a temporary wall is created opposite to axial walls, surrounding areas of tooth structure that were lost during preparation." (TOP Reference, p297)
+
+> **Wedge:** "a piece of wood, metal, etc., one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways." (TPD4 p580-581)
 
 ### Rationale, Functions and Requirements
 
@@ -42131,7 +42213,8 @@ Proximal section of two molars with matrix band and wedge, against the overhang 
 
 ### Definition and History
 
-* **Definition (TPD4 Reference, p589):** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue."
+> **Air abrasion:** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue." (TPD4 Reference, p589)
+
 * **Synonyms:** micro air-abrasion, kinetic cavity preparation (TPD4 p589).
 * **TOP Reference, p297:** fine particles of powder fired at high speed in a controlled manner instead of high and low speed drills.
 * **History (TPD4 p588):** Dr **Robert Black**, Corpus Christi, Texas, 1940s; **1951** Airdent unit (SS White).
@@ -42163,7 +42246,7 @@ Proximal section of two molars with matrix band and wedge, against the overhang 
 
 ### Procedure
 
-(TPD4 Reference, p589 flowchart; read from page image)
+(TPD4 Reference, p589 flowchart)
 
 1. Preoperative radiograph for interproximal caries.
 2. Isolate, preferably with rubber dam.
@@ -42302,7 +42385,8 @@ Wind with fine sand wears away soft paint without touching you with a tool. Air 
 
 ### Definition and Requirements
 
-* **Dental amalgam (TPD4 Reference, p592):** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy."
+> **Dental amalgam:** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy." (TPD4 Reference, p592)
+
 * Used for more than **150 years** (TPD4 p592). TOP p310 calls it the most reliable and inexpensive material for deciduous teeth.
 * Deciduous teeth have a limited life span, so **plastic materials placed directly** are normal. Gold inlays and foils are difficult in young patients (TOP Reference, p299).
 
@@ -42325,7 +42409,7 @@ Wind with fine sand wears away soft paint without touching you with a tool. Air 
 | **Particle shape** | **Lathe-cut:** irregular filings cut from an ingot on a lathe. **Spherical:** liquid alloy atomized into a stream of inert gas. **Admixed:** contains both lathe-cut and spherical particles |
 | **Gamma 2 content (TOP)** | Gamma 2 containing; gamma 2 free |
 
-### Composition by Weight (TOP p311, Table 7.4; read from page image)
+### Composition by Weight (TOP p311, Table 7.4)
 
 | Metal | Low copper alloy | High copper alloy |
 | :--- | :--- | :--- |
@@ -42558,7 +42642,7 @@ New amalgam always has some microleakage. Two alternatives (TOP Reference, p312)
 | **Marginal leakage** | Significantly less than conventional amalgam |
 | **Cuspal flexure** | Reduced; tooth is stronger |
 
-### Clinical Technique (read from page image)
+### Clinical Technique
 
 1. Anesthesia and rubber dam.
 2. Remove smear layer with **10 to 40 percent polyacrylic acid for 10 seconds**; rinse.
@@ -42566,7 +42650,7 @@ New amalgam always has some microleakage. Two alternatives (TOP Reference, p312)
 4. Matrix band; etch cement and enamel with **40 percent phosphoric acid gel for 20 seconds**; rinse **20 seconds**; dry.
 5. Condense and carve amalgam as usual.
 6. Remove band and dam; check occlusion.
-7. Polish with **pumice and tin oxide**. The time is missing in print: "approximately minutes after condensation" (**unsure**).
+7. Polish with **pumice and tin oxide**. The time is missing in print: "approximately minutes after condensation".
 
 ### Conventional versus Bonded Amalgam (TPD4 p594)
 
@@ -42659,8 +42743,10 @@ Ordinary amalgam is a plug wedged into a hole; water creeps around it. Bonded am
 
 ### Definition and History
 
-* **Composite (TPD4 Reference, p595):** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e., metals, ceramics, and polymers."
-* **Dental composites (TPD4 p595):** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane-coupling agents which bond the reinforcing fillers to the polymer matrix."
+> **Composite:** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e., metals, ceramics, and polymers." (TPD4 Reference, p595)
+
+> **Dental composites:** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane-coupling agents which bond the reinforcing fillers to the polymer matrix." (TPD4 p595)
+
 * **Word:** componere, to combine. Developed in **1962** by combining dimethacrylates (epoxy resin and methacrylic acid) with silanized quartz powder, Bowen 1963 (TPD4 p595).
 
 | Person | Date | Contribution (TOP Reference, p305, Table 7.3) |
@@ -42694,7 +42780,7 @@ Ordinary amalgam is a plug wedged into a hole; water creeps around it. Bonded am
 
 ### Classification by Matrix
 
-(TPD4 Reference, p595; read from page image)
+(TPD4 Reference, p595)
 
 | Matrix | Chemical system | Group | Example |
 | :--- | :--- | :--- | :--- |
@@ -42705,7 +42791,7 @@ Ordinary amalgam is a plug wedged into a hole; water creeps around it. Bonded am
 
 ### Classification by Filler: Lutz and Phillips 1983
 
-*(TPD4 Reference, p595; read from page image; the author is misprinted "Phiups")*
+*(TPD4 Reference, p595; the author is misprinted "Phiups")*
 
 | Feature | Macrofiller (above 10 micrometres) | Hybrid (macrofiller with 0.01-0.1 micrometre, as printed) | Homogeneous microfiller | Inhomogeneous microfiller |
 | :--- | :--- | :--- | :--- | :--- |
@@ -43153,7 +43239,7 @@ Incremental composite placement with light position and shrinkage direction, bes
 
 ### Lining Materials
 
-Reasons for a lining: sedate an inflamed pulp and prevent irritation from sudden temperature change (TOP Reference, p312-313; read from page images).
+Reasons for a lining: sedate an inflamed pulp and prevent irritation from sudden temperature change (TOP Reference, p312-313).
 
 | Material | Why it was used | Verdict |
 | :--- | :--- | :--- |
@@ -43309,7 +43395,7 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 | **VIII** | GIC for ART |
 | **IX** | Geriatric and pediatric |
 
-### By Author (TPD4 p601-602; read from page image)
+### By Author (TPD4 p601-602)
 
 | Author | Scheme |
 | :--- | :--- |
@@ -43333,7 +43419,7 @@ Made to combine the merits of **silicate** and **polycarboxylate** cements. Firs
 
 ### Setting Reaction
 
-An **acid base** reaction (TPD4 Reference, p604 flowchart, read from page image; TOP Reference, p301-303)
+An **acid base** reaction (TPD4 Reference, p604 flowchart; TOP Reference, p301-303)
 
 1. Powder and liquid are mixed; **hydrogen ions** attack the glass surface.
 2. **Calcium, aluminium, sodium and fluoride** ions are released.
@@ -43682,9 +43768,11 @@ Cement, ion enriched layer and tooth with exchanged ions, beside a fluoride rele
 
 ### Definitions
 
-* **Zirconomer (TPD4 Reference, p607):** "Zirconomer defines a new class of restorative glass ionomer that promises the strength and durability of amalgam with the protective benefits of glass ionomer while completely eliminating the hazard of mercury."
-* **Stimuli-responsive materials (TPD4 p597):** "Stimuli-responsive materials possess properties that may be considerably changed in a controlled fashion by external stimuli such as changes of temperature, mechanical stress, pH, moisture or electric or magnetic fields."
-* **Nanocomposite (TPD4 p597):** "Nanotechnology may provide composite resins with a dramatically smaller filler particle size that can be dissolved in higher concentrations and polymerized into the resin system."
+> **Zirconomer:** "Zirconomer defines a new class of restorative glass ionomer that promises the strength and durability of amalgam with the protective benefits of glass ionomer while completely eliminating the hazard of mercury." (TPD4 Reference, p607)
+
+> **Stimuli-responsive materials:** "Stimuli-responsive materials possess properties that may be considerably changed in a controlled fashion by external stimuli such as changes of temperature, mechanical stress, pH, moisture or electric or magnetic fields." (TPD4 p597)
+
+> **Nanocomposite:** "Nanotechnology may provide composite resins with a dramatically smaller filler particle size that can be dissolved in higher concentrations and polymerized into the resin system." (TPD4 p597)
 
 ### Classification
 
@@ -43860,7 +43948,8 @@ A wall of stones alone has gaps. Nanoparticles are sand poured into the gaps, an
 
 ### Concept
 
-* **Meaning (TPD4 Reference, p609):** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible."
+> **Minimal intervention dentistry:** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible." (TPD4 Reference, p609)
+
 * The surgical approach is "inefficient and destructive" and "maximally interventionist".
 * **Started by** Knight and Hunt, **1984**; classification by Mount and Hume, **1997** (TPD4 p610, p613).
 * **Closing message (p613):** natural tooth cannot really be imitated on a long-term basis, so retain it. Therapy for the disease is the **first line of defence**. An early lesion does not justify cutting tooth for theoretic resistance or mechanical retention.
@@ -44137,7 +44226,7 @@ Site is the address of the lesion and size is how big the crowd is. Two numbers 
 
 **Aim:** reach the lesion through the occlusal surface so as to keep the marginal ridge strong (TPD4 Reference, p612).
 
-### TPD4 Flowchart (p612, read from page image)
+### TPD4 Flowchart (p612)
 
 1. Start the cavity in the direction of the lesion.
 2. After the lesion is spotted, use a **slow speed round bur** to remove remaining caries.
@@ -44565,7 +44654,8 @@ Four molar sections comparing complete, stepwise, partial and no caries removal,
 
 ### Definition and Origin
 
-* **ART (TPD4 Reference, p614):** "The atraumatic restorative treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material."
+> **ART:** "The atraumatic restorative treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material." (TPD4 Reference, p614)
+
 * **Other name:** Alternate Restorative Treatment.
 
 ### Why It Was Needed (TPD4 p614)
@@ -44730,7 +44820,7 @@ ART is a carpenter with hand tools in a village without power. A good seat, good
 
 ### Procedure
 
-(TPD4 Reference, p617 flowchart, read from page image; Figs 47.5A to H)
+(TPD4 Reference, p617 flowchart; Figs 47.5A to H)
 
 1. Isolate the tooth with **cotton rolls**.
 2. Clean the surface with a **wet cotton pellet**.
@@ -44909,8 +44999,10 @@ Six frames of ART: hatchet opening, excavation, conditioning, filling, finger pr
 
 ### Definition and History
 
-* **Stainless steel crowns (TPD4 Reference, p621):** "Stainless steel crowns can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent."
-* **Stainless steel crown (TOP Reference, p321):** "Stainless steel crown is a semi-permanent restoration used in the primary and young permanent teeth."
+> **Stainless steel crowns:** "Stainless steel crowns can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent." (TPD4 Reference, p621)
+
+> **Stainless steel crown:** "Stainless steel crown is a semi-permanent restoration used in the primary and young permanent teeth." (TOP Reference, p321)
+
 * **AAPD name (AAPD Restorative, p6):** preformed metal crowns (**PMC**), also known as SSC. The definition is the same as in TPD4.
 
 ### History
@@ -44988,7 +45080,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile (TPD4 p622). TPD Reference 
 
 ### Composition: 18-8 Stainless Steel
 
-(TPD4 Reference, p623, boxes read from page image; TOP Reference, p323)
+(TPD4 Reference, p623; TOP Reference, p323)
 
 * Stainless steels are **low-carbon** alloy steels with at least **11.5 percent chromium**.
 
@@ -45024,7 +45116,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile (TPD4 p622). TPD Reference 
 * **Higher hardness** makes the crown **more difficult to contour and adapt** (TPD4 p623).
 * Good formability and ductility for clinical adaptation, and wear resistance against occlusal forces (TOP p323).
 
-### The Three Printed Compositions (Read from Page Images)
+### The Three Printed Compositions
 
 | Element | TPD4 box, p623 | TPD4 classification, p622 | TOP p323 |
 | :--- | :--- | :--- | :--- |
@@ -45155,7 +45247,7 @@ Untrimmed, pretrimmed and precontoured crown forms side by side, with compositio
 | **Space maintainer** | Crown and loop, or crown band and loop | TPD4 p622 |
 | **Preventive restoration** | High caries susceptibility; handicapped child with poor hygiene | TOP p324 |
 | **Mixed dentition** | On primary molars, prevents undue wear of first permanent molars | TOP p324 |
-| **Single tooth crossbite** | See section 3 | TOP p324 |
+| **Single tooth crossbite** | See "Two Special Uses" | TOP p324 |
 | **Lost anterior teeth** | **Double** crowns on abutment teeth to replace maxillary anteriors | TOP p324 |
 
 **AAPD additions (AAPD Restorative, p6):** cervical decalcification; when another material is likely to fail; definitive treatment for high caries-risk children, often when treated under sedation or general anesthesia.
@@ -45414,7 +45506,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 * Sizes **2 to 7** are available and can be tried until one fits (TPD4 p635, Fig 48.24).
 * **When:** before preparation from the tooth width, or after reduction by trial (TOP p325). TPD4 measures the tooth before preparation (p635).
 
-### Table 48.1: Crown Dimensions in mm (TPD4 p626, Read from Page Image)
+### Table 48.1: Crown Dimensions in mm (TPD4 p626)
 
 | Crown | Mesiodistal | Labiolingual | Occlusocervical |
 | :--- | :--- | :--- | :--- |
@@ -45747,7 +45839,7 @@ Take a little off the top and shave the two sides smoothly. Leave a step on the 
 
 ### The Whole Procedure in Order
 
-(TPD4 Reference, p634 flowchart, read from page image)
+(TPD4 Reference, p634 flowchart)
 
 1. Select crown by mesiodistal diameter; pick it up with sterile tweezers
 2. Evaluate the occlusion
@@ -45767,7 +45859,7 @@ Take a little off the top and shave the two sides smoothly. Leave a step on the 
 16. Remove excess cement
 17. Polish with acidulated phosphate fluoride paste
 
-### The Ten Picture Steps (Fig 48.24, TPD4 p635, Read from Page Image)
+### The Ten Picture Steps (Fig 48.24, TPD4 p635)
 
 * **Tooth:** 1 rubber dam, mesiodistal width measured before preparation; 2 occlusal reduction with a large diamond bur, 1 to 1.5 mm; 3 proximal reduction with a tapered diamond bur, no ledge; 4 final preparation.
 * **Crown:** 5 selection for trial fit; 6 placement; 7 clinical trial (blanching, festooning, trimming); 8 contouring and crimping; 9 cementation, lingual to buccal; 10 final check.
@@ -45867,7 +45959,8 @@ The lid must be the right height, curved like the jar and turned in at the rim. 
 
 ### Definition and Basis
 
-* **Hall technique (TPD4 Reference, p623):** "This method of SSCs is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success."
+> **Hall technique:** "This method of SSCs is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success." (TPD4 Reference, p623)
+
 * **AAPD Restorative (p7):** a crown is cemented over a caries-affected primary molar **without local anesthetic, caries removal or tooth preparation**.
 * **How it works (AAPD Restorative, p7-8):** caries is controlled by managing the **biofilm**. Bacteria sealed in and denied substrate die, and a crown is the best way to make the marginal seal.
 
@@ -46055,7 +46148,7 @@ Six frames of the Hall technique with caries sealed beneath the crown.
 | **Crown too large** (small tooth, often after space loss) | Cut up the **buccal** surface to the occlusal surface; **overlap** the edges; try in and mark the overlap; **spot weld**; polish with rubber wheel and fine abrasives |
 | **Crown too small** (large tooth) | Cut, separate the edges and weld a piece of **0.004 inch** orthodontic band across; contour; **solder** to fill microscopic gaps; polish |
 
-### Step Lists in TPD4 (p632, Flowcharts Read from Page Image)
+### Step Lists in TPD4 (p632)
 
 | Step | Oversized crown | Undersized crown |
 | :--- | :--- | :--- |
@@ -46080,7 +46173,7 @@ Six frames of the Hall technique with caries sealed beneath the crown.
 | **Bruxism** | Increase the **occlusal thickness** of the crown to compensate for wear: **Croll** (1982) | TPD4 p633 |
 | **Lower molar with a small mesiodistal width** | Use an **upper molar crown** | TPD4 p633 |
 
-### Crown Extension for a Deep Proximal Lesion (TPD4 p633, Flowchart Read from Page Image)
+### Crown Extension for a Deep Proximal Lesion (TPD4 p633)
 
 1. Prepare the crown for the tooth.
 2. Cut a piece of **orthodontic band** conforming to the lesion.
@@ -46096,7 +46189,7 @@ Six frames of the Hall technique with caries sealed beneath the crown.
 | **Interproximal ledge** | Wrong angulation of the tapered fissure bur | Crown difficult to seat | Remove the ledge. If the neighbour is **partly erupted**, contact is poor and a deep slice may cause a ledge or damage the erupting tooth: **delay** the crown |
 | **Crown tilt** | Lingual or buccal wall lost by caries or bad cutting; crown tilts to the deficient side | Minimal in primary teeth; on young **permanent molars** the opposing tooth may supraerupt | Build a core (alloy) **before** crowning |
 | **Poor margins** | Poor adaptation | Recurrent caries, plaque, gingivitis | Accurate contouring and crimping (extra) |
-| **Inhalation or ingestion** | Slip from the hand, sudden movement | See section 8 | Rubber dam until cementation, upright seating, floss on the crown |
+| **Inhalation or ingestion** | Slip from the hand, sudden movement | See "Inhaled or Swallowed Crown" | Rubber dam until cementation, upright seating, floss on the crown |
 
 ### Inhaled or Swallowed Crown: What to Do
 
@@ -46256,7 +46349,7 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 * Restorative options may be **biological** or **resin composite** (direct or indirect), or a **prefabricated crown** (TPD4 p638).
 * **Print point:** p638 lists "Zirconia crowns (Cheng crowns, Kinder krowns)", but p641 describes both under composite faced steel crowns. Both names are also sold as zirconia crowns: see the zirconia topics of Chapter 82.
 
-### Treatment Flowchart for Restoring Primary Anterior Teeth (TPD4 p639, Read from Page Image)
+### Treatment Flowchart for Restoring Primary Anterior Teeth (TPD4 p639)
 
 | Branch | Type | Members |
 | :--- | :--- | :--- |
@@ -46281,8 +46374,9 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 
 ### Facial Cut Out (Open Face) Crown
 
+> **Facial cut out crown:** "simply a stainless steel crown with the labial surface trimmed away to leave a crown perimeter which is then restored with a resin veneering." (TOP Reference, p332)
+
 * **What:** the labial part of the anterior steel crown is removed and **composite** is placed in the labial fenestration as a facing (TPD4 Reference, p639).
-* **TOP Reference (p332):** "simply a stainless steel crown with the labial surface trimmed away to leave a crown perimeter which is then restored with a resin veneering."
 * **Indication:** **maxillary canines**, where strength is a major requirement as compared to esthetics (TPD4 p639).
 
 | Advantages | Disadvantages |
@@ -46305,8 +46399,9 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 
 ### Preveneered Stainless Steel Crowns
 
-* **Definition (TPD4 Reference, p640):** "In these crowns, the composite resins and thermoplastics are bonded to the metal."
-* **Purpose (p640):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
+> **Preveneered stainless steel crowns:** "In these crowns, the composite resins and thermoplastics are bonded to the metal." (TPD4 Reference, p640)
+
+**Purpose (p640):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
 
 | Advantages (TPD4 p640) | Drawbacks (TPD4 p640) |
 | :--- | :--- |
@@ -46429,8 +46524,10 @@ Plain, open face and preveneered steel crowns on an incisor, front and section, 
 
 ### Polycarbonate Crowns: Definition and Properties
 
-* **Material (TPD4 Reference, p642):** "Polycarbonates are aromatic linear polyesters of carbonic acid."
-* **Clinical definition (TOP Reference, p321):** "Polycarbonate crowns are temporary crowns which can be given as fixed prosthesis to deciduous anterior teeth which will get exfoliated in future." (printed "anteerior")
+> **Material:** "Polycarbonates are aromatic linear polyesters of carbonic acid." (TPD4 Reference, p642)
+
+> **Polycarbonate crowns:** "Polycarbonate crowns are temporary crowns which can be given as fixed prosthesis to deciduous anterior teeth which will get exfoliated in future." (printed "anteerior") (TOP Reference, p321)
+
 * **Thermoplastic:** molded as solids by heat and pressure. High **impact strength** and rigidity (TPD4 p642).
 
 | Advantages | Disadvantages |
@@ -46456,7 +46553,7 @@ Plain, open face and preveneered steel crowns on an incisor, front and section, 
 
 ### Polycarbonate Crowns: Technique
 
-### TOP Reference, p321 (Eight Steps, Read from Page Image)
+### TOP Reference, p321 (Eight Steps)
 
 1. **Select** by mesiodistal width and length (printed "cervico-mesial"), and by shade.
 2. Reduce labiolingually by about **0.5 mm**.
@@ -46491,7 +46588,8 @@ Plain, open face and preveneered steel crowns on an incisor, front and section, 
 
 ### Strip Crowns: Definition and Advantages
 
-* **Definition (TPD4 Reference, p644):** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth."
+> **Strip crowns:** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth." (TPD4 Reference, p644)
+
 * Forms are filled with **composite** and **bonded** on the tooth.
 
 ### Advantages (TPD4 p644)
@@ -46802,8 +46900,9 @@ Shell crown sequence from cast to cementation with a silicone positioner, with b
 
 (TPD4 Reference, p1035-1036)
 
-* **Zirconia:** "Zirconia (zirconium dioxide, ZrO2), also named as "ceramic steel", has optimum properties for dental use - superior toughness, strength, and fatigue resistance, in addition to excellent wear properties and biocompatibility." (p1036)
-* **The crowns:** "Prefabricated monolith zirconia crowns are made of yttrium-stabilized zirconium and are either milled or injection molded." (p1035)
+> **Zirconia:** "Zirconia (zirconium dioxide, ZrO2), also named as "ceramic steel", has optimum properties for dental use - superior toughness, strength, and fatigue resistance, in addition to excellent wear properties and biocompatibility." (p1036)
+
+> **Prefabricated zirconia crowns:** "Prefabricated monolith zirconia crowns are made of yttrium-stabilized zirconium and are either milled or injection molded." (p1035)
 
 ### Why They Were Needed (p1035)
 
@@ -47003,7 +47102,7 @@ It looks like a white cup but behaves like steel. You can sterilize it and chew 
 | **3. Supragingival reduction** | **Chamfer** finish line of **0.5 to 1 mm** on all four sides, equigingival. If the contact is tight, break it | **Chamfer** bur; **taper** bur for the contact |
 | **4. Subgingival reduction** | Remove the chamfer line going **1 to 2 mm subgingival**, to a **feather edge or no finish line** | **Taper** bur |
 | **5. Check fit, control bleeding** | Check for **passive fit**. Control bleeding with pressure or hemostat | - |
-| **6. Cementation** | Clean, dry, fill, seat, clear the excess, take a radiograph | See section 4 |
+| **6. Cementation** | Clean, dry, fill, seat, clear the excess, take a radiograph | See "Cementation in Detail" |
 
 * **Company variation in Step 2:** **NuSmile** advocates a **sloped** occlusal pattern following the cuspal inclines; **Kinder Krown, Sprig and Kids-e** advocate a **flat** preparation.
 * **Print point:** Step 4 is headed "Supragingival reduction" in the text, but it goes 1 to 2 mm subgingival, and Figs 82.1A and B label it **subgingival preparation**.
@@ -47233,7 +47332,7 @@ Six frames: crown selection, 1.5-2 mm occlusal reduction, 0.5-1 mm supragingival
 
 ### Wall Thickness Printed on the Figures
 
-(TPD4 Reference, p652-653, read from the page images of Figs 50.2 to 50.7)
+(TPD4 Reference, p652-653)
 
 The figures print numbers beside the outer surface and inside the dentin. **The book gives no unit and no legend.** They fit millimetres: outer number = pulp to tooth surface, inner number = dentin alone. This reading is an inference, not a statement of the book.
 
@@ -47410,7 +47509,7 @@ A primary tooth is a small house with one big room and thin walls. A nail driven
 
 ### Wall Thickness Printed on the Molar Figures
 
-(TPD4 Reference, p654-656, read from the page images of Figs 50.8 to 50.11)
+(TPD4 Reference, p654-656)
 
 As for the anterior teeth, the book prints **no unit and no legend**; the numbers fit millimetres (inference). Outer = pulp to surface; inner = dentin alone.
 
@@ -47535,9 +47634,11 @@ Primary molar in section with projecting horns, 2 mm horn to surface, low furcat
 
 ### Definitions
 
-* **Dental pulp (TOP Reference, p336):** "Dental pulp may be defined as a special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance."
-* **Pediatric endodontics (TOP Reference, p335):** "a relatively new terminology, which deals with the management of pulpally involved teeth in children."
-* **Pulp dentin complex (TOP p336):** the functional entity formed by the odontoblasts and dentin.
+> **Dental pulp:** "Dental pulp may be defined as a special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance." (TOP Reference, p336)
+
+> **Pediatric endodontics:** "a relatively new terminology, which deals with the management of pulpally involved teeth in children." (TOP Reference, p335)
+
+> **Pulp dentin complex:** "It has a close relationship between its peripheral cells, the odontoblasts and dentin therapy making it a functional entity, sometimes referred to as the pulp dentin complex." *(TOP Reference, p336; "therapy" is a misprint for "thereby")*
 
 ### Historical Note and Special Problems
 
@@ -47601,7 +47702,7 @@ Accessory roots usually form in one of two ways, both by a change in the **Hertw
 * **Central pulp zone:** the main body. A core of loose connective tissue (stroma) with large nerves and vessels that branch to the outer layers. It is outlined by the **cell rich zone**, full of undifferentiated mesenchymal (reserve) cells and fibroblasts. Main extracellular components: ground substance and collagen.
 * **Peripheral zone:** the sub-dentinoblastic region or **zone of Weil**, a **cell free zone** that may shrink or temporarily disappear. Plexuses of capillaries and small nerve fibers ramify here, deep to the odontoblastic layer. The fibers lose their **myelin sheath** and end as **free nerve endings**, so the pulp shows **pain as the only sensation** whatever the stimulus.
 
-### Table 8.1 Structural Elements of the Pulp (TOP p337, read from page image)
+### Table 8.1 Structural Elements of the Pulp (TOP p337)
 
 | Cellular component | Location | Function |
 | :--- | :--- | :--- |
@@ -47740,17 +47841,23 @@ Zones of the pulp from dentin inwards: odontoblasts, cell free zone of Weil, cel
 
 ### Definitions
 
-* **Painful pulpitis (TOP Reference, p337):** "Painful pulpitis is a clinically detectable inflammatory response of the pulpal connective tissue to an irritant."
-* **Hyperplastic pulpitis (TPD4 Reference, p659):** "Hyperplastic pulpitis (pulp polyp) is a productive inflammatory response of pulp."
-* **Hyperplastic pulpitis (TOP p338):** "a reddish cauliflower-like overgrowth of pulp tissue through and around a carious exposure."
-* **Internal resorption (TPD4 p659):** "The term internal resorption is applied to the destruction of predentin and dentin."
-* **Necrosis (TOP p338):** "Necrosis, death of the pulp, may result from untreated irreversible pulpitis or may occur immediately after a traumatic injury that disrupts the blood supply to the pulp."
-* **Dentine sensitivity (TPD4 p658):** "When pain occurs with thermal, chemical, tactile, or osmotic stimuli associated with exposed dentine, the diagnosis is dentine sensitivity."
-* **Atrophy (TPD4 p659):** "Atrophy is a normal physiologic process that occurs with age and is asymptomatic."
+> **Painful pulpitis:** "Painful pulpitis is a clinically detectable inflammatory response of the pulpal connective tissue to an irritant." (TOP Reference, p337)
+
+> **Hyperplastic pulpitis:** "Hyperplastic pulpitis (pulp polyp) is a productive inflammatory response of pulp." (TPD4 Reference, p659)
+
+> **Hyperplastic pulpitis:** "a reddish cauliflower-like overgrowth of pulp tissue through and around a carious exposure." (TOP p338)
+
+> **Internal resorption:** "The term internal resorption is applied to the destruction of predentin and dentin." (TPD4 p659)
+
+> **Necrosis:** "Necrosis, death of the pulp, may result from untreated irreversible pulpitis or may occur immediately after a traumatic injury that disrupts the blood supply to the pulp." (TOP p338)
+
+> **Dentine sensitivity:** "When pain occurs with thermal, chemical, tactile, or osmotic stimuli associated with exposed dentine, the diagnosis is dentine sensitivity." (TPD4 p658)
+
+> **Atrophy:** "Atrophy is a normal physiologic process that occurs with age and is asymptomatic." (TPD4 p659)
 
 ### Classification of Pulp Diseases
 
-### TOP Reference (p337, read from page image)
+### TOP Reference (p337)
 
 1. **Hyperemia:** reversible; irreversible.
 2. **Pulpitis:** acute pulpitis; chronic ulcerative pulpitis; chronic hyperplastic pulpitis.
@@ -47965,12 +48072,17 @@ Flowchart from irritant to necrosis and periapical lesion, with a section of a p
 
 ### Definitions (TPD4 Reference, p660-661)
 
-* **Acute apical periodontitis:** "It is painful inflammation of the periodontal tissues."
-* **Acute periapical abscess:** "It refers to painful localized collection of pus in the periapical connective tissue."
-* **Chronic periradicular abscess:** "An inflammatory reaction to pulpal infection and necrosis characterized by gradual onset, little or no discomfort, and intermittent discharge of pus through an associated sinus tract."
-* **Recrudescent abscess:** "It refers to an acute exacerbation arising from a pre-existing chronic lesion."
-* **Periapical granuloma:** "This disease entity is characterized by growth of granulation tissue in relation to the periodontium at the apex in response continued bacterial irritation." (as printed)
-* **Periapical cyst:** "The radicular cyst is a chronic inflammatory lesion with a closed pathologic cavity, lined either partially or completely by epithelium."
+> **Acute apical periodontitis:** "It is painful inflammation of the periodontal tissues."
+
+> **Acute periapical abscess:** "It refers to painful localized collection of pus in the periapical connective tissue."
+
+> **Chronic periradicular abscess:** "An inflammatory reaction to pulpal infection and necrosis characterized by gradual onset, little or no discomfort, and intermittent discharge of pus through an associated sinus tract."
+
+> **Recrudescent abscess:** "It refers to an acute exacerbation arising from a pre-existing chronic lesion."
+
+> **Periapical granuloma:** "This disease entity is characterized by growth of granulation tissue in relation to the periodontium at the apex in response continued bacterial irritation." (as printed)
+
+> **Periapical cyst:** "The radicular cyst is a chronic inflammatory lesion with a closed pathologic cavity, lined either partially or completely by epithelium."
 
 ### Classification
 
@@ -48332,11 +48444,15 @@ Decision chart from provoked or spontaneous pain to diagnosis, with keys for ble
 
 ### Definitions (TPD4 Reference, p664)
 
-* **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
-* **Pulp vitality testing:** "Assessment of the pulp's blood supply."
-* **Pulp sensibility testing:** "Assessment of the pulp's sensory response."
-* **Sensibility:** "Sensibility is defined as the ability to respond to a stimulus"
-* **Pulp sensitivity:** "Condition of the pulp being very responsive to a stimulus."
+> **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
+
+> **Pulp vitality testing:** "Assessment of the pulp's blood supply."
+
+> **Pulp sensibility testing:** "Assessment of the pulp's sensory response."
+
+> **Sensibility:** "Sensibility is defined as the ability to respond to a stimulus"
+
+> **Pulp sensitivity:** "Condition of the pulp being very responsive to a stimulus."
 
 ### Classification of Pulp Tests
 
@@ -48357,7 +48473,7 @@ Decision chart from provoked or spontaneous pain to diagnosis, with keys for ble
 5. **Experimental invasive:** test cavity, anesthetic testing, pulp hemogram.
 6. **Recent developments (p672-673):** interleukins, gas desaturation, thermographic imaging, optical reflection vitalometry, cholesteric liquid crystals, color power Doppler, radiolabeled microspheres, xenon 133.
 
-### Conventional Methods, Table 8.2 (TOP Reference, p340, read from page image)
+### Conventional Methods, Table 8.2 (TOP Reference, p340)
 
 | Method | Technique or material | Interpretation |
 | :--- | :--- | :--- |
@@ -48903,10 +49019,13 @@ Laser Doppler probe with splint 2 to 3 mm from the gingival margin, and a pulse 
 
 ### Definitions (TPD4 Reference, p671)
 
-* **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
-* **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
-* **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
-* **Specificity:** "describes the ability of a test to detect the absence of disease."
+> **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
+
+> **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
+
+> **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
+
+> **Specificity:** "describes the ability of a test to detect the absence of disease."
 
 ### False Results
 
@@ -49312,7 +49431,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 
 ### ISO Standardization
 
-(TPD4 Reference, p676, Figs 53.1 and 53.2, read from the page image)
+(TPD4 Reference, p676, Figs 53.1 and 53.2)
 
 | Feature | Original: Ingle and Levine, 1958 | New proposal, 2002 |
 | :--- | :--- | :--- |
@@ -49328,7 +49447,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
 
 ### Color Code and Diameters
 
-*(TPD4 Reference, p676, Fig 53.3, read from the page image; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
+*(TPD4 Reference, p676, Fig 53.3; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
 
 | Color as drawn | Size: D0, D16 (mm) | Size: D0, D16 (mm) | Size: D0, D16 (mm) |
 | :--- | :--- | :--- | :--- |
@@ -49748,6 +49867,8 @@ K file, reamer, H file and K-Flex: flute pattern, cross-section and direction of
 
 ### Likely questions
 
+The chapter's own questionnaire (p682) has no question on irrigation. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Discuss root canal irrigation: desired functions, solutions, and devices.
@@ -49768,10 +49889,6 @@ K file, reamer, H file and K-Flex: flute pattern, cross-section and direction of
 3. Dead-water zone
 4. Why a separate syringe for each solution?
 5. Luer-Lok design.
-
-### Definitions
-
-The chapter's own questionnaire (p682) has no question on irrigation.
 
 ### Why Irrigate
 
@@ -49957,7 +50074,7 @@ The brush only opens the way; the water does the washing. One soap lifts the gre
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Indirect pulp capping (Ingle):** "Indirect pulp capping is defined as a procedure wherein small amount of carious dentin is retained in deep areas of cavity to avoid exposure of pulp, followed by placement of a suitable medicament and restorative material that seals off the carious dentin and encourages pulp recovery." (TPD4 Reference, p683)
 
 > **Indirect pulp capping (McDonald):** "A procedure in which only the gross caries is removed from the lesion and the cavity is sealed for a time with a biocompatible material." (TPD4 Reference, p683)
@@ -50291,7 +50408,7 @@ Think of a beam with surface rot: you scrape away the soft, crumbling, rotten ou
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Direct pulp capping (Kopel 1992):** "the placement of a medicament or nonmedicated material on a pulp that has been exposed in course of excavating the last portions of deep dentinal caries or as a result of trauma." (TPD4 Reference, p686)
 
 > **Direct pulp capping (TOP):** "The procedure in which the small exposure of the pulp, encountered during cavity preparation or following a traumatic injury or due to caries, with a sound surrounding dentin, is dressed with an appropriate biocompatible radiopaque base in contact with the exposed pulp tissue prior to placing a restoration is termed as a direct pulp capping." (TOP Reference, p345)
@@ -50571,7 +50688,7 @@ A tiny clean prick in healthy skin heals under a clean dressing because the tiss
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Pulpotomy (Finn 1995):** "the complete removal of the coronal portion of the dental pulp, followed by placement of a suitable dressing or medicament that will promote healing and preserve vitality of the tooth." (TPD4 Reference, p689; TOP Reference, p348)
 
 > **Pulpotomy (American Academy of Pediatric Dentistry 1998):** "the amputation of affected, infected coronal portion of the dental pulp preserving the vitality and function of the remaining part of radicular pulp." (TPD4 Reference, p689)
@@ -50761,7 +50878,7 @@ Permanent tooth hypoplasia; systemic distribution; antigenicity; mutagenicity an
 * **Emmerson et al. (1959 in the reference list):** histology - immediately below the amputation a homogeneous yellow-stained area, below it a normal-appearing fixed zone of pulp tissue, below that degenerated odontoblasts and linear pulp calcification; no inflammatory cells, no resorption or metaplastic changes.
 * **Fuks and Bimstein (1981 in the reference list):** 1:5 dilution of formocresol gave a clinical success of **94.3%**; it is an effective alternate medicament for primary vital pulpotomy.
 
-### Success Rate of Formocresol Pulpotomies (TPD4 Reference, p693, table read from page image)
+### Success Rate of Formocresol Pulpotomies (TPD4 Reference, p693)
 | Author | Observation time | Clinical success % | Radiographic success % |
 | :--- | :--- | :--- | :--- |
 | Doyl et al. (1962) | 5-18 months | 100 | - |
@@ -50894,7 +51011,7 @@ A gardener cuts off the infected top branch of a plant and seals the cut so the 
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Two-visit devitalization pulpotomy:** "This is two-stage procedure involving the use of paraformaldehyde to fix the entire coronal and radicular pulp tissue in two visits." (TPD4 Reference, p692)
 
 > **Mortal pulpotomy:** "It is also called nonvital pulpotomy. Ideally, nonvital tooth should be treated by pulpectomy, but sometimes it is impracticable due to non-negotiable root canals and limited patient cooperation, mortal pulpotomy is indicated for such patients." (TPD4 Reference, p696)
@@ -50968,7 +51085,7 @@ Young permanent molars to be retained only for a short period (Trask 1972).
 
 ### Armamentarium & Materials: Devitalizing Pastes
 
-### Materials Used for Two-visit Pulpotomy (TPD4 Reference, p693, table read from page image)
+### Materials Used for Two-visit Pulpotomy (TPD4 Reference, p693)
 | Gysi Triopaste | Easlick's paraformaldehyde paste | Paraform devitalizing paste |
 | :--- | :--- | :--- |
 | Tricresol | Paraformaldehyde | Paraformaldehyde |
@@ -50977,7 +51094,7 @@ Young permanent molars to be retained only for a short period (Trask 1972).
 | Paraformaldehyde | Petroleum jelly | Carbowax |
 | ZOE | | Carmine to color |
 
-### Formulas with Quantities (TOP Reference, p351, read from page image)
+### Formulas with Quantities (TOP Reference, p351)
 | Paste | Formula |
 | :--- | :--- |
 | **Gysi Triopaste** | Tricresol 10 ml; cresol 20 ml; glycerin 4 ml; paraformaldehyde 20 ml *(as printed)*; zinc oxide 60 gm |
@@ -51211,10 +51328,10 @@ You can pickle the stump (formocresol), lightly varnish only its surface (glutar
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apexogenesis (TPD4):** "It is defined as the treatment of a vital pulp by capping or pulpotomy in order to permit continued growth of the root and closure of the open apex." (TPD4 Reference, p701)
 
-> **Apexogenesis (TOP, Table 8.13):** "It is the physiologic process of root development in vital infected tooth." (TOP Reference, p364)
+> **Apexogenesis (TOP):** "It is the physiologic process of root development in vital infected tooth." (TOP Reference, p364, Table 8.13)
 
 > **Apexogenesis (AAPD Guideline):** "Apexogenesis is a histological term used to describe the continued physiologic development and formation of the root's apex." (AAPD Guideline, p5)
 
@@ -51535,7 +51652,7 @@ A young tree with a damaged crown can still grow its roots if you trim only the 
 
 ### Definitions & Terminology
 
-### Verbatim Descriptions from the Textbook
+### Descriptions
 > **Biodentine:** "Biodentin new bioactive calcium silicate-based cement has been recently launched in the dental market as a 'dentin substitute'" (TPD4 Reference, p700, as printed)
 
 > **Portland cement:** "MTA and Portland cement had the same clinical, biological, and mechanical characteristics. The only difference was bismuth oxide was added to MTA for improved radiopacity" (TPD4 Reference, p696-697)
@@ -51569,7 +51686,7 @@ The textbook describes the agents one after another; the grouping below is an *e
 * **Bogen G et al.:** the interaction of Biodentine with the dentin and pulp tissue interface stimulates pulp cell recruitment and differentiation, upregulates transformation factors (gene expression) and promotes dentinogenesis.
 * Supplied as a **capsule** containing the ideal ratio of powder and liquid.
 
-### Table 54.2: Composition of Biodentine (TPD4 Reference, p701, read from page image)
+### Table 54.2: Composition of Biodentine (TPD4 Reference, p701)
 | Powder | Role | Percentage |
 | :--- | :--- | :--- |
 | Tricalcium silicate (3CaO.SiO2) | Main core material | 80.1 |
@@ -51639,7 +51756,7 @@ The case selection is that of vital pulpotomy (see the formocresol topic); the c
 
 ### Step-by-Step Procedure: Biodentine Pulpotomy
 
-(TPD4 Reference, p701, flowchart read from page image)
+(TPD4 Reference, p701)
 1. Access, coronal pulp amputation and **hemostasis** as for any vital pulpotomy.
 2. Strike the Biodentine capsule gently on a solid surface to loosen the powder.
 3. Add **5 droplets of liquid** and mix for **30 seconds** in a triturator, following the manufacturer's instructions.
@@ -51797,7 +51914,7 @@ Older sealers work but take hours to harden, like slow cement. Biodentine is the
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Pulpectomy (Mathewson 1995):** "the complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch." (TPD4 Reference, p706)
 
 > **Pulpectomy (Finn):** "removal of all pulpal tissue from the coronal and radicular portions of the tooth." (TPD4 Reference, p706)
@@ -52076,7 +52193,7 @@ A primary molar's canals are like a tangle of thin, branching old pipes that are
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definition
+### Definition
 > **Aim of obturation:** "The aim in obturating the root canal system is to prevent recontamination of the canal from either apical or coronal leakage and to isolate and neutralize any remaining pulpal tissue or bacteria." (TPD4 Reference, p710)
 
 > **Ultimate goal of obturation:** "The ultimate goal of endodontic obturation is to create a fluid-tight seal along the length of the root canal system, from the coronal opening to the apical termination." (TPD4 Reference, p710)
@@ -52100,7 +52217,7 @@ An ideal technique offers **consistency**, is **easy to use** and can be **maste
 | Mineral trioxide aggregate | Tricalcium aluminate + tricalcium silicate + silicate oxide + tricalcium oxide + bismuth oxide |
 | Endoflas | Barium sulfate + calcium hydroxide + iodoform + zinc oxide eugenol |
 
-### Composition with Quantities (Table 8.11) (TOP Reference, p361, read from page image)
+### Composition with Quantities (Table 8.11) (TOP Reference, p361)
 | Walkhoff paste | KRI paste | Maisto paste | Vitapex (Fig. 8.8) |
 | :--- | :--- | :--- | :--- |
 | Parachlorophenol | Iodoform 80.8% | Zinc oxide 14 gms | Calcium hydroxide |
@@ -52290,7 +52407,7 @@ Coat walls with thin watery mix using a reamer, then thick mix with lentulospira
 
 ### Comparison Tables
 
-### Comparison of Materials for Pulpectomy in Primary Teeth (Table 8.12) *(TOP Reference, p363, read from page image; Y = yes)*
+### Comparison of Materials for Pulpectomy in Primary Teeth (Table 8.12) *(TOP Reference, p363; Y = yes)*
 | Property | ZOE | Ca(OH)2 with iodoform (Vitapex) | KRI paste |
 | :--- | :--- | :--- | :--- |
 | 1. Resorbs at the same rate as the tooth | - | - | - |
@@ -52407,7 +52524,7 @@ If a wall is going to be knocked down for a new one, you patch its holes with a 
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Theory of LSTR (TPD4):** "The theory behind lesion sterilization and tissue repair (LSTR) is that the repair of damaged tissue might occur if lesions are disinfected." (TPD4 Reference, p715)
 
 > **LSTR (AAPD Guideline):** "Lesion sterilization/tissue repair (LSTR) is a procedure that usually has no instrumentation of the root canals but, instead, an antibiotic mixture is placed in the pulp chamber which is intended to disinfect the root canals." (AAPD Guideline, p4)
@@ -52598,14 +52715,14 @@ Instead of scrubbing every bent pipe under an old sink, a strong cleaner is left
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apexification (TPD4):** "It is a method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex." (TPD4 Reference, p715)
 
 > **Apexification (Cohen):** "It is defined as a method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue." (TPD4 Reference, p715)
 
 > **Apexification (Morse et al. 1990):** "Apexification is a method of inducing apical closure through the formation of mineralized tissue in the apical pulp region of a nonvital tooth with an incompletely formed root and an open apex." (TPD4 Reference, p715)
 
-> **Apexification (TOP, Table 8.13):** "It is the method of inducing the development of root apex in an immature pulpless tooth by formation of osteocementum or other bone like tissue." (TOP Reference, p364)
+> **Apexification (TOP):** "It is the method of inducing the development of root apex in an immature pulpless tooth by formation of osteocementum or other bone like tissue." (TOP Reference, p364, Table 8.13)
 
 > **Apexification (AAPD Guideline):** "Apexification is a method of inducing root end closure of an incompletely formed nonvital permanent tooth by removing the coronal and nonvital radicular tissue just short of the root end." (AAPD Guideline, p7)
 
@@ -52721,7 +52838,7 @@ Nonvital permanent teeth with incompletely formed roots; should give increased r
 5. On recall in **1 to 3 weeks**, remove the restoration and clean the canal.
 6. **Avoid instrumentation of the dentin walls near the apex.**
 7. Mix Ca(OH)2 and CMCP paste on a glass slab; carry it to the canal and force it to the apex with a large plugger or cone-shaped instrument to fill the canal completely; check by radiograph.
-8. At the **6 month recall**, look for radiographic evidence of apical closure (Weine 1976 - five alternatives, section 7).
+8. At the **6 month recall**, look for radiographic evidence of apical closure (Weine 1976 - five alternatives, see "Evaluation, Outcomes, Failures & Complications").
 9. When apical closure is accomplished, complete the root canal filling.
 10. If not complete, repeat cleaning and insertion of the Ca(OH)2-CMCP paste.
 
@@ -52931,7 +53048,7 @@ A wide, open-ended pipe cannot hold a plug pushed from above because nothing sto
 
 ### Classification: Table 56.1
 
-(TPD4 Reference, p721, read from the page image)
+(TPD4 Reference, p721)
 
 | Group | System | Manufacturer | Mode of action |
 | :--- | :--- | :--- | :--- |
@@ -53157,7 +53274,7 @@ Ni-Ti rotary files are designed for **conical** canals. Most primary molar canal
 
 ### Recent Modifications and Outcome
 
-### Reciprocating Systems (TPD4 Reference, p730, table read from page image)
+### Reciprocating Systems (TPD4 Reference, p730)
 
 | Mode of action | Introduced by | System | Material |
 | :--- | :--- | :--- | :--- |
@@ -53474,8 +53591,10 @@ Adult files in a baby tooth are like adult shoes on a toddler: too long and too 
 
 (TPD4 Reference, p1040)
 
-* **Dental regeneration:** "the process by which specialized dental tissues are replaced by the recruitment, proliferation, migration, and differentiation of dental stem cells."
-* **Pulp revascularization:** "in the simplest terms may be defined as reintroduction of vascularity in the root canal system."
+> **Dental regeneration:** "the process by which specialized dental tissues are replaced by the recruitment, proliferation, migration, and differentiation of dental stem cells."
+
+> **Pulp revascularization:** "in the simplest terms may be defined as reintroduction of vascularity in the root canal system."
+
 * **Revitalization** (Lenzi and Trope): suggested as more appropriate, because it describes the **nonspecific vital tissue** that forms in the root canal.
 * **REP:** regenerative endodontic procedure. The chapter uses it as a synonym of revascularization and warns that this may confuse readers.
 
@@ -54270,7 +54389,7 @@ Zones of the gingiva round spaced primary incisors, with the retrocuspid papilla
 
 ### Child versus Adult
 
-(TPD4 p737; read from the page image)
+(TPD4 p737)
 
 | Characteristic | Children | Adult |
 | :--- | :--- | :--- |
@@ -54787,7 +54906,7 @@ Flow of herpes simplex infection from first contact to vesicles, ulcers, healing
 
 > **ANUG:** "an acute recurring gingival infection of complex etiology, characterized by necrosis of the tips of the gingival papillae, spontaneous bleeding, and pain." (TOP p670)
 
-> **TPD4 p741:** "This is an acute multiple bacterial infection of the gingivae."
+> **ANUG (TPD4 p741):** "This is an acute multiple bacterial infection of the gingivae."
 
 **Names**
 
@@ -55008,7 +55127,7 @@ Chronic inflammatory enlargement is by far the commonest; it is described in the
 
 **Conditioned** (TOP p675): the systemic state exaggerates or distorts the usual response to plaque. **Local irritation is necessary** to start it.
 
-| Type (TOP Table 13.1, p675-676; read from page images) | Clinical features | Treatment |
+| Type (TOP Table 13.1, p675-676) | Clinical features | Treatment |
 | :--- | :--- | :--- |
 | **Hormonal: pubertal gingivitis** | Circumpubertal, both sexes, at areas of local irritation. Hormones raise vascular permeability; the microbiota may react to hormones in oral fluid. Size far exceeds the local factors. Shrinks after puberty but does not go until irritants are removed | Remove irritants, control plaque by scaling and curettage; surgery in severe cases; recurs with poor hygiene |
 | **Nutritional: scurvy** | Bluish red, soft, friable, smooth, shiny; bleeds spontaneously or on slight provocation; surface necrosis with pseudomembrane. In infants it may cover the crowns. Foul breath; swollen periodontal membranes, bone loss, loose teeth that exfoliate. Small cysts and minute hemorrhages in tooth germs | Vitamin C tablets and citrus fruits; oral prophylaxis and hygiene |
@@ -55192,7 +55311,7 @@ Severe is **5 mm or more** in the workshop system; the "greater than" signs look
 
 ### How the Diseases Are Linked
 
-(TPD4 flowchart, p747; read from the page image)
+(TPD4 flowchart, p747)
 
 * **Health + plaque** gives **gingivitis**.
 * Gingivitis + **hormones** gives puberty gingivitis; + **drug therapy** gives gingival overgrowth; + **stress, smoking and other factors** gives necrotizing ulcerative gingivitis and periodontitis.
@@ -55372,7 +55491,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
 * **Heredity:** family aggregation, commoner in females.
 * **Neutrophils** with diminished chemotaxis and phagocytosis.
 
-**Model of destruction** (TOP Fig. 13.7, p679; read from the page image): PMN dysfunction, susceptibility to infection, *A. actinomycetemcomitans*, leukotoxins met by antibody (with serum amplification and neutralization), local PMN and macrophage destruction, accelerated disease.
+**Model of destruction** (TOP Fig. 13.7, p679): PMN dysfunction, susceptibility to infection, *A. actinomycetemcomitans*, leukotoxins met by antibody (with serum amplification and neutralization), local PMN and macrophage destruction, accelerated disease.
 
 **Differential diagnosis** of early bone and tooth loss (TOP p680): hypophosphatasia, Papillon-Lefevre syndrome, histiocytosis X, neutropenia, cyclic neutropenia.
 
@@ -55501,7 +55620,7 @@ Arc-shaped bone loss round the first permanent molar, with a mouth map of the af
 
 ### Suspected Pathogens in Localized Early-Onset Periodontitis
 
-(TPD4 Table 59.3, p748; read from the page image)
+(TPD4 Table 59.3, p748)
 
 | Organism | More prevalent in disease | Less in health or gingivitis | More in active sites | Falls with treatment |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55851,7 +55970,7 @@ Decision map for premature loss of primary teeth: clue, disease and test.
 
 Involve **both the child or adolescent and the parents or guardians** of minors (TPD4 p751).
 
-| Step (TPD4 chart, p751; read from the page image) | Ask |
+| Step (TPD4 chart, p751) | Ask |
 | :--- | :--- |
 | **Reason for attendance** | Routine check, referral, or a problem |
 | **Presenting complaint** | Nature, onset, duration, severity |
@@ -55861,7 +55980,7 @@ Involve **both the child or adolescent and the parents or guardians** of minors 
 
 ### Basic Periodontal Examination
 
-**Index teeth: 16, 11, 26 / 46, 31, 36.** Record the **worst finding**. **Codes 0-2 only at 7-11 years** (TPD4 Fig. 59.2, p751; read from the page image).
+**Index teeth: 16, 11, 26 / 46, 31, 36.** Record the **worst finding**. **Codes 0-2 only at 7-11 years** (TPD4 Fig. 59.2, p751).
 
 | Code | Finding | Treatment need |
 | :--- | :--- | :--- |
@@ -55977,7 +56096,7 @@ Codes 0 and 1 are green, 2 is amber, 3 and 4 are red. For a child of 7 to 11 you
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions (TPD4 Reference, p757-758)
+### Definitions (TPD4 Reference, p757-758)
 > **Sterilization:** "Defined as the process by which an article, surface or a medium freed of all microorganisms including viruses, bacteria, their spores and fungi both pathogenic and nonpathogenic."
 
 > **Disinfection:** "The elimination of virtually all pathogenic microorganism on inanimate objects with the exception of large number of bacterial endospore reducing the level of microbial contamination to an acceptable safe level."
@@ -55994,11 +56113,11 @@ Codes 0 and 1 are green, 2 is amber, 3 and 4 are red. For a child of 7 to 11 you
 
 > **Contamination (as printed):** "It is any activity that reduces the microbial load to prevent inadvertent contamination or infection."
 
-[NOTE] The last wording describes **decontamination**; the heading "Contamination" on p758 is a probable misprint.
+The last wording describes **decontamination**; the heading "Contamination" on p758 is a probable misprint.
 
 > **Universal precautions:** "It refers to the method of infection control in which all human blood and certain human body fluids (saliva in dentistry) are treated as infectious for human immunoglobin virus (HIV), hepatitis B virus (HBV), and other blood borne pathogens."
 
-[NOTE] "Human immunoglobin virus" is a misprint of the 4th edition for human **immunodeficiency** virus. The 3rd edition prints only "HIV, HBV and other blood borne pathogens" (TPD Reference, p697).
+"Human immunoglobin virus" is a misprint of the 4th edition for human **immunodeficiency** virus. The 3rd edition prints only "HIV, HBV and other blood borne pathogens" (TPD Reference, p697).
 
 > **Standard precautions:** "A set of combined precautions that include the major components of universal precautions (designed to reduce the risk of transmission of blood borne pathogens) and body substance isolation (designed to reduce the risk of transmission of pathogens from moist body substances)."
 
@@ -56095,7 +56214,7 @@ Codes 0 and 1 are green, 2 is amber, 3 and 4 are red. For a child of 7 to 11 you
 | **Surgical (a)** | Water and antimicrobial detergent (as printed: "chlorodyne, iodine, iodophors, and chloroxylenol") | Remove rings, watches, bracelets; clean under the nails under running water; wet hands and wrists under cool running water | **2 to 4 minutes** | Before sterile surgeon's gloves for surgery |
 | **Surgical (b)** | Plain soap, then an alcohol-based surgical scrub with persistent activity | Scrub hands and forearms for the recommended time, rinse with cool water; dry completely with a sterile towel before sterile gloves | Manufacturer's instructions | As above |
 
-[NOTE] Two differences inside the chapter: the text says **warm** water and the table says **cool**; the surgical scrub is **2 to 6 minutes** in the text and **2 to 4 minutes** in the table. "Chloriodine" and "chlorodyne" are probably misprints for chlorhexidine (extra, not in the source). The last row prints "persistent airway" where persistent **activity** is meant.
+Two differences inside the chapter: the text says **warm** water and the table says **cool**; the surgical scrub is **2 to 6 minutes** in the text and **2 to 4 minutes** in the table. "Chloriodine" and "chlorodyne" are probably misprints for chlorhexidine (extra, not in the source). The last row prints "persistent airway" where persistent **activity** is meant.
 
 ### Surface Barriers
 
@@ -56316,7 +56435,7 @@ The advantages columns name their own agent and do not line up with the rows on 
 | Dry heat | 191 C (375 F) | 12 min wrapped; 6 min | No corrosion; nontoxic; time efficient; items dry quickly | May damage rubber and plastics; door can be opened during cycle; unwrapped items quickly contaminated |
 | Unsaturated chemical | 134 C (273 F), 216 kPa | 20 min | No corrosion; time efficient | May damage rubber and plastics; no closed containers; special solution; hazardous chemical; unwrapped items quickly contaminated |
 
-[NOTE] In this table 134 C and 216 kPa stand in the **dry heat (oven-type)** row. Dry heat has no steam pressure and the chapter's own figure is 160 C (p765), so the values are probably the second steam autoclave line (3.5-12 min) printed one row too low. In the exam give the figures of p764 and p765. The chemical vapor figures also differ: 131 C, 20 psi, 30 minutes (p764-765) and 134 C, 216 kPa, 20 minutes (p766).
+In this table 134 C and 216 kPa stand in the **dry heat (oven-type)** row. Dry heat has no steam pressure and the chapter's own figure is 160 C (p765), so the values are probably the second steam autoclave line (3.5-12 min) printed one row too low. In the exam give the figures of p764 and p765. The chemical vapor figures also differ: 131 C, 20 psi, 30 minutes (p764-765) and 134 C, 216 kPa, 20 minutes (p766).
 
 ### Flash Sterilization (TPD4 Reference, p765)
 Sterilization of **unwrapped** instruments. Time depends on the sterilizer and whether the item is porous or nonporous. Allowed only when:
@@ -56480,7 +56599,7 @@ Dental clinics use drugs, antibiotics, cytotoxics, corrosives, chemicals and rad
 * **Black:** treated as household waste; can go with municipal solid waste.
 * **Blue:** needles etc., to be broken and packed in a puncture proof bag; use a contractor to manage sharps.
 
-[NOTE] For the black bag the table says secured landfill and Points to Remember says municipal solid waste. Both are given. This is the coding of the textbook edition; Indian rules have been revised since (extra, not in the source).
+For the black bag the table says secured landfill and Points to Remember says municipal solid waste. Both are given. This is the coding of the textbook edition; Indian rules have been revised since (extra, not in the source).
 
 ### Emerging Technologies for Treatment of Waste (TPD4 Reference, p767)
 Molten salt; electric reactors; plasma system or plasma torch; molten glass; infrared system; detoxification (superheated steam sterilization); wet oxidation; thermal dry heat (synonym TAPS); electrokinetic (printed "electrikinetic") gasification.
@@ -56616,7 +56735,7 @@ Broken glass is not thrown in with old newspapers. Each kind of waste has its ow
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Local anesthesia (TPD4):** "Local anesthesia is defined as a loss of sensation in a circumscribed area of the body caused by a depression of excitation in nerve endings or an inhibition of the conduction process in peripheral nerves." (TPD4 Reference, p770)
 
 TOP gives the same definition and credits it to **Malamed (1980)** (TOP Reference, p468).
@@ -56645,7 +56764,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** (TOP Referenc
 * **Amides:** articaine, bupivacaine, dibucaine, etidocaine, lidocaine, mepivacaine, prilocaine. The newest and most popular group.
 * **Quinolone (as printed):** centbucridine.
 
-[NOTE] **Tetracaine** is a PABA ester in TPD4 and a benzoic acid ester in TOP. Keep both.
+**Tetracaine** is a PABA ester in TPD4 and a benzoic acid ester in TOP. Keep both.
 
 ### II. By Potency and Duration (Injectable) (TPD4 Reference, p771)
 | Class | Agents |
@@ -56837,7 +56956,7 @@ The nerve message needs sodium to pass through a gate. The drug sits in the gate
 | **Chloroprocaine 2%** | 11 mg/kg (p773) | Not given | Not given |
 | **Procaine** | 15-20 mg/kg (p773) | Not given | Not given |
 
-[NOTE] **Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
+**Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
@@ -56916,9 +57035,9 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | **Cocaine** | Only **vasoconstrictor** local anesthetic; absorbed fast, eliminated slowly; not above 4% on oral mucosa; never with epinephrine (ventricular dysrhythmias); abuse potential; topical only; onset 1 minute, 2 hours; anticonvulsive properties |
 | **Butacaine sulfate** | 4%, 5 mL; cocaine substitute for eye, ear, nose and throat; twice the effect and 3 times the toxicity of cocaine; not for injection |
 
-[NOTE] "Dicyclomine" is a misprint of the 4th edition: dicyclomine is an antispasmodic, not a local anesthetic (extra); the ketone anesthetic is dyclonine.
+"Dicyclomine" is a misprint of the 4th edition: dicyclomine is an antispasmodic, not a local anesthetic (extra); the ketone anesthetic is dyclonine.
 
-[NOTE] In the printed table some values for ropivacaine, benzocaine and cocaine stand one column out of place. They are given here under the heading they clearly belong to.
+In the printed table some values for ropivacaine, benzocaine and cocaine stand one column out of place. They are given here under the heading they clearly belong to.
 
 ### Onset, Duration and pKa *(TOP Reference, Table 10.1, p469, after Higgins 1999)*
 | Agent | Onset (min) | Duration (h) | pKa |
@@ -56932,7 +57051,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | Etidocaine 1.5% with epinephrine (1:200,000) | 2-4 | 4-9 | 8.1 |
 | Bupivacaine with epinephrine (1:200,000) | 5-8 | 4-9 | 8.2 |
 
-[NOTE] TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD4 give 0.5%.
+TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD4 give 0.5%.
 
 ### Lidocaine versus Articaine versus Bupivacaine (TPD4 p774-777)
 
@@ -57246,7 +57365,7 @@ Maxillary arch from below with the incisive papilla, the greater palatine forame
 | **Local infiltration** | |
 | **Mandibular nerve block:** Gow-Gates technique | |
 
-[NOTE] TPD4 names the Gow-Gates technique and the incisive block but does not describe their steps.
+TPD4 names the Gow-Gates technique and the incisive block but does not describe their steps.
 
 ### Applied Anatomy: The Foramen Moves with Age
 
@@ -57260,7 +57379,7 @@ Maxillary arch from below with the incisive papilla, the greater palatine forame
 | About 6 years | **At** the occlusal plane | At | TOP p472, p474 |
 | Over 6 years (figure: 12 years) | **Above** | Above | TOP p472, p474 |
 
-[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
+The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
 
 > **TPD4:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So, injection is made at a lower level and posteriorly." (TPD4 Reference, p784)
 
@@ -57634,7 +57753,7 @@ The chapter lists these methods one after another (TPD4 Reference, p785-788). Th
 ### Jet Injectors
 
 ### Principle (TPD4 Reference, p786)
-> "Jet-injection technology is based on the principle of using a mechanical energy source to create a release of pressure sufficient to push a dose of liquid medication through a very small orifice, creating a thin column of fluid with enough force that it can penetrate soft tissue into the subcutaneous tissue without a needle."
+> **Jet-injection technology:** "Jet-injection technology is based on the principle of using a mechanical energy source to create a release of pressure sufficient to push a dose of liquid medication through a very small orifice, creating a thin column of fluid with enough force that it can penetrate soft tissue into the subcutaneous tissue without a needle."
 
 **Believed advantages over needles:** fast and easy to use; little or no pain; less tissue damage; faster drug absorption at the injection site.
 
@@ -57707,7 +57826,7 @@ Also called the **intraligamentary injection (ILI)**.
 | **Asokan et al (2014)** | Needle gauge | Pain of penetration may be controlled with **thinner** needles |
 | **Baxter et al (2011)** | Buzzy: external cold and vibration | **Quick-acting** option for pain reduction |
 
-[NOTE] The evidence for VibraJect is divided: two studies against, one for. The Baxter study is dated 2011 in the text and 2009 in the reference list, where its title concerns adult venipuncture.
+The evidence for VibraJect is divided: two studies against, one for. The Baxter study is dated 2011 in the text and 2009 in the reference list, where its title concerns adult venipuncture.
 
 ### Stabident versus IntraFlow (TPD4 p787)
 
@@ -57823,7 +57942,7 @@ You rub a bumped elbow and it hurts less, because the rubbing reaches the brain 
 | Infection from contaminated solution | Infection |
 | Local irritation or tissue reaction | Broken needle; hematoma and sloughing; facial nerve paralysis; burning on injection |
 
-[NOTE] The 4th edition lists **syncope** under the **needle** both in the table (p788) and in Points to Remember (p789). The 3rd edition table put it under the solution (TPD Reference, p725).
+The 4th edition lists **syncope** under the **needle** both in the table (p788) and in Points to Remember (p789). The 3rd edition table put it under the solution (TPD Reference, p725).
 
 ### Problems Special to Children
 
@@ -57969,7 +58088,7 @@ You can stub a sleeping foot and not notice. A child can chew a sleeping lip in 
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Ideal tooth extraction (TPD4):** "The ideal tooth extraction is the procedure of painless removal of whole tooth, or root with minimum trauma to soft tissue and hard tissue so that the wound heals uneventfully and with no postoperative problem." (TPD4 Reference, p791)
 
 > **Ideal extraction (TOP):** "An ideal extraction is the painless removal of the whole tooth or root or the remaining portion of the tooth with minimal trauma to the investing tissues, so that the wound heals uneventfully and no future problems are created." (TOP Reference, p478)
@@ -58025,7 +58144,7 @@ TPD4: there are **few absolute contraindications**. It is sometimes best to trea
 
 **Rubber band extraction** can be done in these cases: a rubber band is tied around the tooth and the tooth slowly extrudes out of the socket.
 
-[NOTE] **Tumors, two statements to keep apart.** TPD4 lists teeth involved in tumors or cysts as an *indication* (p792); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated.
+**Tumors, two statements to keep apart.** TPD4 lists teeth involved in tumors or cysts as an *indication* (p792); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated.
 
 ### Preoperative Assessment, Radiographs and Anesthesia
 
@@ -58376,7 +58495,7 @@ TPD4: pulse rate and blood pressure rise during the injection, so most anxiety i
 
 **Short form in TOP:** all anteriors, labial pressure with mesial rotation and out to the labial; all molars, lingual then greater buccal pressure and out to the buccal (TOP p481).
 
-[NOTE] **Mandibular molars in TOP:** the same paragraph calls any rotary motion contraindicated and then delivers the loosened tooth with a counterclockwise rotation. Read it as: do not rotate to *loosen*; a turn is used only to deliver a tooth that is already loose (this reading is added).
+**Mandibular molars in TOP:** the same paragraph calls any rotary motion contraindicated and then delivers the loosened tooth with a counterclockwise rotation. Read it as: do not rotate to *loosen*; a turn is used only to deliver a tooth that is already loose (this reading is added).
 
 ### Protecting the Permanent Tooth
 
@@ -58505,7 +58624,7 @@ The new tooth sits between the roots like an egg between the legs of a chair. Li
 2. **Mild bleeding:** hold **hot salt water** in the mouth until it cools to body temperature; refill and repeat until **1 pint** has been used.
 3. **Bleeding not controlled by pressure:** suspect the **alveolar vessels**. Pack the socket with (a) adrenaline on gauze, (b) thrombin on gauze, or (c) **gel foam dipped in thrombin**: needs no removal and prevents secondary hemorrhage.
 
-[NOTE] A small child cannot safely hold hot water. Test the temperature first (safety remark added).
+A small child cannot safely hold hot water. Test the temperature first (safety remark added).
 
 ### Immediate Care of the Socket
 
@@ -58543,7 +58662,7 @@ The new tooth sits between the roots like an egg between the legs of a chair. Li
 
 **For the parent:** reinforce the same advice; light meal, no hard food; analgesic if the extraction was traumatic; antibiotic if the area was infected; **blood on the pillow** next day is slight oozing mixed with saliva; call if undue symptoms develop.
 
-[NOTE] **Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD4 says no rinsing on the first day (p799). The 24 hour rule satisfies all three.
+**Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD4 says no rinsing on the first day (p799). The 24 hour rule satisfies all three.
 
 ### Postoperative Advice: TPD4 Reference versus TOP Reference
 
@@ -58634,7 +58753,7 @@ The clot is wet cement in the hole. Rinsing, sucking or poking it on the first d
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Injury (TPD4):** "An injury can be defined as an interruption in the continuity of tissues. The result of this process can either be tissue repair, where the continuity is restored but the healed tissue differs in anatomy and function or tissue regeneration, where both anatomy and function are restored." (TPD4 Reference, p801)
 
 > **Trauma (TOP):** "Trauma refers to injury; damage; impairment; external violence producing injury or degeneration." (TOP Reference, p498)
@@ -59240,7 +59359,7 @@ H/O loss of consciousness; altered mental status; dilated and unreactive pupil; 
 | Percussion | Tap with mirror handle vertically and horizontally, starting on a **non-injured tooth**; pain means PDL injury; **hard metallic sound = tooth locked in bone**; **dull sound = subluxation or extrusive luxation**. **Periotest** is a calibrated percussion instrument but its force may add trauma, as in root fractures |
 | Pulp testing | Controversial at the initial visit (needs a cooperative, relaxed patient); serves as a reference for later follow-up; the principle is to transmit stimuli to the sensory receptors of the pulp and register the reaction |
 
-TOP adds the signs to record: pain, crepitation, limited mandibular opening or excursions, step defects in bone contour, anesthesia or paresthesia (TOP Reference, p513). Enamel infractions are easily visualized when the light beam is directed parallel to the vertical axis of the tooth (TOP Reference, p519).
+TOP adds the signs to record: pain, crepitation, limited mandibular opening or excursions, step defects in bone contour, anesthesia or paresthesia (TOP Reference, p513). Enamel infractions are easily visualized when the light beam is directed parallel to the vertical axis of the tooth (TOP Reference, p526).
 
 ### Diagnostic Workup: Radiographs, Pulp Tests and Special Tests
 
@@ -59372,14 +59491,14 @@ After an accident the paramedic checks the driver's breathing and head before an
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Crown-root fracture:** "It is defined as a fracture involving enamel, dentin, and cementum." (TPD4 Reference, p815)
 
 > **Root fracture:** "It is defined as fractures involving dentin, cementum, and pulp." (TPD4 Reference, p816)
 
-> **Apexogenesis (TOP):** "physiological root end development and formation". (TOP Reference, p520)
+> **Apexogenesis (TOP):** "physiological root end development and formation". (TOP Reference, p527)
 
-> **Apexification (TOP):** "Apexification is defined as a method of inducing apical closure by the formation of osteocementum or a similar hard tissue or the continued apical development of the root(s) of an incompletely formed tooth in which the pulp is no longer vital." (TOP Reference, p520)
+> **Apexification (TOP):** "Apexification is defined as a method of inducing apical closure by the formation of osteocementum or a similar hard tissue or the continued apical development of the root(s) of an incompletely formed tooth in which the pulp is no longer vital." (TOP Reference, p527)
 
 > **Uncomplicated crown fracture, enamel-dentin (IADT):** "A fracture confined to enamel and dentin without pulp exposure." (IADT Guideline 1, Table 3, p3)
 
@@ -59422,23 +59541,23 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
 
 ### Management of Crown Fractures (Permanent Teeth)
 
-### Enamel Infraction (TPD4 Reference, p813; TOP Reference, p519)
+### Enamel Infraction (TPD4 Reference, p813; TOP Reference, p526)
 * TPD4: treatment is **layering with composite**.
 * TOP: no treatment required, but because of associated injury to blood vessels, **vitality tests at regular intervals**.
 
-### Enamel Fracture (Ellis Class I) (TPD4 Reference, p813; TOP Reference, p519; IADT Guideline 1, Table 2, p3)
+### Enamel Fracture (Ellis Class I) (TPD4 Reference, p813; TOP Reference, p526; IADT Guideline 1, Table 2, p3)
 * TPD4: restoration with **composite resin**; corrective grinding and removal of sharp edges is also useful.
 * TOP: a radiograph to determine the full extent; **smoothening and fluoride application** to strengthen the surface layer is usually the treatment of choice; alternatively acid etch composite.
 * IADT: bond the fragment back if available; or smooth the edges or place composite; follow up at **6-8 weeks and 1 year**.
 
 ### Uncomplicated Crown Fracture - Enamel and Dentin (Ellis Class II)
 * **TPD4 (p814):** immediate provisional treatment - place **Ca(OH)2** on exposed dentin and restore; permanent treatment - **reattachment** of the crown fragment, composite, or full coverage crown.
-* **TOP (p519):** radiograph and vitality tests; one square mm of dentin exposes **20,000 to 45,000 tubules**, so any exposure needs immediate attention. Prognosis depends on: (1) time dentin has been exposed (**less than 24 hours** good); (2) remaining dentin thickness over the pulp; (3) state of pulp development. Apply **Ca(OH)2 or glass ionomer** at the earliest; restore with acid etch composite or a temporary crown; recall to check vitality; an **orthodontic band** may serve as a temporary matrix for the dressing; or **reattach** the fragment with composite after cleaning with saline.
+* **TOP (p526):** radiograph and vitality tests; one square mm of dentin exposes **20,000 to 45,000 tubules**, so any exposure needs immediate attention. Prognosis depends on: (1) time dentin has been exposed (**less than 24 hours** good); (2) remaining dentin thickness over the pulp; (3) state of pulp development. Apply **Ca(OH)2 or glass ionomer** at the earliest; restore with acid etch composite or a temporary crown; recall to check vitality; an **orthodontic band** may serve as a temporary matrix for the dressing; or **reattach** the fragment with composite after cleaning with saline.
 * **IADT Guideline 1 (Table 3, p3):** if the fragment is available and intact, bond it back, after **rehydrating in water or saline for 20 min**; cover exposed dentin with **glass ionomer or bonding agent and composite**; if exposed dentin is **within 0.5 mm of the pulp (pink, no bleeding)**, place a **calcium hydroxide lining** covered with glass ionomer. Follow up at 6-8 weeks and 1 year.
 
 ### Complicated Crown Fracture (Ellis Class III)
 * **TPD4 (p814):** treatment depends on extent and time of exposure. **Small exposure, not exposed more than 4 to 5 minutes: pulp capping.** **Large exposure, exposed more than 5 minutes: pulpotomy / RCT** (Figs 63.10A to E: RCT and reattachment).
-* **TOP (p519-521):** factors - size of exposure; contamination (duration and place of injury); pulp vitality; root development. Procedures: direct pulp capping, pulpotomy (apexogenesis), pulpectomy, apexification, extraction.
+* **TOP (p526-528):** factors - size of exposure; contamination (duration and place of injury); pulp vitality; root development. Procedures: direct pulp capping, pulpotomy (apexogenesis), pulpectomy, apexification, extraction.
 
 | Procedure (TOP) | Indications | Technique |
 | :--- | :--- | :--- |
@@ -59492,8 +59611,8 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
 
 | Point | TPD4 Reference | TOP Reference | IADT Guideline |
 | :--- | :--- | :--- | :--- |
-| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p814) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p520) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
-| Pulpotomy criterion | Large exposure, more than 5 minutes (p814) | Large exposure within 72 hours, moderate hemorrhage (p520); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
+| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p814) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p527) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
+| Pulpotomy criterion | Large exposure, more than 5 minutes (p814) | Large exposure within 72 hours, moderate hemorrhage (p527); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
 | Root fracture splint | Rigid acid etch splint 2 to 3 months (p817) | 2 to 3 months (Andreasen 1981, Jain 1996) (p528) | Passive flexible splint 4 weeks; cervical up to 4 months (Table 7) |
 | Middle third root fracture | Extraction (p817) | Splint (Table 10.11) | Reposition and splint; heal potential |
 | Pulp material | Ca(OH)2 | Hard-setting Ca(OH)2 cement | Non-setting Ca(OH)2 or non-staining calcium silicate cement |
@@ -59509,7 +59628,7 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
 | Emergency | Ca(OH)2 / GIC over dentin | Pulp capping or pulpotomy |
 | Definitive | Reattachment, composite, crown | Pulpotomy / RCT and reattachment |
 
-### Pulp Capping versus Pulpotomy (Apexogenesis) after Trauma (TOP p520)
+### Pulp Capping versus Pulpotomy (Apexogenesis) after Trauma (TOP p527)
 
 | Feature | Pulp capping | Pulpotomy |
 | --- | --- | --- |
@@ -59526,8 +59645,8 @@ If only the bark is chipped you paint it (enamel); a deeper cut needs sealing so
 
 - Enamel infractions are crazing within enamel that does not cross the DEJ; treatment is layering with composite (TPD4 Reference, p813).
 - Uncomplicated crown fracture: immediate Ca(OH)2 on exposed dentin and restore; permanent treatment by reattachment, composite or full coverage crown (TPD4 Reference, p814).
-- One square millimetre of dentin exposes 20,000 to 45,000 dentinal tubules; dentin exposed less than 24 hours has a good prognosis (TOP Reference, p519).
-- TOP: pulp capping for exposure less than 1 mm, not over 24 hours, minimal hemorrhage; pulpotomy for larger exposure seen within 72 hours; pulpectomy when exposure is more than 72 hours (TOP Reference, p520-521).
+- One square millimetre of dentin exposes 20,000 to 45,000 dentinal tubules; dentin exposed less than 24 hours has a good prognosis (TOP Reference, p526).
+- TOP: pulp capping for exposure less than 1 mm, not over 24 hours, minimal hemorrhage; pulpotomy for larger exposure seen within 72 hours; pulpectomy when exposure is more than 72 hours (TOP Reference, p527-528).
 - Root fractures: 0.5 to 7 percent in permanent and 2 to 4 percent in primary teeth; visible only if the beam is within 15 to 20 degrees of the fracture plane (TPD4 Reference, p816).
 - TPD4: rigid acid etch splint for 2 to 3 months; IADT: passive flexible splint for 4 weeks, up to 4 months for cervical fractures (TPD4 Reference, p817; IADT Guideline 1, Table 7, p7).
 
@@ -59540,13 +59659,13 @@ If only the bark is chipped you paint it (enamel); a deeper cut needs sealing so
 - **Define crown-root fracture.** A fracture involving enamel, dentin and cementum (TPD4 p815).
 - **Define root fracture.** Fractures involving dentin, cementum and pulp (TPD4 p816).
 - **How is an enamel infraction best seen?** Along the long axis from the incisal edge; fibreoptic light and transillumination (TPD4 p813).
-- **Treatment of an enamel infraction?** Layering with composite (TPD4 p813); TOP: no treatment, periodic vitality tests (TOP p519).
+- **Treatment of an enamel infraction?** Layering with composite (TPD4 p813); TOP: no treatment, periodic vitality tests (TOP p526).
 - **Immediate treatment of an uncomplicated crown fracture?** Ca(OH)2 on exposed dentin and restore (TPD4 p814).
-- **How many tubules are exposed per square mm of dentin?** 20,000 to 45,000 (TOP p519).
+- **How many tubules are exposed per square mm of dentin?** 20,000 to 45,000 (TOP p526).
 - **When is pulp capping advised in a complicated crown fracture?** Small exposure exposed not more than 4 to 5 minutes (TPD4 p814).
-- **Give TOP's three criteria for pulp capping after trauma.** Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (TOP p520).
-- **Indications of pulpotomy (apexogenesis) after trauma?** Relatively large exposure, seen within 72 hours, moderate hemorrhage (TOP p520).
-- **How often is the apexification dressing changed?** Every 3 months; canal instrumented 0.5 mm short (TOP p521).
+- **Give TOP's three criteria for pulp capping after trauma.** Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (TOP p527).
+- **Indications of pulpotomy (apexogenesis) after trauma?** Relatively large exposure, seen within 72 hours, moderate hemorrhage (TOP p527).
+- **How often is the apexification dressing changed?** Every 3 months; canal instrumented 0.5 mm short (TOP p527).
 - **Why are crown-root fractures hard to see on radiographs?** The oblique line is almost perpendicular to the central beam (TPD4 p815).
 - **What is the incidence of root fractures?** 0.5 to 7 percent permanent, 2 to 4 percent primary (TPD4 p816).
 - **How long is a root-fractured tooth splinted?** 2 to 3 months rigid (TPD4 p817); IADT 4 weeks flexible, up to 4 months for cervical [IADT 1, Table 7].
@@ -59560,8 +59679,8 @@ If only the bark is chipped you paint it (enamel); a deeper cut needs sealing so
 ### Quick viva points
 
 * **4 to 5 minutes** (TPD4) / **24 hours and 1 mm** (TOP) for pulp capping after trauma.
-* **72 hours:** pulpotomy limit; beyond - pulpectomy (TOP p520-521).
-* **20,000 to 45,000 tubules per square mm** (TOP p519).
+* **72 hours:** pulpotomy limit; beyond - pulpectomy (TOP p527-528).
+* **20,000 to 45,000 tubules per square mm** (TOP p526).
 * **Rehydrate a fragment 20 minutes** in water or saline before bonding *(IADT 1, Table 3)*.
 * **0.5 mm from pulp, pink:** Ca(OH)2 lining *(IADT 1, Table 3)*.
 * **Root fracture:** 11 to 20 years; 15-20 degrees beam; splint 2-3 months (TPD4) or 4 weeks / 4 months cervical (IADT).
@@ -59600,7 +59719,7 @@ If only the bark is chipped you paint it (enamel); a deeper cut needs sealing so
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Concussion (TPD4):** "An injury to tooth supporting structures, when there is some crushing injury to apical vasculature and PDL with resultant inflammatory edema with marked reaction to percussion but without abnormal loosening or displacement." (TPD4 Reference, p818)
 
 > **Subluxation (TPD4):** "An injury to tooth supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement of the tooth." (TPD4 Reference, p818)
@@ -59778,7 +59897,7 @@ A fence post that is only shaken stays upright but sore (concussion), one that w
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definitions
+### Definitions
 > **Avulsion (TPD4):** "Term used to describe complete displacement of tooth from its alveolus. It is also called as exarticulation and most often involves the maxillary teeth." (TPD4 Reference, p821)
 
 > **Avulsion (Andreasen):** "Avulsion (Exarticulation): Complete displacement of tooth out of its socket." (TPD4 Reference, p810)
@@ -60031,7 +60150,7 @@ A seedling pulled from the soil survives if pushed straight back or kept in a we
 
 ### Definitions & Terminology
 
-### Formal Verbatim Definition
+### Definition
 > **Splint:** "a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part". (TPD4 Reference, p828)
 
 ### Classification of Splints
@@ -60466,7 +60585,7 @@ Swelling and pain fall dramatically.
 | **Monofilament nylon** | Large flaps 3/0; extra strength as in palate closure 4/0; **skin 6/0** | 3/0, 4/0, 6/0 | Cutting | **Non-resorbable**, 15 to 20 percent degradation; excellent compatibility; very clean |
 | **Polyglycolic acid** | Alveolar mucosa; attached gingiva | 4/0; 3/0, 4/0 | Taper; cutting | Absorbed in **90 days**; excellent strength for two weeks; braided, so collects plaque |
 
-[NOTE] **Chromic catgut, print point:** a suture absorbed in two days cannot keep strength for five. The figure is clear on the page and probably a misprint; quote it only "as printed in TOP".
+**Chromic catgut, print point:** a suture absorbed in two days cannot keep strength for five. The figure is clear on the page and probably a misprint; quote it only "as printed in TOP".
 
 ### Resorbable versus Non-resorbable Sutures (TOP p484)
 
@@ -60552,7 +60671,7 @@ A tent flap stays strong when it is wide where it joins the tent. A gum flap sta
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Mucocele (TPD4):** "An oral mucocele is a cavity of mucus that develops in association with the salivary glands." (TPD4 Reference, p837)
 
 > **Ranula (TPD4):** "Ranula is a mucocele in the floor of the mouth." (TPD4 Reference, p837)
@@ -60748,7 +60867,7 @@ Mopping the puddle does not fix a leaking pipe. Pricking the blister does not st
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Superior labial frenum (TPD4):** "The superior labial frenum is a triangular fold of tissue that originates in the lip and inserts into the attached gingiva at the maxillary midline." (TPD4 Reference, p838)
 
 > **Frenectomy and frenotomy (TPD4):** "Frenectomy is the complete excision of the frenum and the term frenotomy indicates a partial removal (relocation)." (TPD4 Reference, p839)
@@ -60809,7 +60928,7 @@ Excise the frenum, make **two oblique incisions** down to periosteum, raise the 
 * Excise the tissue; deepen the vestibule if it is shallow.
 * Suture; a **periodontal pack** may cover the raw surface and is removed after **2 weeks**.
 
-[NOTE] **Depth differs:** TPD4 dissects to periosteum, TOP carries the incision to bone.
+**Depth differs:** TPD4 dissects to periosteum, TOP carries the incision to bone.
 
 ### Ankyloglossia: Features and Surgery
 
@@ -60842,7 +60961,7 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
 
 **Z-plasty** is also shown for the tongue (Figs 64.4A and B, p840). The case in Figs 64.5A to H (p841) shows a heart-shaped tongue, high frenal attachment and restricted elevation, then an **elliptical incision** and relief of the attachment, with better elevation and protrusion afterwards.
 
-[NOTE] **Figure references, as printed:** the frenectomy flowchart points to the Z-plasty drawings (Fig. 64.4) and the frenotomy flowchart points to the elliptical incision case (Fig. 64.5). Learn the steps from the flowcharts.
+**Figure references, as printed:** the frenectomy flowchart points to the Z-plasty drawings (Fig. 64.4) and the frenotomy flowchart points to the elliptical incision case (Fig. 64.5). Learn the steps from the flowcharts.
 
 ### Frenotomy versus Frenectomy (TPD4 p839-840)
 
@@ -60895,7 +61014,7 @@ The frenum is a leash. A short one holds two teeth apart, or holds the tongue do
 * **Catch question:** why operate after orthodontic closure? Wound contraction helps retention (TPD4 p839).
 * **Catch question:** which teeth should have erupted first? Permanent canines and lateral incisors (TPD4 p839).
 * **Catch question:** a W-shaped alveolar process means what? Incomplete fusion of the intermaxillary suture (TPD4 p839).
-* **Unsure:** "with anesthesia ... below 1 year" may be a misprint for "without"; the page is clear, so it is quoted as printed (TPD4 p840).
+* **Print note:** "with anesthesia ... below 1 year" may be a misprint for "without" (TPD4 p840).
 
 ---
 
@@ -60929,7 +61048,7 @@ The frenum is a leash. A short one holds two teeth apart, or holds the tongue do
 
 ### Definitions
 
-### Formal Verbatim Lines
+### Key Statements
 > **Marsupialization (TOP):** "The procedure basically involves removal of a part of the lining, to establish drainage, then the lesion re-epitheliazes after formation of the granulation tissue and shrinks in size. The cyst is then enucleated." (TOP Reference, p488)
 
 > **Cyst enucleation (TOP):** "The lesion is removed completely along with all its lining." (TOP Reference, p488)
@@ -61105,7 +61224,7 @@ You can take the whole balloon out, or open it and let it shrink first. A very l
 
 ### Definitions
 
-### Formal Verbatim Definition
+### Definition
 > **Osteomyelitis (TOP):** "Osteomyelitis is the inflammation of the soft tissue of the bone marrow spaces of the spongiosa and the haversian system of the cortex." (TOP Reference, p493)
 
 * **Site:** maxilla more than mandible in **infants**; mandible more in **adults** (TOP p493).
@@ -61266,7 +61385,7 @@ Time line from acute infection to sequestrum with ten days of normal radiographs
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apicoectomy (TPD4):** "Apicoectomy is the term used for surgery involving the root apex to treat the apical infection. It is the removal of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions." (TPD4 Reference, p841)
 
 > **Apicoectomy (TOP):** "Apicoectomy is the root resection or root amputation." (TOP Reference, p494)
@@ -61281,7 +61400,7 @@ Time line from acute infection to sequestrum with ten days of normal radiographs
 5. Draining sinus tract, or a tooth nonresponsive to root canal treatment.
 6. Sealer or filling extended beyond the apex.
 
-[NOTE] **Print point:** TPD4 runs items 3 and 4 together ("Fracture of apical-third of the root formation of periapical granuloma or cyst", p841). They are two separate indications, as the 3rd edition lists them (TPD Reference, p777).
+**Print point:** TPD4 runs items 3 and 4 together ("Fracture of apical-third of the root formation of periapical granuloma or cyst" (TPD4 p841)). They are two separate indications, as the 3rd edition lists them (TPD p777).
 
 ### TOP: Two Clinical Situations (TOP Reference, p494)
 1. **Mechanical problem** during conventional treatment, such as apical discharge or perforation: the untreated apical portion is removed.
@@ -61329,7 +61448,7 @@ Time line from acute infection to sequestrum with ten days of normal radiographs
 | **Inclination** | Depends mainly on anatomic location and possible extra canals | Visibility is directly proportionate to the inclination |
 | **Retrofilling** | **Zinc free amalgam** most commonly used; gutta percha also used with success | Seals the canal |
 
-[NOTE] **Extra, not in either book:** mineral trioxide aggregate (MTA) is widely used today as a retrofilling material. If asked for current practice, say so after quoting the textbook.
+**Extra, not in either book:** mineral trioxide aggregate (MTA) is widely used today as a retrofilling material. If asked for current practice, say so after quoting the textbook.
 
 ### Apicoectomy: TPD4 Reference versus TOP Reference
 
@@ -61702,7 +61821,7 @@ Bend a dry stick and it snaps cleanly; bend a green twig and it only cracks on o
 
 ### Definitions & Classification
 
-### Formal Verbatim Definitions (TOP Reference, p498)
+### Definitions (TOP Reference, p498)
 > **Contusion:** "Injury produced by blunt trauma that results in edema and hematoma formation in the subcutaneous tissues."
 
 > **Abrasions:** "Injury that results from friction along a surface, removing or 'peeling off' of the superficial layers of the skin, that results in a raw, exposed or bleeding surface."
@@ -61850,9 +61969,10 @@ A tailor washes the grit out of a torn sleeve, lines up the seams and the edge o
 4. Commonest type of TMJ dislocation
 5. Which screws give no risk to tooth germs?
 
-### Definitions & Classification
+### Classification of Facial Fractures
 
-### Classification of Facial Fractures (TOP Reference, p506)
+(TOP Reference, p506)
+
 **A. Type:** 1. closed (simple); 2. open (compound); 3. greenstick; 4. comminuted; 5. displaced; 6. undisplaced.
 **B. Location:** upper face (frontal bone, temporal bone, frontal sinus / glabella, supraorbital); middle third (nasal bones and septum, maxillary sinuses, orbital bones, zygoma and arch, maxilla Le Fort I, II or III, alveolar process, maxillary dentition); **lower third** (mandibular dentition, alveolar process, symphysis, corpus or body, angle, ascending ramus, condyle, coronoid process).
 
@@ -62277,7 +62397,7 @@ The child's midface is like a house whose basement rooms (the sinuses) have not 
 
 ### Definition
 
-### Formal Verbatim Definitions (TPD4 Reference, p859)
+### Definitions (TPD4 Reference, p859)
 > **Emergency (textbook):** "Emergency is a condition that warrants for immediate attention by the doctor. This situation is an unexpected one under unforeseen circumstances and calls for an urgent treatment."
 
 > **Emergency (Dorland's Medical dictionary):** "A sudden, urgent, usually unforeseen occurrence requiring immediate action."
@@ -62348,7 +62468,7 @@ The child's midface is like a house whose basement rooms (the sinuses) have not 
 | **Cardiac arrest** | 20-30 seconds of gasping respirations, respiratory arrest, no pulse, cyanosis, pupils dilated, centric and fixed | Place patient on floor, CPR until hospitalization |
 | **Adrenal crisis** | Past history of episodes, weakness, pallor, perspiration, weak and rapid pulse | Oxygen and supportive therapy until hospitalized; **Decadron IV or IM 1-4 mg (child)**, 4-6 mg (adult) |
 
-[WARNING] Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus.
+Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus.
 
 ### Insulin Shock versus Syncope versus Anaphylaxis (TPD4 p867)
 
@@ -62432,7 +62552,7 @@ Nobody reads the fire manual during a fire. The doses, the kit and the duties ar
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Syncope:** "It is a transient loss of consciousness due to cerebral anoxia. It is perhaps the most common untoward accident seen in the dental clinic." (TPD4 Reference, p866)
 
 > **Shock:** "It is a phenomenon marked by circulatory deficiency which is either cardiac or vasomotor in origin exhibiting marked hypotension." (TPD4 Reference, p859)
@@ -62477,7 +62597,7 @@ Nobody reads the fire manual during a fire. The doses, the kit and the duties ar
 | **2. Syncope** | Jerky, irregular or shallow, imperceptible breathing or apnea; dilated pupils; convulsions; bradycardia; asystole; hypotension; weak pulse |
 | **3. Postsyncope** | Regains consciousness; short period of disorientation; blood pressure begins to rise; heart rate comes to base line; pulse becomes stronger |
 
-[NOTE] The book prints no list under "Presyncope", only the 30 second figure. The reading that the early and late signs belong there is added.
+The book prints no list under "Presyncope", only the 30 second figure. The reading that the early and late signs belong there is added.
 
 ### Syncope: Treatment and Prevention
 
@@ -62538,7 +62658,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 5. **Mephentermine 15 mg** intramuscularly.
 6. **Hydrocortisone succinate 100 mg** to combat stress.
 
-[NOTE] "Less than 6 per minute" is as printed on p862; it is a probable misprint for 60 per minute (extra).
+"Less than 6 per minute" is as printed on p862; it is a probable misprint for 60 per minute (extra).
 
 ### Hypertension
 
@@ -62652,7 +62772,7 @@ Lift one end of a half empty hose and the water runs to the other end. Raise the
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Allergic reaction:** "It is an unwanted response of the body to a complete dose of the drug. It is the result of immunological response of/in the individual." (TPD4 Reference, p859)
 
 > **Anaphylaxis:** "This is a severe systemic type allergic reaction and is a medical emergency." (TPD4 Reference, p860)
@@ -62712,7 +62832,7 @@ Lift one end of a half empty hose and the water runs to the other end. Raise the
 | **Intubated patient** | Can be given endotracheally |
 | **Child** (p867) | 1:1000, **0.125-0.25 cc** |
 
-[WARNING] The IV doses of 0.5 to 2 mg of undiluted 1:1,000 epinephrine are printed on p860 and are adult figures. Current practice prefers the IM route for the first dose (extra). For a child quote the 0.125-0.25 cc figure.
+The IV doses of 0.5 to 2 mg of undiluted 1:1,000 epinephrine are printed on p860 and are adult figures. Current practice prefers the IM route for the first dose (extra). For a child quote the 0.125-0.25 cc figure.
 
 ### Corticosteroids (TPD4 Reference, p860)
 * For asthma, edema or pruritus. **Too slow acting** for an emergency situation.
@@ -62805,7 +62925,7 @@ An allergy is an alarm that rings for a harmless visitor. In anaphylaxis every a
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Bronchospasm:** "Bronchospasm is a generalized contraction of bronchial smooth muscles resulting in the restriction of airflow." (TPD4 Reference, p860)
 
 > **Hyperventilation:** "It denotes the increase in alveolar ventilation disturbing the optimum levels of oxygen and carbon dioxide. It is caused by abnormally rapid and deep breathing leading to respiratory alkalosis." (TPD4 Reference, p861)
@@ -62907,7 +63027,7 @@ Patients with bronchial asthma may develop acute bronchospasm, triggered by emot
 | Epinephrine 1:1000 | Consider "0.3 g" every 20 minutes (as printed); child 0.125-0.25 cc subcutaneously (p867) | **0.3 ml subcutaneously** |
 | Others | Stop treatment, monitor vital signs, call EMS if no improvement, start IV | |
 
-[NOTE] "0.3 g" on p861 is a misprint for 0.3 mg, that is 0.3 mL of 1:1000 (working added; it agrees with *TOP Reference*).
+"0.3 g" on p861 is a misprint for 0.3 mg, that is 0.3 mL of 1:1000 (working added; it agrees with *TOP Reference*).
 
 ### Dental Considerations for the Asthmatic Child
 * History: how often the attacks come and what precipitates them (TPD4 p861); severity and medication (TOP p560).
@@ -62940,7 +63060,7 @@ Patients with bronchial asthma may develop acute bronchospasm, triggered by emot
 6. If available, **Versed (midazolam)** IV 1 mg/minute up to 4-6 mg, or IM 5 mg, to calm the patient.
 7. Determine what precipitated the attack.
 
-[NOTE] The midazolam figures are adult doses. Oxygen is not in the list: the problem is too little carbon dioxide (reason added).
+The midazolam figures are adult doses. Oxygen is not in the list: the problem is too little carbon dioxide (reason added).
 
 ### Asthma versus Hyperventilation versus Airway Obstruction (TPD4 p860-861)
 
@@ -63035,7 +63155,7 @@ A cork in the straw is obstruction, a pinched straw is asthma, and blowing too f
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Ischemic heart disease:** "It denotes ischemia of the myocardium leading to arrhythmias, angina pectoris, myocardial infarction and sudden death." (TPD4 Reference, p862)
 
 > **Cardiopulmonary arrest:** "There is sudden arrest of ventilation and circulation." (TPD4 Reference, p862)
@@ -63058,7 +63178,7 @@ A cork in the straw is obstruction, a pinched straw is asthma, and blowing too f
 5. Call the patient's physician at once (p862).
 6. Monitor, assess and record vital signs (p863).
 
-[NOTE] The repeat interval is printed three ways: "can be repeated after 5 times" (p862), every 5 minutes (p863), and 3 minutes, three times (p867). Quote every 5 minutes.
+The repeat interval is printed three ways: "can be repeated after 5 times" (p862), every 5 minutes (p863), and 3 minutes, three times (p867). Quote every 5 minutes.
 
 ### Acute Myocardial Infarction
 
@@ -63068,7 +63188,7 @@ A cork in the straw is obstruction, a pinched straw is asthma, and blowing too f
 * Pain **not relieved** by rest or nitroglycerin and of **long duration**.
 * Women may have different signs: **upper abdominal pain and fatigue**.
 
-[NOTE] The list on p863 also repeats "short duration" from the angina list; it contradicts the "long duration" line and is probably a printing slip.
+The list on p863 also repeats "short duration" from the angina list; it contradicts the "long duration" line and is probably a printing slip.
 
 ### Treatment (TPD4 Reference, p862-863)
 1. Semi-upright or upright position; oxygen.
@@ -63100,7 +63220,7 @@ A cork in the straw is obstruction, a pinched straw is asthma, and blowing too f
 
 **Sequence:** precordial thump, DC shock, DC shock, DC shock, endotracheal intubation, adrenalin, CPR in the ratio 5:1 (massage to ventilation), DC shock.
 
-[WARNING] These figures (A-B-C order, 1-1½ inch, 60-80 per minute, 5:1) are **older** than those of the next chapter, which follows AHA 2010: C-A-B, at least 2 inches, at least 100 per minute, 30:2 (TPD4 Reference, p870). In the exam give the Chapter 67 figures and mention this as the earlier method.
+These figures (A-B-C order, 1-1½ inch, 60-80 per minute, 5:1) are **older** than those of the next chapter, which follows AHA 2010: C-A-B, at least 2 inches, at least 100 per minute, 30:2 (TPD4 Reference, p870). In the exam give the Chapter 67 figures and mention this as the earlier method.
 
 ### Cerebrovascular Accident and TIA
 
@@ -63207,7 +63327,7 @@ A narrow pipe starves the engine only uphill: angina. A blocked pipe stops it fo
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Epilepsy:** "This is a central nervous system disturbance involving convulsions followed by loss of consciousness." (TPD4 Reference, p865)
 
 > **Status epilepticus:** "When two or more seizures occur in succession, it is labeled as status epilepticus." (TPD4 Reference, p865)
@@ -63238,7 +63358,7 @@ Two problems: **hypoglycemia (insulin shock)**, and **diabetic coma, ketoacidosi
 
 * *TOP Reference (p559):* give the injections if there is no recovery in **2-5 minutes** and the patient is unconscious. Recovery takes **5 to 10 minutes**. Give oral glucose when conscious, to prevent recurrence. No response after **five minutes**: start emergency procedures.
 
-[NOTE] "5% concentration" is clear on the page image of *TOP* p559, but *TPD4* gives 50 percent twice (p863, p867). 5% is a probable misprint.
+*TOP* prints "5% concentration" (p559), but *TPD4* gives 50 percent twice (p863, p867). 5% is a probable misprint.
 
 ### Hyperglycemia
 * *TPD4 Reference (p863):* circulating insulin is ineffective because tissue perfusion is poor, so **improve perfusion first: 1 liter of fluid in the first half hour**, then 1 liter per hour until dehydration is corrected. **Insulin** is the mainstay: it lowers blood sugar and prevents further lipolysis, so ketones and hydrogen ions do not accumulate.
@@ -63274,7 +63394,7 @@ Mental confusion; muscle weakness; fatigue; nausea and vomiting; hypotension; in
 6. Repeat **every 6 hours for 24 hours**. If stable, reduce to 50 mg (dexamethasone 4 mg) every 6 hours, then taper orally over **4-5 days**.
 7. Quick reference dose, both editions: **Decadron IV or IM, 1-4 mg (child)**, 4-6 mg (adult), with oxygen and supportive therapy until hospitalized (TPD4 Reference, p867).
 
-[NOTE] The 4th edition stops its list at oxygen; it prints no hydrocortisone dose here. For dental treatment of a suppressed patient it asks for supplementation equivalent to **100 mg of cortisol** (TPD4 Reference, p864).
+The 4th edition stops its list at oxygen; it prints no hydrocortisone dose here. For dental treatment of a suppressed patient it asks for supplementation equivalent to **100 mg of cortisol** (TPD4 Reference, p864).
 
 ### Is Steroid Supplementation Needed? (TPD4 Reference, p864)
 Use stress reduction protocols and get a medical consult. These guidelines replace the old "rule of two's".
@@ -63321,7 +63441,7 @@ Use stress reduction protocols and get a medical consult. These guidelines repla
 
 * **Tongue:** the book advises a **blunt object between the teeth** to avoid crush injury.
 
-[NOTE] Current first aid advice is to put nothing in the mouth during a seizure (extra, not in the source). Give the textbook line if asked for it, and add this.
+Current first aid advice is to put nothing in the mouth during a seizure (extra, not in the source). Give the textbook line if asked for it, and add this.
 
 ### Hypoglycemia versus Hyperglycemia (TPD4 p863; TOP p559)
 
@@ -63418,7 +63538,7 @@ Low sugar is an empty tank, adrenal failure is a missing reserve tank, and a sei
 
 ### Definition
 
-### Formal Verbatim Definition (TPD4 Reference, p864)
+### Definition (TPD4 Reference, p864)
 > **Hypochlorite accident:** "It is due to expelling of an irrigant such as NaOCl beyond the apex. This happens only by locking the needle of the irrigating syringe in the canal and forcefully injecting the irrigant."
 
 ### Signs of Toxicity
@@ -63465,9 +63585,9 @@ The midazolam figures are adult doses (extra).
 | **Epinephrine**, healthy adult | "0.2 mg/kg" (as printed) |
 | **Epinephrine**, cardiac patient | "0.04 mg/kg" (as printed) |
 
-[WARNING] The epinephrine unit is a probable misprint: 0.2 mg and 0.04 mg are the usual **total** doses per visit, not per kilogram (extra).
+The epinephrine unit is a probable misprint: 0.2 mg and 0.04 mg are the usual **total** doses per visit, not per kilogram (extra).
 
-[NOTE] The local anesthesia chapter differs: bupivacaine **1.3 mg/kg** and mepivacaine with vasoconstrictor **4.4 mg/kg** (TPD4 Reference, p775); *TOP Reference* gives lidocaine 4 mg/kg and bupivacaine 1.2 mg/kg (TOP Reference, p477). For a child use the lower figures.
+The local anesthesia chapter differs: bupivacaine **1.3 mg/kg** and mepivacaine with vasoconstrictor **4.4 mg/kg** (TPD4 Reference, p775); *TOP Reference* gives lidocaine 4 mg/kg and bupivacaine 1.2 mg/kg (TOP Reference, p477). For a child use the lower figures.
 
 ### Avoiding an Adverse Drug Reaction (TPD4 Reference, p864)
 * **Prevention is the key.** Take a complete medical history; look for diseases that affect the use of a drug.
@@ -63623,7 +63743,7 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
 
 ### The Conventional A-B-C Method (Fig. 67.2)
 
-Older method, printed as a figure for **ages 9 and over** (TPD4 Reference, p870; read from the page image):
+Older method, printed as a figure for **ages 9 and over** (TPD4 Reference, p870):
 
 1. **Check consciousness:** gently shake the shoulders and shout "Are you OK?" Activate EMS by sending a bystander. If necessary support the head and neck and roll the victim as a unit onto the back.
 2. **Open the airway, check breathing:** palm on the forehead, fingers under the chin; do not close the mouth completely. Look, listen and feel.
@@ -63632,7 +63752,7 @@ Older method, printed as a figure for **ages 9 and over** (TPD4 Reference, p870;
 5. **Hand position:** run the fingers up the lower edge of the rib cage to the notch; middle finger on the notch, index finger next to it, heel of the other hand next to the fingers. Keep the fingers off the chest.
 6. **Compressions:** elbows straight; **1½-2 inches** at **80-100 per minute**; **15 compressions, then 2 breaths**.
 
-[NOTE] The captions print "American Health Association"; the guidelines are those of the American Heart Association, as the bibliography says (p873).
+The captions print "American Health Association"; the guidelines are those of the American Heart Association, as the bibliography says (p873).
 
 ### Old A-B-C Method versus New C-A-B Method in Adults (TPD4 p870)
 
@@ -63737,7 +63857,7 @@ The tank still has water; only the motor has stopped. Work the pump by hand firs
 ### Continue
 9. Cycles of 30 pushes and 2 breaths; rotate compressors every 2 minutes.
 
-### Sequence in Fig. 67.3 (TPD4 Reference, p871; read from the page image)
+### Sequence in Fig. 67.3 (TPD4 Reference, p871)
 1. Tap and shout.
 2. Yell for help. Send someone to phone emergency and get an **AED**.
 3. Look for no breathing or only gasping.
@@ -63765,13 +63885,13 @@ The tank still has water; only the motor has stopped. Work the pump by hand firs
 ### Continue
 7. Cycles of 30 and 2; rotate compressors every 2 minutes.
 
-**Sequence in Fig. 67.4:** the same as for the child, without the AED step; if alone, phone after 5 sets, carrying the infant along (TPD4 Reference, p872; read from the page image).
+**Sequence in Fig. 67.4:** the same as for the child, without the AED step; if alone, phone after 5 sets, carrying the infant along (TPD4 Reference, p872).
 
-[NOTE] The page lists both infant techniques without saying when each is used. Usual teaching is two fingers for a single rescuer and two thumbs for two rescuers (extra).
+The page lists both infant techniques without saying when each is used. Usual teaching is two fingers for a single rescuer and two thumbs for two rescuers (extra).
 
 ### Summary of Key BLS Components
 
-(TPD4 Reference, p873; read from the page image)
+(TPD4 Reference, p873)
 
 | Component | Adults | Children | Infants |
 | :--- | :--- | :--- | :--- |
@@ -63878,7 +63998,7 @@ The same pump is built in three sizes. The rhythm stays the same; the push gets 
 
 ### Definitions
 
-### Formal Verbatim Definitions (TPD4 Reference, p874)
+### Definitions (TPD4 Reference, p874)
 > **General anesthesia:** "General anesthesia is defined as a controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command."
 
 > **Preanesthetic medication:** "It refers to the use of drugs before anesthesia to make it more pleasant and safe."
@@ -63950,7 +64070,7 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 5. **Antiemetic** effect extending into the postoperative period.
 6. Decrease **acidity and volume of gastric juice**, so it is less damaging if aspirated.
 
-### Table 68.1: Drugs (TPD4 Reference, p875; read from the page image)
+### Table 68.1: Drugs (TPD4 Reference, p875)
 | Drug | Dosage | Route | Uses | Disadvantages |
 | :--- | :--- | :--- | :--- | :--- |
 | **Opioids** | Morphine 10 mg; pethidine 50-100 mg | Intramuscular | Allay anxiety; pre- and postoperative analgesia; smoothen induction; reduce the dose of anesthetic; supplement poor analgesics; reduce postoperative restlessness | Depressed respiration; fall in blood pressure during anesthesia; lack of amnesia; flushing; delayed gastric emptying; biliary spasm |
@@ -63960,9 +64080,9 @@ Consider the need to diagnose and treat, and the safety of the patient, practiti
 | **H2 blockers** | Ranitidine 150 mg | Oral | Prolonged operations, cesarean section, obese patients at risk of regurgitation; reduces the acidity and may reduce the volume of gastric juice | Not given |
 | **Antiemetics** | Metoclopramide 10-20 mg | Intramuscular | Reduces postoperative vomiting | Extrapyramidal effects, motor restlessness |
 
-[WARNING] These are **adult** single doses (extra); the table does not say so. For children *TOP Reference (p170)* gives **atropine 0.02 mg/kg** and glycopyrrolate 0.01 mg/kg.
+These are **adult** single doses (extra); the table does not say so. For children *TOP Reference (p170)* gives **atropine 0.02 mg/kg** and glycopyrrolate 0.01 mg/kg.
 
-[NOTE] The table says ranitidine "reduces the pH" of gastric juice. It reduces the **acidity**, so the pH rises (correction added).
+The table says ranitidine "reduces the pH" of gastric juice. It reduces the **acidity**, so the pH rises (correction added).
 
 ### Indications in the Two Books (TPD4 p875; TOP p167)
 
@@ -64056,13 +64176,15 @@ Sedation dims the lights. General anesthesia turns off the main switch, so someb
 4. When may fluids be given?
 5. What is 4-handed dentistry used for here?
 
-### Definitions
+### Guidelines Followed
 
-The procedure follows the **American Dental Association, October 2012** guidelines (TPD4 Reference, p876).
+(TPD4 p876)
+
+The procedure follows the **American Dental Association, October 2012** guidelines.
 
 ### A Suggested Care Pathway
 
-(Flowchart on TPD4 Reference, p876; read from the page image)
+(Flowchart on TPD4 Reference, p876)
 
 | Step | Who and where | What is done |
 | :--- | :--- | :--- |
@@ -64111,7 +64233,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 * If the same person gives the anesthetic and does the dental procedure, one additional trained member must be designated for **patient monitoring**.
 
-[NOTE] Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
+Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
 
 ### Anesthetic Procedure and Clinical Effectiveness
 * Follow the prescribed standards for dental general anesthesia; check the equipment and monitors beforehand.
@@ -64385,7 +64507,7 @@ The lift passes a noisy floor on its way to the quiet one. Pass delirium quickly
 | | **Dissociative anesthesia:** ketamine |
 | | **Opioid analgesia:** fentanyl |
 
-### Verbatim Definition of Inducing Agents (TPD4 Reference, p880)
+### Definition of Inducing Agents (TPD4 Reference, p880)
 > **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (approximately 11 s); are generally used for induction because of rapidity of onset of action."
 
 Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic (TPD4 Reference, p880).
@@ -64399,7 +64521,7 @@ Anesthesia is then usually maintained by an inhalational agent. They reduce the 
 * Onset quick and smooth, recovery rapid: **low blood solubility**. Thiopentone is often used for induction.
 * Used as a **carrier and adjuvant:** 70 percent N2O + 25-30 percent O2 + 0.2-2 percent of another potent anesthetic. The other agent can be reduced to **one third**.
 
-### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879; read from the page image)*
+### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879)*
 | Finding | Meaning | What to do |
 | :--- | :--- | :--- |
 | Reduced activity of the eyes (closed, or comfortably fixed toward the ceiling) | Good sedation | No change |
@@ -64436,7 +64558,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 * Like isoflurane: respiratory depression, muscle relaxation, vasodilatation and fall in BP, maintained cardiac contractility and coronary circulation; no seizures or arrhythmia provoked; no liver or kidney toxicity.
 * Good alternative to isoflurane, especially for prolonged operations.
 
-[NOTE] Isoflurane, sevoflurane and etomidate are only listed in this chapter; no details are printed.
+Isoflurane, sevoflurane and etomidate are only listed in this chapter; no details are printed.
 
 ### Intravenous Inducing Agents
 
@@ -64471,8 +64593,9 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 | **Midazolam** | 1-2.5 mg IV, then one fourth supplemental doses; water soluble, nonirritating to veins, faster and shorter; preferred over diazepam |
 
 ### Ketamine (TPD4 Reference, p881)
+> **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
+
 * Related to the hallucinogen **phencyclidine**.
-* **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
 * Respiration **not depressed**; airway reflexes maintained; muscle tone increases; limb movements occur; eyes may remain open.
 * **1-3 (average 1.5) mg/kg IV or 5 mg/kg IM:** effect within a minute; recovery starts after 10-15 minutes; amnesia 1-2 hours.
 * Metabolized in the liver; elimination t½ 3-4 hours.
@@ -64590,7 +64713,7 @@ Pour ink into a small bowl joined to a big tank. The bowl clears in minutes beca
 
 ### Definitions
 
-### Verbatim Lines (TPD4 Reference, p883)
+### Key Statements (TPD4 Reference, p883)
 > **The child and drugs:** "The body of the pediatric patient is not simply a miniaturized version of his adult counterpart but significantly differs from those of adults."
 
 > **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism, and excretion are modified throughout infancy and childhood."
@@ -64614,7 +64737,7 @@ Route and rate of administration; dosage; onset and duration of action; possibil
 
 The GIT undergoes continuous developmental change from birth to old age (the 4th edition prints "develop-system mental", a line-setting slip), and many drugs are absorbed and metabolized by the gut.
 
-[NOTE] Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
+Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
 
 ### The Neonate (TOP Reference, p535)
 Antibiotic dosages for children are similar to those in adults when adjusted to body weight. The exceptions are **neonates**, who have:
@@ -64728,7 +64851,7 @@ Infant outline with gut, liver and kidney labelled with what is immature in each
 
 ### Definitions
 
-### Verbatim Lines (TPD4 Reference, p884)
+### Key Statements (TPD4 Reference, p884)
 > **Clark's rule:** "The rule is to divide the weight of the child in pounds, by the average weight of the adult, 150, and to take this fraction of the adult dose."
 
 > **Young's rule:** "It is to divide the age of the child by the age plus 12, and the resulting fraction is the portion of the adult dose, which is to be used."
@@ -64744,7 +64867,7 @@ Infant outline with gut, liver and kidney labelled with what is immature in each
 
 ### Rules Based on Weight or Age
 
-*(TPD4 Reference, p884; formulas read from the page image)*
+(TPD4 Reference, p884)
 
 | Rule | Formula (fraction x adult dose = child dose) | Based on | Remark |
 | :--- | :--- | :--- | :--- |
@@ -64776,11 +64899,11 @@ A safe guide **based on surface area**, expressed as a percentage of the adult d
 ### Steps (TPD4 Reference, p884)
 1. Find the child's BSA from a **nomogram** using height and weight, or calculate it with the **DuBois formula**:
 
-> **DuBois formula:** BSA (square meters) = body weight (kg) to the power 0.425 x height (cm) to the power 0.725 x 0.007184
+$$BSA (square meters) = body weight (kg) to the power 0.425 × height (cm) to the power 0.725 × 0.007184$$
 
 2. Calculate the dose:
 
-> **Child dose** = (child's BSA / 1.7) x adult dose
+$$Child dose = (child's BSA / 1.7) × adult dose$$
 
 The figure 1.7 is the surface area of the average adult in square meters (extra: the book does not name it).
 
@@ -64790,7 +64913,7 @@ Anders in 1992 stated that giving a drug on the infant's weight alone is seldom 
 * **By weight:** child dose = adult dose x (weight of child / weight of adult)
 * **Surface rule (better):** child dose = adult dose x (weight of child / weight of adult) to the power **0.7**
 
-[NOTE] The key under this formula on p536 prints the same symbol for "dose of child" and "dose of adult". The left side of the formula is the child's dose (correction added).
+The key under this formula on p536 prints the same symbol for "dose of child" and "dose of adult". The left side of the formula is the child's dose (correction added).
 
 ### Why the Surface Area Is Preferred (extra)
 A small child has a large surface for the weight, and metabolism, water loss and kidney function follow the surface more closely than the weight.
@@ -64919,7 +65042,7 @@ Board of dose formulas grouped into weight or age rules and surface area rules, 
 
 ### Definitions
 
-### Verbatim Lines
+### Key Statements
 > **Pain perception:** "Pain perception is objective and measurable, with an anatomic and neurologic basis, initiated by physical and chemical stimuli." (TOP Reference, p533)
 
 > **Pain reaction:** "pain reaction depends upon learned experience, ethnic background, age, suggestions of peers and friends, emotional status, and presence of fear and anxiety." (TOP Reference, p533)
@@ -64999,15 +65122,15 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 | **Mefenamic acid** | 500 mg three times a day | Analgesic 10-25 mg/kg/day in 6 hourly doses; antipyretic 3 mg/kg/dose every 6 hours | Only named in a combination (p535) |
 | **Aspirin** | Not in the table | Not in the table | **30-65 mg/kg** at 4 to 6 hour interval; contraindicated below 12 years |
 
-[WARNING] The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
+The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
 
-[NOTE] "Children 12 years: 200 mg" probably means 12 years and above (unsure; the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day (unsure).
+"Children 12 years: 200 mg" probably means 12 years and above (the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day.
 
-[WARNING] Extra: India has not allowed nimesulide for children below 12 years since 2011, because of liver toxicity; aspirin is avoided in children because of Reye's syndrome; many present day references limit paracetamol to 75 mg/kg/day. Check the current formulary.
+Extra: India has not allowed nimesulide for children below 12 years since 2011, because of liver toxicity; aspirin is avoided in children because of Reye's syndrome; many present day references limit paracetamol to 75 mg/kg/day. Check the current formulary.
 
 ### Table 10.12: Action, Forms, Contraindications, Side Effects
 
-(TOP Reference, p534; read from the page image)
+(TOP Reference, p534)
 
 | Drug | Action | Use | Forms | Contraindications | Side effects |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -65126,7 +65249,7 @@ Tooth, nerve and brain with the sites of action of peripheral and central analge
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Antibiotic prophylaxis:** "It is the administration of antibiotics to the patients without the evidence of infection to prevent bacterial colonization to reduce subsequent post operative complications." (TOP Reference, p536)
 
 > **What antibiotics do:** "Antibiotics do not cure the patient, but function to provide time for the normal host defenses, initially overwhelmed by microbes, to gain control and eliminate the infectious process" (TOP Reference, p535)
@@ -65147,7 +65270,7 @@ The choice of antibiotic begins with the likely microorganisms (TOP Reference, p
 * ***S. mutans* and *S. sanguis*** are not established until teeth erupt.
 * *S. mutans* disappears when a full mouth extraction is done and reappears with dentures.
 
-[NOTE] The page prints the other genera after the words "reappears with dentures along with following micro-organisms". The heading above them is the flora at 12 months, and they are listed there in this table.
+The page prints the other genera after the words "reappears with dentures along with following micro-organisms". The heading above them is the flora at 12 months, and they are listed there in this table.
 
 ### Principles of Antibiotic Therapy
 
@@ -65197,9 +65320,9 @@ The choice of antibiotic begins with the likely microorganisms (TOP Reference, p
 | **Erythromycin** (used if resistant to amoxicillin) | 20 mg/kg | 10 mg/kg |
 | **Clindamycin** (used if resistant to erythromycin) | 10 mg/kg | 5 mg/kg |
 
-[NOTE] In practice the change is made for **allergy** to penicillin, not resistance (extra).
+In practice the change is made for **allergy** to penicillin, not resistance (extra).
 
-[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
+Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
 
 ### Table 10.14: Patients at Risk from Bacteremia Induced Infections (TOP Reference, p537)
 **Prophylaxis indicated**
@@ -65312,7 +65435,7 @@ Flow chart for the use of antibiotics in a child: conditions that do not need on
 
 ### Definitions
 
-### Verbatim Lines: Modes of Action (TOP Reference, p538-539)
+### Modes of Action (TOP Reference, p538-539)
 > **Penicillins:** "Interferes with cell wall replication of susceptible organisms, the cell wall rendered osmotically unstable, swells and bursts from osmotic pressure."
 
 > **Cephalexin:** "Inhibits bacterial cell wall synthesis, rendering cell wall osmotically unstable"
@@ -65342,13 +65465,13 @@ The chapters give a mode of action, not a one-line definition, for each drug.
 * **Periodontal disease, including necrotizing ulcerative gingivitis:** adolescents and adults 250 mg every 6-8 hours for 10 days.
 * **Aggressive oral infections:** 250 mg 3 times a day **with amoxicillin** (250-375 mg 3 times a day) for 7-10 days.
 
-[WARNING] **Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition (TPD Reference, p823) it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
+**Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition (TPD Reference, p823) it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
 
-[NOTE] "30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day.
+"30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day; TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day.
 
 ### Table 10.15: Actions
 
-(TOP Reference, p538-539; read from the page images)
+(TOP Reference, p538-539)
 
 | Drug | Action | Site |
 | :--- | :--- | :--- |
@@ -65373,7 +65496,7 @@ The chapters give a mode of action, not a one-line definition, for each drug.
 | **Erythromycin** | Tablets 250, 500 mg; capsules 250 mg; suspension 125, 250 mg/5 ml | Candidiasis, rash, urticaria, pruritus, hypersensitivity, nausea, vomiting, diarrhea, **hepatotoxicity**, abdominal pain, pseudomembranous colitis (word incomplete in print), tinnitus | Hypersensitivity; pre-existing hepatic disease |
 | **Metronidazole** | Tablets 400, 800 mg | Dry mouth, furry tongue, bitter and **metallic taste**, leukopenia, bone marrow aplasia, rash, urticaria, nausea, vomiting, diarrhea, abdominal pain, nephrotoxicity | Hypersensitivity; renal disease; pregnancy; lactation; hepatic disease; alcoholic patients (disulfiram like reaction) |
 
-[NOTE] The cephalexin suspension "25 mg/5 ml" is probably 250 mg/5 ml (unsure).
+The cephalexin suspension "25 mg/5 ml" is probably 250 mg/5 ml.
 
 ### Complications of Antibiotic Therapy
 
@@ -65698,7 +65821,7 @@ Decision ladder from chairside failure through fitness, ASA class and parental r
 * **Team:** a pediatric dentist, an associate dental surgeon and **two trained dental assistants**.
 * Check the **portable compressor or GA trolley** beforehand. Arrange instruments in a **sterile** manner.
 
-### Checklist (Fig 85.3, Read from the Page Image)
+### Checklist (Fig 85.3)
 
 | Group | Items |
 | :--- | :--- |
@@ -65883,24 +66006,24 @@ The car comes in once, so every tool is laid out, each person knows the job, and
 
 ### Definitions
 
-[NOTE] The 4th edition replaces "handicapped" with **"differently-abled"** in the chapter title, the definitions and the classifications (TPD4 p889-893). The 3rd edition and TOP print "handicapped"; know both words for the viva.
-
-### Formal Verbatim Definitions
+### Definitions
 > **Disability (TPD4):** "Disability represents a departure from the norm in terms of individual performance." (TPD4 Reference, p890)
 
 > **Handicap (TPD4):** "Handicap is a social phenomenon, representing the social and environmental consequences for the individual stemming from the presence of impairment and disability." (TPD4 Reference, p890)
 
-> **Special health care needs, AAPD 2013 (TPD4):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, healthcare intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Healthcare for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." (TPD4 Reference, p890)
+> **Special health care needs (AAPD, 2013):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, healthcare intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Healthcare for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." (TPD4 Reference, p890)
 
-> **Differently-abled child, American Public Health Association (TPD4):** "A child who cannot within limits play, learn, work, or do things other children of his age can do; he is hindered in achieving his full physical, mental, and social potentialities." (TPD4 Reference, p890)
+> **Differently-abled child (American Public Health Association):** "A child who cannot within limits play, learn, work, or do things other children of his age can do; he is hindered in achieving his full physical, mental, and social potentialities." (TPD4 Reference, p890)
 
-> **Differently-abled child, WHO (TPD4):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational, and vocational nature." (TPD4 Reference, p890)
+> **Differently-abled child (WHO):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational, and vocational nature." (TPD4 Reference, p890)
 
-> **Handicapped person, WHO (TOP):** "one who over an appreciable period is prevented by physical or mental conditions from full participation in the normal activities of their age groups including those of a social, recreational, educational, and vocational nature." (TOP Reference, p542)
+> **Handicapped person (WHO):** "one who over an appreciable period is prevented by physical or mental conditions from full participation in the normal activities of their age groups including those of a social, recreational, educational, and vocational nature." (TOP Reference, p542)
 
-> **Dental handicap, AAPD 1996 (TPD4):** "A person should be considered dentally differently-abled if pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." (TPD4 Reference, p890). *TOP (p542)* words the first item as "growth and energy needs".
+> **Dental handicap (AAPD, 1996):** "A person should be considered dentally differently-abled if pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." (TPD4 Reference, p890)
 
-> **Disabled person, Americans Disabilities Act of 1990 (TPD4):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." (TPD4 Reference, p890)
+> **Disabled person (Americans Disabilities Act of 1990):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." (TPD4 Reference, p890)
+
+The 4th edition replaces "handicapped" with **"differently-abled"** in the chapter title, the definitions and the classifications (TPD4 p889-893). The 3rd edition and TOP print "handicapped"; know both words for the viva. In the AAPD definition of a dental handicap TOP writes "growth and energy needs" (TOP Reference, p542).
 
 ### Why Dental Care Is Inadequate
 
@@ -65945,7 +66068,7 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 | **9. Malignant disorders** | Leukemia | Leukemia |
 
 ### Agerholm (1975) (TPD4 p893; TOP p542)
-> "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." (TPD4 Reference, p893)
+> **Intrinsic and extrinsic handicap:** "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." (TPD4 Reference, p893)
 
 ### New Classification, for Convenience of Management (TPD4 p893; TOP p543)
 1. **Developmentally disabled** child.
@@ -66003,7 +66126,7 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
 1. **Understand the condition.** Assess the dental needs, and the ability and willingness to cooperate, by history and clinical examination. Elicit the level of communication and intelligence, and the past medical and dental history. Judge the ease of operating.
 2. **Relationship.** Usually three-way (dentist, child, parent). In the handicapped child a fourth or fifth party may join, e.g. the headmaster or headmistress of a residential special school.
 3. **Modify the plan** to the nature of the handicap. In mental retardation the accompanying relative helps decide the care.
-4. **Attitudes** of parents, society, patient and dentist (section 5).
+4. **Attitudes** of parents, society, patient and dentist (see "Attitudes").
 
 ### Disability versus Handicap (TPD4 p890)
 
@@ -66118,7 +66241,7 @@ Classification tree: handicapped child divided into developmentally disabled and
 
 ### Disabled Accessibility Guidelines
 
-(Table on TPD4 Reference, p892; read from the page image)
+(Table on TPD4 Reference, p892)
 
 | Building feature | Gradient | Length | Width | Surface, other specifics |
 | :--- | :--- | :--- | :--- | :--- |
@@ -66136,7 +66259,7 @@ Classification tree: handicapped child divided into developmentally disabled and
 | **Elevator** | Flat | Not given | 54 x 68 inches | Nonskid; call and control box 48 inches high, includes incised letters |
 | **Operatory** | Flat, 8 x 10 feet | Standard | 32 to 36 inch door | Nonskid; rotating or movable chair; drill and suction |
 
-[NOTE] TPD4 prints "Neat latch" for signs; "near" is the probable reading.
+TPD4 prints "Neat latch" for signs; "near" is the probable reading.
 
 ### Dental Assistant and Wheelchair Transfer
 
@@ -66159,7 +66282,7 @@ The result is **"fourhanded and single minded dentistry"**.
 | **Partially assisted** | Patient, with help to move part of the body, generally the lower half |
 | **Fully assisted** | Others; patient is relatively passive |
 
-### Lifting the Patient, Step by Step (Flowchart on TPD4 Reference, p892; read from the page image)
+### Lifting the Patient, Step by Step (Flowchart on TPD4 Reference, p892)
 1. Place the wheelchair **beside the dental chair** with its **wheel locked**.
 2. The person who does the **major part of the lifting stands behind** the patient.
 3. He puts his arms underneath the patient's arms and grasps the patient's **left forearm with his right hand** and the **right forearm with his left hand**.
@@ -66289,14 +66412,14 @@ Accessible route from parking space to operatory with slopes and widths: 1:50, 1
 
 ### Definitions
 
-### Formal Verbatim Definitions
-> **Mental retardation, AAMD (TPD4):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." (TPD4 Reference, p894)
+### Definitions
+> **Mental retardation (AAMD):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." (TPD4 Reference, p894)
 
 > **Mental retardation (TPD4):** "an overall intelligence quotient lower than 70, associated with functional deficit in adaptive behavior, such as daily-living skills, social skills and communication." (TPD4 Reference, p894)
 
-> **Mental retardation, American Academy on mental deficiency (TOP):** "significantly subaverage intellectual functioning, existing concurrently with deficit in adaptive behavior and manifested during the developmental period." (TOP Reference, p545)
+> **Mental retardation (American Academy on Mental Deficiency):** "significantly subaverage intellectual functioning, existing concurrently with deficit in adaptive behavior and manifested during the developmental period." (TOP Reference, p545)
 
-> **Mental retardation, McDonald 1983 (TOP):** "applied to persons whose intellectual development is significantly lower than that of normal persons and whose ability to adapt to their environment is consequently limited." (TOP Reference, p545)
+> **Mental retardation (McDonald, 1983):** "applied to persons whose intellectual development is significantly lower than that of normal persons and whose ability to adapt to their environment is consequently limited." (TOP Reference, p545)
 
 > **Learning disability (TOP):** "The term is applied to children who exhibit a disorder in one or more of the basic psychological processes, involved in understanding or using spoken or written language." (TOP Reference, p548)
 
@@ -66326,7 +66449,7 @@ Accessible route from parking space to operatory with slopes and widths: 1:50, 1
 | **Imbecile** | 2 to 7 years at maturity |
 | **Moron** | 7 to 12 years at maturity |
 
-[NOTE] These three words are obsolete and offensive today (extra). Know them for the viva, never use them for a patient.
+These three words are obsolete and offensive today (extra). Know them for the viva, never use them for a patient.
 
 ### Levels in the Two Books
 
@@ -66352,7 +66475,7 @@ Accessible route from parking space to operatory with slopes and widths: 1:50, 1
 
 ### Level and Clinical Features by Age
 
-(Table on TPD4 Reference, p896; read from the page image)
+(Table on TPD4 Reference, p896)
 
 | Level (IQ) | 0-6 years | 6-21 years | 21 years and over |
 | :--- | :--- | :--- | :--- |
@@ -66362,7 +66485,7 @@ Accessible route from parking space to operatory with slopes and widths: 1:50, 1
 | **Mild (55-70)** | Often not noticed as retarded; slow walking | Educable class; arithmetic and reading till 6th grade level; can be guided towards social conformity | Social and vocational skills; may need support under stress |
 | **Borderline (70-80)** | Not detected as slow until 1st grade; physical stages slightly below average | Slow learners; academic skills till 8th grade level; can conform socially | Social and vocational skills; less guidance |
 
-[NOTE] TPD4 prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added.
+TPD4 prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added.
 
 ### Etiology and Clinical Manifestations
 
@@ -66387,7 +66510,7 @@ MR affects more children than any other congenital disease (TOP p545).
 5. A typical picture of abnormal body movement develops as the child grows.
 6. Infants are first hypotonic; those whose tone increases develop **spasticity**, seen in at least 70 to 80 percent of CP children.
 
-[NOTE] These six points describe cerebral palsy, although TPD4 prints them under mental retardation. Quote them in a cerebral palsy answer.
+These six points describe cerebral palsy, although TPD4 prints them under mental retardation. Quote them in a cerebral palsy answer.
 
 ### Oral Manifestations
 
@@ -66570,10 +66693,10 @@ Read a whole recipe aloud and a beginner is lost. Say 'break the egg', wait, pra
 
 ### Definitions
 
-### Formal Verbatim Definitions
-> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." (TPD4 Reference, p896)
+### Definitions
+> **Cerebral palsy (Nelson):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." (TPD4 Reference, p896)
 
-> **Cerebral palsy, American Academy for Cerebral Palsy and Developmental Medicine (TPD4):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to nonprogressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of CP are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." (TPD4 Reference, p896)
+> **Cerebral palsy (American Academy for Cerebral Palsy and Developmental Medicine):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to nonprogressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of CP are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." (TPD4 Reference, p896)
 
 > **Cerebral palsy (TOP):** "a non-progressive lesion which occurs in the developing brain before, during or after birth, leaving the child with a variety of neurological problems." (TOP Reference, p548)
 
@@ -66613,7 +66736,7 @@ Read a whole recipe aloud and a beginner is lost. Say 'break the egg', wait, pra
 | **Tremors** | About 5% (TPD4 p898) | **Cerebellum (TPD4 p898); basal ganglia (TOP p549)** | Repetitive, rhythmic involuntary contractions |
 | **Mixed** | About 10% (both) | More than one | E.g. mixed spastic-athetoid quadriplegia |
 
-[NOTE] The books differ on the frequency of athetosis and ataxia and on the site of tremors. Quote the source you use.
+The books differ on the frequency of athetosis and ataxia and on the site of tremors. Quote the source you use.
 
 ### Features of Each Type
 
@@ -66796,6 +66919,8 @@ Side view of the brain with cerebral cortex, basal ganglia and cerebellum, each 
 
 ### Likely questions
 
+*TPD4 Reference* lists epilepsy only in its classifications (p892-894). This topic is from *TOP Reference, p550-552*. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Classify epilepsy. Describe the oral manifestations and the dental management of an epileptic child.
@@ -66815,9 +66940,7 @@ Side view of the brain with cerebral cortex, basal ganglia and cerebellum, each 
 
 ### Definitions
 
-*TPD4 Reference* lists epilepsy only in its classifications (p892-894). This topic is from *TOP Reference, p550-552*.
-
-### Formal Verbatim Definitions
+### Definitions
 > **Epilepsy (TOP):** "The epilepsies are a group of disorders characterized by chronic, recurrent, paroxysmal changes in neurolgic function caused by abnormalities in the electrical activity of the brain." (TOP Reference, p550)
 
 > **Seizure (TOP):** "Each episode of neurologic dysfunction is called a seizure and the seizure may be convulsive when accompanied by motor manifestations or may be manifest by other changes in neurologic function." (TOP Reference, p550-551)
@@ -66833,7 +66956,7 @@ Side view of the brain with cerebral cortex, basal ganglia and cerebellum, each 
 
 **Earlier classification:** petit mal, grand mal, psychomotor or temporal lobe epilepsy.
 
-### International League Against Epilepsy (TOP Reference, p551; read from the page image)
+### International League Against Epilepsy (TOP Reference, p551)
 
 | Group | Types |
 | :--- | :--- |
@@ -66889,7 +67012,7 @@ Absence and tonic-clonic seizures are the common ones in children (TOP Reference
 6. Give **oxygen**.
 7. If there is no improvement, admit to hospital.
 
-[WARNING] The printed 1 mg/kg is a probable misprint. The usual IV dose is a fraction of this, about 0.1 to 0.3 mg/kg, up to 10 mg (extra). Current first aid also says: put **nothing** between the teeth during a seizure (extra).
+The printed 1 mg/kg is a probable misprint. The usual IV dose is a fraction of this, about 0.1 to 0.3 mg/kg, up to 10 mg (extra). Current first aid also says: put **nothing** between the teeth during a seizure (extra).
 
 ### Dental Treatment (TOP Reference, p552)
 * Short appointments. Stress tooth brushing and regular review.
@@ -66979,7 +67102,7 @@ The brain is a house with quiet, orderly wiring. A seizure is a sudden short cir
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Autistic disorder (TPD4):** "a pervasive developmental disorder defined behaviorally as a syndrome consisting of abnormal development of social skills (withdrawal, lack of interest in peers), limitations in the use of interactive language (speech as well as nonverbal communication), and sensorimotor deficits (inconsistent responses to environmental stimuli)." (TPD4 Reference, p899)
 
 > **Autism (TOP):** "Autism is a severely incapacitating disturbance of mental and emotional development that causes problems in learning, communication and relating to others." (TOP Reference, p561)
@@ -66996,7 +67119,7 @@ The brain is a house with quiet, orderly wiring. A seizure is a sudden short cir
 | **1911** | Bleuler first used the word "autism" |
 | **1944** | Leo Kanner described early infantile autism |
 
-[NOTE] The 3rd edition printed "Kanmer" (TPD p837); the 4th corrects it. The usual year is 1943 (extra).
+The 3rd edition printed "Kanmer" (TPD p837); the 4th corrects it. The usual year is 1943 (extra).
 
 **Incidence** (TOP p561): about five in 10,000 births, four times more common in boys; manifests in the first **three years** of life; no known cure. Current figures are far higher (extra).
 
@@ -67159,8 +67282,8 @@ Time line of the red flags of autism (12, 16 and 24 months) with a ladder of cha
 
 ### Definitions
 
-### Formal Verbatim Definitions
-> **Blindness (TPD4):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20°." (TPD4 Reference, p901). *TOP (p553)* gives the same limits.
+### Definitions
+> **Blindness (TPD4):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20°." *(TPD4 Reference, p901; the same limits in TOP p553)*
 
 > **Hearing impairment (TPD4):** "Hearing impairment or hard of hearing or deafness refers to conditions in which individuals are fully or partially unable to detect or perceive at least some frequencies of sound which are generally heard by normal people." (TPD4 Reference, p903)
 
@@ -67385,7 +67508,7 @@ Section of the ear with conductive and sensorineural zones, and the ladder of IS
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Medically compromised condition (TOP):** "where the patient suffers from a certain systemic condition which puts him at a risk when regular dental treatment is required." (TOP Reference, p554)
 
 > **Infective bacterial endocarditis (TOP):** "A very serious infection characterized by microbial infection of the heart valves or endocardium." (TOP Reference, p554)
@@ -67458,11 +67581,11 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 | **Intraligamentary** local anesthetic injections | Orthodontic appliance adjustment |
 | Prophylactic cleaning where bleeding is anticipated | Shedding of primary teeth |
 
-[NOTE] "Bonds but not brackets" is a probable misprint for orthodontic **bands** but not brackets (extra). *TOP (p555)* also lists incision and drainage and minor surgery as needing cover, and simple orthodontic appliances and fillings above the gum line as not needing it.
+"Bonds but not brackets" is a probable misprint for orthodontic **bands** but not brackets (extra). *TOP (p555)* also lists incision and drainage and minor surgery as needing cover, and simple orthodontic appliances and fillings above the gum line as not needing it.
 
 ### Antibiotic Prophylaxis: Regimen
 
-**Single dose, 30 to 60 minutes before the procedure** (Table on TPD4 Reference, p906; read from the page image)
+**Single dose, 30 to 60 minutes before the procedure** (Table on TPD4 Reference, p906)
 
 | Situation | Agent | Adults | Children |
 | :--- | :--- | :--- | :--- |
@@ -67478,7 +67601,7 @@ Any age, rare in infancy; most common between **6 and 15 years**. Fatal in the a
 * Another first or second generation oral cephalosporin may be used in equivalent dosage.
 * **No cephalosporin** in a patient with a history of anaphylaxis, angioedema or urticaria with penicillins.
 
-[NOTE] The American Heart Association statement of 2021 no longer recommends clindamycin for prophylaxis (extra). For the examination, give the textbook table. *TOP Reference* gives an older two-dose schedule (p537), covered in the Chapter 69 topic on antibiotics.
+The American Heart Association statement of 2021 no longer recommends clindamycin for prophylaxis (extra). For the examination, give the textbook table. *TOP Reference* gives an older two-dose schedule (p537), covered in the Chapter 69 topic on antibiotics.
 
 ### Dental Management
 
@@ -67584,7 +67707,7 @@ Two hearts showing left-to-right and right-to-left shunts, with a child's prophy
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Diabetes mellitus (TPD4):** "a condition in which a person has high blood sugar levels because either the body does not produce sufficient amount of insulin or the patient does not respond to the insulin that is produced." (TPD4 Reference, p906)
 
 > **IDDM, type 1 (TPD4):** "Results from the body's failure to produce insulin due to deficient insulin production caused by the destruction of the beta cells of the islets of Langerhans (pancreas) and require the person to inject insulin." (TPD4 Reference, p906)
@@ -67644,7 +67767,7 @@ Aim: preventive protocol, symptomatic relief, immediate primary care (TPD4 p907;
 9. **Prophylactic antibiotic** may be recommended for surgery *(both)*.
 10. LA **with vasoconstrictor** for profound anesthesia; **excess adrenaline is contraindicated** as it raises blood glucose. For the same reason avoid **glucocorticosteroids** *(both)*.
 
-[NOTE] In TPD4 this list is in a box on p907, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
+In TPD4 this list is in a box on p907, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
 
 ### Medical Treatment (TOP Reference, p558)
 * **Insulin:** short-acting; intermediate-acting (up to 24 hours); long-acting (up to 36 hours). Given at meal times; glucose measured at least twice a day.
@@ -67663,7 +67786,7 @@ Aim: preventive protocol, symptomatic relief, immediate primary care (TPD4 p907;
 3. Recovery takes 5 to 10 minutes; observe until stable; oral glucose when conscious.
 4. No response after five minutes: emergency procedures.
 
-[NOTE] The usual strength is 50 ml of **50%** dextrose in an adult, and less concentrated, weight-based doses in a child; "5%" is a probable misprint (extra).
+The usual strength is 50 ml of **50%** dextrose in an adult, and less concentrated, weight-based doses in a child; "5%" is a probable misprint (extra).
 
 ### Hyperglycemia (Diabetic Crisis)
 
@@ -67757,6 +67880,8 @@ Two children compared: hypoglycemia (sweaty, bounding pulse, quick) and hypergly
 
 ### Likely questions
 
+This topic is from TOP (p559-560, p571-573). TPD4 Chapter 70 does not cover these diseases. All of these questions are predicted.
+
 **Long answers, 15 marks**
 
 1. Discuss the dental findings and management of a child with chronic renal failure (TOP Reference, p580).
@@ -67777,9 +67902,7 @@ Two children compared: hypoglycemia (sweaty, bounding pulse, quick) and hypergly
 
 ### Definitions
 
-These diseases are described only in *TOP Reference (p559-560, p571-573)*; TPD4 Chapter 70 does not cover them.
-
-### Formal Verbatim Definitions
+### Definitions
 > **Asthma (TOP):** "Asthma is a disease of airways that is characterized by an increased responsiveness of the tracheobronchial tree to a multiplicity of stimuli. It is manifested by a widespread narrowing of the air passages, and clinically by paroxysms of dyspnea, cough, and wheezing." (TOP Reference, p560)
 
 > **Chronic renal failure (TOP):** "a progressive and irreversible decline in the total number of functioning nephrons, with a concomitant decline in the glomerular filtration rate." (TOP Reference, p571)
@@ -67825,7 +67948,7 @@ Episodic: attacks are short lived with apparent full recovery. About **10%** of 
 ### Acute Attack (TOP Reference, p560)
 100% **oxygen**, patient **sitting and leaning forward**, and subcutaneous **epinephrine 0.3 ml of 1:1000**.
 
-[NOTE] An inhaled bronchodilator such as salbutamol is the first drug in current practice (extra); see the medical emergencies topic of Chapter 66. Penicillin is a problem only in the allergic patient (extra).
+An inhaled bronchodilator such as salbutamol is the first drug in current practice (extra); see the medical emergencies topic of Chapter 66. Penicillin is a problem only in the allergic patient (extra).
 
 ### Chronic Renal Failure: Causes and Features
 
@@ -67970,7 +68093,7 @@ Cystic fibrosis is glue in the drains, asthma is a window that slams shut now an
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Leukemia (TPD4):** "a hematopoietic malignancy in which there is a proliferation of abnormal leukocytes in the bone marrow and dissemination of these cells into the peripheral blood." (TPD4 Reference, p907)
 
 > **Leukemias (TOP):** "neoplasms derived from hematopoietic cells that proliferate initially in the bone marrow before disseminating to the peripheral blood, spleen, lymph nodes, and ultimately other tissues." (TOP Reference, p555)
@@ -68034,7 +68157,7 @@ Infection is the primary cause of death in **80%**, followed by bleeding. So pre
 8. Low platelets: no brushing; moist gauze wipes with **chlorhexidine**. TPD4 (p908) recommends a **soft nylon toothbrush** for plaque removal.
 9. **Xerostomia:** sugarless sweets, sorbitol gum, artificial saliva, topical fluoride.
 
-[NOTE] TPD4 prints the platelet box on p908 above the heading "Hemophilia"; it belongs to leukemia.
+TPD4 prints the platelet box on p908 above the heading "Hemophilia"; it belongs to leukemia.
 
 ### Deficiency, Pernicious and Hemolytic Anemias
 
@@ -68050,7 +68173,7 @@ Hematological disorders: red cell, white cell, and hemostasis (platelets and coa
 
 (TOP Reference, p562-563)
 
-[WARNING] Hydroxocobalamin is given in **micrograms**, not milligrams; "mg" is a probable misprint (extra).
+Hydroxocobalamin is given in **micrograms**, not milligrams; "mg" is a probable misprint (extra).
 
 ### Aplastic Anemia
 
@@ -68190,7 +68313,7 @@ The marrow is a plant nursery. In leukemia weeds fill every bed, so no room is l
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Hemophilia (TPD4):** "a group of hereditary genetic disorders that impair the body's ability to control blood clotting or coagulation." (TPD4 Reference, p908)
 
 > **Hemophilia (TOP):** "a heredity blood disorder characterized by a deficiency of the plasma proteins needed for normal clotting." (TOP Reference, p566)
@@ -68226,7 +68349,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 ### Characteristics (Table 11.12)
 
-(TOP Reference, p567-568; read from the page images)
+(TOP Reference, p567-568)
 
 | Feature | Hemophilia A | Hemophilia B | Hemophilia C | Von Willebrand's disease |
 | :--- | :--- | :--- | :--- | :--- |
@@ -68284,7 +68407,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 | **Orthodontic** | Fixed rather than removable; preformed bands and brackets; arch wires held with elastic bands (TOP) |
 | **Electrosurgery** | "Is done because of the possibility of continued bleeding" (TOP p569, as printed) |
 
-[NOTE] TOP prints "8A or 14A retainers are avoided **but** high speed vacuum and saliva ejectors are used". Use them with care, since suction can cause a sublingual hematoma (extra).
+TOP prints "8A or 14A retainers are avoided **but** high speed vacuum and saliva ejectors are used". Use them with care, since suction can cause a sublingual hematoma (extra).
 
 ### Extraction (TPD4 Reference, p908)
 1. **30 to 40 percent** factor within **1 hour before**.
@@ -68304,7 +68427,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 
 (Table 11.13, TOP p570)
 
-### Laboratory Findings (Table 11.14, TOP p571; read from the page image)
+### Laboratory Findings (Table 11.14, TOP p571)
 
 | Test | Quantitative | Qualitative |
 | :--- | :--- | :--- |
@@ -68337,7 +68460,7 @@ Hemostasis depends on platelets, vascular constriction, coagulation and fibrinol
 6. No NSAIDs or aspirin for **7 days** before surgery.
 7. Avoid blocks and extraction in the acute phase (TOP).
 
-[NOTE] Both immune globulin figures look like misprints. The usual dose is about 1 g/kg/day for 1 to 2 days (extra); the hematologist decides.
+Both immune globulin figures look like misprints. The usual dose is about 1 g/kg/day for 1 to 2 days (extra); the hematologist decides.
 
 ### Hemophilia A versus Von Willebrand's Disease (TOP p567-568)
 
@@ -68436,7 +68559,7 @@ Factor level scale from below 1 to 100 percent with severity and dental procedur
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **AIDS (TPD4):** "Acquired immunodeficiency syndrome is the condition diagnosed when there are a group of related symptoms that are caused by severe HIV infection." (TPD4 Reference, p909)
 
 > **AIDS (TOP):** "AIDS can be defined as presence of antibodies to HIV and presence of opportunistic infections." (TOP Reference, p573)
@@ -68462,7 +68585,7 @@ Factor level scale from below 1 to 100 percent with severity and dental procedur
 | **Body fluids** | Blood, semen, breast milk, tears, sweat, urine, vaginal or cervical secretions (as printed). Transmission by **saliva** has not been proved |
 | **Dental** | Michael Glick et al. (1989) found HIV proviral DNA in the **dental pulp** (TPD4 p909). Risk if skin is broken by a needle, blade, pulp tissue or blood contact |
 
-[NOTE] Tears, sweat and urine are not accepted routes of transmission today (extra).
+Tears, sweat and urine are not accepted routes of transmission today (extra).
 
 ### Pathogenesis and How Children Differ
 
@@ -68494,7 +68617,7 @@ Clinical screening with **serologic confirmation**. WHO, as printed: at least a 
 | Prolonged fever for more than one month | Repeated cough for more than one month |
 | Weight loss | Generalized lymphadenopathy; generalized dermatitis; maternal HIV infection |
 
-[NOTE] The usual WHO wording is at least **two** major with two minor signs (extra).
+The usual WHO wording is at least **two** major with two minor signs (extra).
 
 **Typical pediatric findings, Rubenstein 1986** (TOP p575): pulmonary lymphoid hyperplasia, salivary gland enlargement, pyogenic infection such as otitis media, craniofacial features, chronic recurrent diarrhoea, hepatosplenomegaly, chronic pneumonitis, failure to thrive, progressive encephalopathy.
 
@@ -68514,7 +68637,7 @@ Candidiasis (angular cheilitis, hyperplastic); bacterial infection; herpes zoste
 
 Recurrent, persistent, often resistant; forms are pseudomembranous plaques, erythematous patches, **angular cheilitis** (fissures at the commissures) and hyperplastic plaques. Relapse is common (TOP Reference, p576).
 
-| Drug (Table 11.17, TOP p576; read from the page image) | Dose |
+| Drug (Table 11.17, TOP p576) | Dose |
 | :--- | :--- |
 | **Topical** | |
 | Nystatin suspension 100000 units/ml | 1-2 ml to the affected area, three or four times a day (printed "1-2 mol" and "v/ml") |
@@ -68706,7 +68829,7 @@ HIV particle with GP120 binding the CD4 receptor, steps to provirus, and a mouth
 
 ### Definitions
 
-### Formal Verbatim Definitions (TPD4 Reference, p912)
+### Definitions (TPD4 Reference, p912)
 > **Cleft:** "Split or divided; refers to muscle, skin, and bone."
 
 > **Cleft lip:** "Congenital deformity of the upper lip that varies from a notching to a complete division of the lip; any degree of clefting can exist."
@@ -68780,7 +68903,7 @@ At the end of the **5th week** of intrauterine life the maxillary process and me
 5. Muscular and jaw movements; forces from the tongue.
 6. Intrinsic factors: glycosaminoglycans, matrix components, collagen, mesenchymal cells.
 
-### Factors Behind a Cleft (Flowchart on TPD4 Reference, p915; read from the page image)
+### Factors Behind a Cleft (Flowchart on TPD4 Reference, p915)
 
 | Group | Factors |
 | :--- | :--- |
@@ -68912,7 +69035,7 @@ Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw 
 
 About **25 percent** have an associated birth defect, chromosomal abnormality or genetic syndrome; more than **400 syndromes** are reported (TPD4 p913).
 
-### India (TOP Reference, p582, Table 11.18c; read from the page image)
+### India (TOP Reference, p582, Table 11.18c)
 
 | Place | Lip and palate % | Palate % | Lip % |
 | :--- | :--- | :--- | :--- |
@@ -68929,7 +69052,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 | **One sibling, one parent** | 3.2 (as printed) |
 | **Two siblings, one parent** | 15.8 |
 
-[NOTE] "3.2" for a sibling and a parent is lower than for one sibling alone, so it is a probable misprint (extra).
+"3.2" for a sibling and a parent is lower than for one sibling alone, so it is a probable misprint (extra).
 
 ### Etiology
 
@@ -68954,7 +69077,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 | **Maternal** | Alcohol, smoking, hypoxia |
 | **Gene-environment (polygenic)** | Multiple genes with small defects plus environment; most human clefts |
 
-[NOTE] The books differ on Van der Woude syndrome: autosomal **dominant** in TPD4 (p917), recessive in TOP (p583). Dominant is the accepted pattern (extra).
+The books differ on Van der Woude syndrome: autosomal **dominant** in TPD4 (p917), recessive in TOP (p583). Dominant is the accepted pattern (extra).
 
 ### Associated Syndromes
 
@@ -69130,7 +69253,7 @@ Veau leaves out an isolated cleft lip (extra).
 
 **Schuchardt and Pfeiffer** (TPD4 Reference, p916): a chart with right and left boxes for lip, alveolus and hard palate and a triangle for the soft palate; shaded for **total** or **partial** cleft.
 
-### Striped Y *(TPD4 p916; TOP p586; numbers read from the page images)*
+### Striped Y (TPD4 p916; TOP p586)
 Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area shows the cleft; the **incisive foramen** is where the limbs meet.
 
 | Area | Kernahan, 9 areas (TPD4 p916) | Millard, 11 areas (TPD4 p916; TOP p586) |
@@ -69393,8 +69516,9 @@ Cut one rope and the tent leans to the side that is still tied. In a one-sided c
 4. Prenatal ultrasound
 5. Role of the nurse.
 
-### Formal Verbatim Definition
+### Definitions
 
+### Definition
 > **Cleft palate-Craniofacial team (TPD4):** "Group of professionals involved in the care and treatment of patients having cleft lip/palate and other craniofacial malformations; consists of representatives from some of the following specialties: pediatrics, plastic surgery, otolaryngology, audiology, speech-language pathology, pedodontics, psychiatry, orthodontics, prosthodontics, psychology, social service, nursing, radiology, genetics, and oral surgery." (TPD4 Reference, p912)
 
 ### Fundamentals of the Team
@@ -69577,7 +69701,7 @@ Normally the soft palate moves up and closes the nose, so that sucking makes **n
 | **Cleft lip only** | Standard techniques, even breastfeeding; get a tight seal around breast or nipple; refer early to infant-feeding specialists (TPD4 p921) |
 | **Cleft palate, with or without lip** | Special bottle and technique; breast and regular bottle are rarely possible (TPD4 p921) |
 
-[NOTE] TPD4 also says "Breastfeeding should be encouraged" for oral clefts in general (p920), and later that direct breastfeeding is not an option in cleft palate (p921). Expressed breast milk satisfies both.
+TPD4 also says "Breastfeeding should be encouraged" for oral clefts in general (p920), and later that direct breastfeeding is not an option in cleft palate (p921). Expressed breast milk satisfies both.
 
 ### Bottles and Teats
 
@@ -69794,7 +69918,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 
 **Warn the family:** arch expansion can open an **oronasal fistula**, with more hypernasality and nasal regurgitation.
 
-[NOTE] The graft is usually timed at half to **two-thirds** of canine root formation (extra).
+The graft is usually timed at half to **two-thirds** of canine root formation (extra).
 
 ### Speech, Hearing and Abandoned Procedures
 
@@ -69809,7 +69933,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 4. Overdenture.
 5. Obturators in asymptomatic fistulae.
 
-[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588).
+TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588).
 
 ### Millard versus Tennison-Randall Repair (TOP p591)
 
@@ -69932,11 +70056,11 @@ Bind a young tree early and the trunk stays narrow at that point; bind it late a
 | **10-12 years** | Plan future treatment; monitor dentition and growth; prevention | Orthodontic consultation |
 | **12-15 years** | **Orthodontic treatment**; yearly review | Oral and plastic surgeon; speech pathologist, as expansion may open a fistula and the voice changes in boys |
 
-[NOTE] Expansion appliances at 3 to 5 months cannot be fitted before teeth erupt; the line probably belongs to the primary dentition (extra).
+Expansion appliances at 3 to 5 months cannot be fitted before teeth erupt; the line probably belongs to the primary dentition (extra).
 
 ### Surgical, Dental and Speech Branches (TPD4)
 
-(TPD4 Reference, p925-926; tables read from the page image)
+(TPD4 Reference, p925-926)
 
 | Age | Plastic surgery | Orthodontic |
 | :--- | :--- | :--- |
@@ -69959,7 +70083,7 @@ Bind a young tree early and the trunk stays narrow at that point; bind it late a
 | **6-11 years** | Annual evaluation; involution of adenoids; VPI; therapy |
 | **12-21 years** | Every **2-3 years** or as needed |
 
-[NOTE] "Violence prevention intervention" is printed where **VPI, velopharyngeal insufficiency**, is meant (extra).
+"Violence prevention intervention" is printed where **VPI, velopharyngeal insufficiency**, is meant (extra).
 
 ### Psychology and Genetics Branches (TPD4)
 
@@ -70060,8 +70184,8 @@ Life line of the cleft child from prenatal to 21 years: lip repair, palate repai
 
 ### Definition
 
-### Formal Verbatim Definition (TOP Reference, p604)
-> "Prosthodontics for children is the division of art and science of dentistry, which is concerned, with the replacement of missing primary and permanent teeth by fixed or removable substitutes."
+### Definition (TOP Reference, p604)
+> **Prosthodontics for children:** "Prosthodontics for children is the division of art and science of dentistry, which is concerned, with the replacement of missing primary and permanent teeth by fixed or removable substitutes."
 
 ### Causes of Tooth Loss and Need for Replacement
 
@@ -70137,7 +70261,7 @@ TPD4: more challenging because of anatomy, erupting teeth, growth patterns, coop
 5. Surgical correction of cleft lip and palate.
 6. Alveolectomy for sharp bony spicules, taking care of the **permanent tooth bud**.
 
-> **[WARNING]** The jaws are still developing. Bone surgery such as exostosis removal in a young child may damage nerves, arteries, sutures or growth centers. **Alveoplasty** that only trims and rounds sharp margins can be done at any age.
+The jaws are still developing. Bone surgery such as exostosis removal in a young child may damage nerves, arteries, sutures or growth centers. **Alveoplasty** that only trims and rounds sharp margins can be done at any age.
 
 ### Diagnosis and Eight Planning Considerations
 
@@ -70261,7 +70385,7 @@ Tree of prosthodontic options for a child: bonding or veneer first, then fixed, 
 | **Incisal reduction** | 1.5 to 2.0 mm |
 | **Margin** | **Equigingival** |
 
-> **[WARNING]** Avoid subgingival margins in adolescents: accelerated recession, or interference with the normal relocation of the gingiva as the patient matures.
+Avoid subgingival margins in adolescents: accelerated recession, or interference with the normal relocation of the gingiva as the patient matures.
 
 ### Metal Ceramic Crown
 
@@ -70276,7 +70400,7 @@ Tree of prosthodontic options for a child: bonding or veneer first, then fixed, 
 | **Lingual clearance** | 1.0 mm |
 | **Incisal** | 2.0 mm |
 
-> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance (p931). The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** (p931). **Answer:** 1.5 mm facial and 1.0 mm lingual, with a facial shoulder and a lingual chamfer.
+Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance (p931). The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** (p931). **Answer:** 1.5 mm facial and 1.0 mm lingual, with a facial shoulder and a lingual chamfer.
 
 ### Crown on a Single Posterior Tooth
 
@@ -70394,7 +70518,7 @@ All-ceramic preparation with shoulder and depths, metal ceramic preparation with
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Fixed partial denture (TPD4):** "Fixed partial dentures is a tooth-borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." (TPD4 Reference, p934)
 
 > **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots, or dental implant abutment that furnishes primary support for prosthesis" (TPD4 Reference, p934)
@@ -70405,7 +70529,7 @@ All-ceramic preparation with shoulder and depths, metal ceramic preparation with
 
 > **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." (TPD4 Reference, p934)
 
-> **[NOTE]** "Lasted" in the printed GPT definition is probably a misprint for "luted" (extra).
+"Lasted" in the printed GPT definition is probably a misprint for "luted" (extra).
 
 ### Planning in a Growing Child
 
@@ -70546,7 +70670,7 @@ Three unit fixed partial denture with retainers, connectors and pontic, beside a
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." (TPD4 Reference, p935)
 
 > **Removable partial denture (Boucher 1982):** "Removable partial denture is a partial denture that can be readily placed in the mouth and removed by the wearer." (TOP Reference, p609)
@@ -70574,7 +70698,7 @@ Three unit fixed partial denture with retainers, connectors and pontic, beside a
 * Esthetics is the primary concern and few anterior teeth are missing.
 * Disabled patients who cannot maintain an RPD.
 
-> **[NOTE]** TOP prints "The dentures are indicated only after the child is of 8years" (p609), yet its Class 8 is a complete primary denture (p609) and it describes complete dentures at 2 to 3 years (p608). Quote the line, then mention this.
+TOP prints "The dentures are indicated only after the child is of 8years" (p609), yet its Class 8 is a complete primary denture (p609) and it describes complete dentures at 2 to 3 years (p608). Quote the line, then mention this.
 
 ### Classifications
 
@@ -70721,8 +70845,8 @@ The denture keeps the seat of the missing tooth until its owner, the permanent t
 
 ### Definition
 
-### Formal Verbatim Definition (TOP Reference, p606)
-> "Complete denture has been defined as a dental prosthesis that replaces all of natural dentition and associated structures of the maxilla and mandible. (Boucher 1982)"
+### Definition (TOP Reference, p606)
+> **Complete denture:** "Complete denture has been defined as a dental prosthesis that replaces all of natural dentition and associated structures of the maxilla and mandible. (Boucher 1982)"
 
 ### Indications (TOP Reference, p608)
 * **Induced anodontia:** teeth extracted after rampant caries.
@@ -70787,7 +70911,7 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
 * **Relieve** the base over erupting teeth after checking radiographs, then **reline**.
 * **Replace** periodically to avoid restricting skeletal growth.
 
-> **[NOTE]** *TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years.
+*TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years.
 
 ### Follow-up of Children's Dentures: TOP versus TPD4
 
@@ -70869,8 +70993,8 @@ The empty tray taken home is a practice match. When the real game comes, the chi
 
 ### Definition
 
-### Formal Verbatim Definition (TPD4 Reference, p937)
-> The term "ectodermal dysplasias" "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
+### Definition (TPD4 Reference, p937)
+> **Ectodermal dysplasias:** "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
 
 It is the most important and commonly encountered condition that causes anodontia and calls for complete dentures in pedodontics.
 
@@ -70886,7 +71010,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 **Triad:** (1) hypotrichosis (skin, hair and nail anomalies); (2) hypodontia or anodontia; (3) hypohidrosis (partial or total absence of exocrine sweat glands).
 
-> **[NOTE]** "Lingual dystrophy" is probably a misprint for **ungual** (nail) dystrophy (extra).
+"Lingual dystrophy" is probably a misprint for **ungual** (nail) dystrophy (extra).
 
 ### Etiology and Genetics
 
@@ -70897,7 +71021,7 @@ It is the most important and commonly encountered condition that causes anodonti
 * **Product:** predicted transmembrane protein of **135 amino acids**, in keratinocytes, hair follicles and sweat glands.
 * **Mutations:** histidine/tyrosine change at position **54**; **A1270G**, giving Tyr343Cys, in a patient with the anhidrotic form.
 
-> **[WARNING]** The same page calls the syndrome "a recessive **autosomal** disorder" and puts its gene on the **X chromosome**. These cannot both hold. X-linked recessive is the accepted pattern for the common type (extra). Say what the book prints, then the correction.
+The same page calls the syndrome "a recessive **autosomal** disorder" and puts its gene on the **X chromosome**. These cannot both hold. X-linked recessive is the accepted pattern for the common type (extra). Say what the book prints, then the correction.
 
 ### Clinical Signs and Manifestations
 
@@ -71040,7 +71164,7 @@ Face of a child with hypohidrotic ectodermal dysplasia with labels, peg-shaped i
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Overdenture (TPD4):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth, and/or implants." (TPD4 Reference, p938)
 
 > **Overdenture (Boucher, 1982):** "Over denture is a complete or partial removable denture supported by retained roots to provide support, stability, tactile and proprioceptive sensation to reduce ridge resorption." (TOP Reference, p610)
@@ -71186,7 +71310,7 @@ Take out every peg and the ground sinks and the tent slides. Leave two pegs and 
 
 ### Definitions
 
-### Formal Verbatim Definitions
+### Definitions
 > **Obturator (Chalian 1971):** "An obturator is a disk or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." (TPD4 Reference, p939)
 
 > **Obturator (Boucher 1982):** "Obturator is prosthesis used to close a congenital or acquired opening in the palate." (TOP Reference, p616)
@@ -71352,8 +71476,8 @@ Sagittal section showing a dental obturator over a hard palate defect and a spee
 
 ### Definition
 
-### Formal Verbatim Definition (TPD4 Reference, p940)
-> "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
+### Definition (TPD4 Reference, p940)
+> **Maxillofacial prosthetics:** "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
 
 **Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown (TPD4 p940).
 
@@ -71751,7 +71875,7 @@ Basal view of unilateral and bilateral cleft noses, and the falling maternal est
 
 ### Activation
 
-(TPD4 Reference, p1066-1067; Fig 86.8 read from the page image)
+(TPD4 Reference, p1066-1067; Fig 86.8)
 
 * **Weekly** visits (interval may vary).
 * **Principle:** "Negative sculpturing and Passive molding".
@@ -71887,7 +72011,7 @@ Molding plate with 6-8 mm airway hole 5 mm from the posterior border and a 45 de
 3. **Nasal bridge:** a horizontal band of denture material joining the left and right lower lobes across the base of the columella. It sits at the **nasolabial junction** and defines the nasolabial angle while the tip is lifted.
 4. **Prolabium tape:** adhered to the prolabium, stretched **downward** to the retention arm with elastics, as a counter stretch to the stents.
 5. **Horizontal lip tape** goes on **after** the prolabium tape.
-6. **Plate adjustment** *(Fig 86.9E, read from the page image)*: soft material is added on the inner side and acrylic removed on the outer side of both posterior segments.
+6. **Plate adjustment** *(Fig 86.9E)*: soft material is added on the inner side and acrylic removed on the outer side of both posterior segments.
 
 ### Three Force Vectors
 
@@ -72046,13 +72170,15 @@ Side view of nose with molding plate, retention button and swan neck bilobed ste
 
 > **Developmental anomalies:** "Malformations or defects resulting from disturbance of growth and development are known as developmental anomalies." (TPD4 p945)
 
-| Type | Definition (TPD4 p945) |
-| :--- | :--- |
-| **Congenital** | "The defects, which are present at or before birth during the intrauterine life." |
-| **Hereditary** | "When certain defects are inherited by the offspring from either of the parent, it is called hereditary developmental anomalies." Always transmitted by genes |
-| **Acquired** | "Developed during intrauterine life due to some pathological environmental conditions." Not transmitted through genes |
-| **Hamartomatous** | "A hamartoma can be defined as an excessive, focal overgrowth of mature, normal cells and tissues, which are native to that particular anatomic location." |
-| **Idiopathic** | "Developmental anomalies of unknown cause." |
+> **Congenital anomalies:** "The defects, which are present at or before birth during the intrauterine life." (TPD4 p945)
+>
+> **Hereditary anomalies:** "When certain defects are inherited by the offspring from either of the parent, it is called hereditary developmental anomalies." Always transmitted by genes. (TPD4 p945)
+>
+> **Acquired anomalies:** "Developed during intrauterine life due to some pathological environmental conditions." Not transmitted through genes. (TPD4 p945)
+>
+> **Hamartomatous anomalies:** "A hamartoma can be defined as an excessive, focal overgrowth of mature, normal cells and tissues, which are native to that particular anatomic location." (TPD4 p945)
+>
+> **Idiopathic anomalies:** "Developmental anomalies of unknown cause." (TPD4 p945)
 
 ### Classification of Dental Anomalies
 
@@ -72070,7 +72196,7 @@ The structure tables add **dentin dysplasia** (p954).
 
 ### Anomalies of Number: Missing Teeth
 
-(TPD4 table, p946; read from the page image)
+(TPD4 table, p946)
 
 | Point | Anodontia | Hypodontia | Oligodontia |
 | :--- | :--- | :--- | :--- |
@@ -72418,7 +72544,7 @@ Fusion is two books bound into one. Gemination is one book that began to split. 
 
 ### Classification of Dentin Disorders
 
-(TPD4 p954; read from the page image)
+(TPD4 p954)
 
 | Shields | Clinical presentation | Witkop |
 | :--- | :--- | :--- |
@@ -72568,13 +72694,13 @@ Four molars in section: normal, dentinogenesis imperfecta, dentin dysplasia and 
 
 > **Amelogenesis imperfecta (AI):** "Complicated group of conditions that demonstrate developmental alterations in structure of enamel in absence of systemic disease" (TPD4 p956)
 
-> **TOP p109:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
+> **Amelogenesis imperfecta (AI) (TOP p109):** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
 
 **Etiology:** autosomal dominant or recessive depending on the subtype (TPD4 p956); X-linked in others (TPD4 p957).
 
 ### Classification (15 Subtypes)
 
-(TPD4 p957; read from the page image)
+(TPD4 p957)
 
 | Type | Pattern | Specific feature | Inheritance |
 | :--- | :--- | :--- | :--- |
@@ -72749,7 +72875,7 @@ Three steps of enamel formation with the failing step and crown appearance of ea
 
 > **Syndrome:** "A syndrome is a group of signs and symptoms that occur together and characterize a particular abnormality or condition." (TPD4 p959)
 
-> **TOP p598:** "A syndrome is a group of signs and symptoms that occur together and characterize a disease."
+> **Syndrome (TOP p598):** "A syndrome is a group of signs and symptoms that occur together and characterize a disease."
 
 The manifestations may be related by common developmental or metabolic conditions (TOP p598).
 
@@ -73497,7 +73623,7 @@ Airway in a normal infant and in Pierre Robin syndrome, and lower lip pits of Va
 
 ### Blood and Skin
 
-*(TOP Table 11.21; read from the page images)*
+*(TOP Table 11.21)*
 
 | Syndrome | Etiology | Craniofacial features | Other features |
 | :--- | :--- | :--- | :--- |
@@ -74191,7 +74317,7 @@ A mucocele is a damaged small pipe in the lip, a ranula a leaking larger one und
 
 ### Decision Tree: Surface Lesions
 
-*(TPD4 p971, revised 3/08; read from the page image)*
+*(TPD4 p971, revised 3/08)*
 
 **White**
 
@@ -74539,7 +74665,7 @@ Each infection has a favorite address: herpes on the gingiva, herpangina at the 
 
 > **Forensic medicine (Rao 2000):** "is defined as the branch of medicine wherein the knowledge of medicine is applied to the knowledge of law in order to derive justice." (TOP p708)
 
-> **The expert:** "is a specialist who places his particular professional expertise at the disposal of those requesting his assistance, but leaves the legal conclusions that may be drawn from his results to the coroner judge." (TOP p708)
+> **Expert:** "is a specialist who places his particular professional expertise at the disposal of those requesting his assistance, but leaves the legal conclusions that may be drawn from his results to the coroner judge." (TOP p708)
 
 ### Historical Perspective
 
@@ -75085,7 +75211,7 @@ Color bar of the healing bruise with days, plus sketches of grab, slap, strap, l
 
 > **Child sexual abuse (National Center on Child Abuse and Neglect):** "contacts or interactions between a child and an adult when the child is being used for the sexual stimulation of the perpetrator or another person." (TPD4 p986, p989)
 
-> **Also:** "any sexual activity with a child under age 18 by an adult." (TPD4 p989)
+> **Child sexual abuse:** "any sexual activity with a child under age 18 by an adult." (TPD4 p989)
 
 US federal statutes include child pornography, rape, molestation, incest and child prostitution (TPD4 p989).
 
@@ -77469,7 +77595,7 @@ An ordinary vaccine sends the cooked dish. A DNA vaccine sends the recipe, and t
 
 ### Definition and History
 
-> **LASER** "is an acronym for Light Amplification by Stimulated Emission of Radiation." (TPD4 p1003)
+> **LASER:** "is an acronym for Light Amplification by Stimulated Emission of Radiation." (TPD4 p1003)
 
 | Who | When | Contribution |
 | :--- | :--- | :--- |
@@ -77819,7 +77945,7 @@ Black seats get hot (absorption), windows let light through (transmission), a di
 | KTP **532 nm** | Er:YAG **2,940 nm** |
 | Red nonsurgical **635 nm** | CO2 **10,600 nm** |
 
-**[NOTE]** The p1009 list puts Nd:YAG under visible light, but p1010 of the same chapter places its 1,064 nm in the near-infrared **invisible** part. Write invisible. Likewise the red nonsurgical 635 nm beam does not fit "less than about 450 nm" for soft lasers; the book gives both.
+The p1009 list puts Nd:YAG under visible light, but p1010 of the same chapter places its 1,064 nm in the near-infrared **invisible** part. Write invisible. Likewise the red nonsurgical 635 nm beam does not fit "less than about 450 nm" for soft lasers; the book gives both.
 
 ### Lasers and Their Properties (Table)
 
@@ -78041,7 +78167,7 @@ Wavelength scale from 488 nm to 10,600 nm with each dental laser and its absorbi
 
 ### Applicability of Laser Devices (Table)
 
-(TPD4 p1018, read from the page image)
+(TPD4 p1018)
 
 | Device | Used for |
 | :--- | :--- |
@@ -78078,7 +78204,7 @@ Explored since the **1960s**. Lasers raise resistance by **reducing the rate of 
 | **Stern and Sognnaes, 1972** | Super-pulsed **CO2** laser at **10-15 J/cm2**: lased enamel much more resistant than unlased control |
 | **Tagomori and Morioka, 1989** | Pulsed Nd:YAG with APF: **APF after irradiation** gave a remarkable increase in acid resistance and greater fluoride uptake than APF before |
 
-**How laser makes enamel less soluble** (flowchart, p1013, read from the page image)
+**How laser makes enamel less soluble** (flowchart, p1013)
 
 1. Carbonate is lost from the carbonated apatite mineral during specific laser irradiation.
 2. Pulsed CO2 laser irradiation interacts with the **phosphate groups** of the mineral.
@@ -78095,7 +78221,7 @@ Explored since the **1960s**. Lasers raise resistance by **reducing the rate of 
 * **TO Myers and WO Myers, 1985** (about 30 extracted teeth with incipient pit and fissure lesions): Nd:YAG, pulse **30 ps**, removed organic and inorganic debris without pulpal or enamel injury.
 * **Er:YAG** is the best for caries and hard tissue removal (p1021).
 
-**[NOTE]** The Myers study prints a wavelength of "1600 A". That does not fit Nd:YAG, which the previous chapter gives as 1,064 nm (p1010); treat it as a misprint.
+The Myers study prints a wavelength of "1600 A". That does not fit Nd:YAG, which the previous chapter gives as 1,064 nm (p1010); treat it as a misprint.
 
 ### Curing, Bleaching and Desensitization
 
@@ -78365,7 +78491,7 @@ Child's mouth with frenum, erupting molar, unerupted canine, ulcer, hyperplastic
 | **Ebihara, 1989** (printed "Ehihara"), Nd:YAG on amputated pulps | Better healing in the 1st week; dentinal bridge facilitated in the **4th and 12th** weeks |
 | **Jeng-fen Liu et al, 1999** (printed "Jeng-Icn"), primary teeth | All clinically successful; **one** tooth had internal resorption at **6 months** |
 
-**[NOTE]** Pages 1016-1017 print "5.25% sodium **chloride**" as the irrigant. The chemistry and the direct capping steps on p1016 point to sodium **hypochlorite**. The two author spellings are corrected from general knowledge (extra).
+Pages 1016-1017 print "5.25% sodium **chloride**" as the irrigant. The chemistry and the direct capping steps on p1016 point to sodium **hypochlorite**. The two author spellings are corrected from general knowledge (extra).
 
 ### Pulpectomy and Canal Disinfection
 
@@ -78510,7 +78636,7 @@ The page prints "CO" for CO2 in several of these lines.
 **General disadvantages** (TPD4 p1019)
 
 * Direct or reflected beam can injure patient or operator: **retinal burn**
-* "General anesthesia is usually required for patient undergoing laser treatment in the mouth." The cases on p1014-1015 were done under local or no anesthesia, so both statements are kept
+* "General anesthesia is usually required for patient undergoing laser treatment in the mouth." (TPD4 p1019) The cases on p1014-1015 were done under local or no anesthesia, so both statements are kept
 * Combustion hazards
 * Loss of tactile feedback
 * Removing soft tissue over bone can damage the bone
@@ -78543,7 +78669,7 @@ The page prints "CO" for CO2 in several of these lines.
 
 **By type** (p1019): ocular hazard, tissue damage, respiratory hazard, fire and explosion, electrical shock.
 
-**The hazard figure** (Fig. 79.5, p1019, read from the page image)
+**The hazard figure** (Fig. 79.5, p1019)
 
 | Hazard | Source and effect |
 | :--- | :--- |
@@ -78681,7 +78807,7 @@ Eye with corneal and retinal absorption, and a panel of five hazards with their 
 
 > **Nanotechnology** (US government): "Nanotechnology is research and technology development at the atomic, molecular or macromolecular level in the length scale of approximately 1-100 nm range, to provide a fundamental understanding of phenomena and materials at the nanoscale and to create and use structures, devices and systems that have novel properties and functions because of their small and/or intermediate size". (TPD4 p1025)
 
-> **Nanodentistry:** the introduction of nanotechnology into dentistry, which followed from the nano-dimensioned hydroxyapatite crystallites and collagen fibrils of dentoalveolar structures *(TPD4 p1026, reworded)*.
+> **Nanodentistry:** "The existence of nano-dimensioned hydroxyapatite crystallites and collagen fibrils in the dentoalveolar structures led the introduction of nanotechnology into dentistry which today we term it as nanodentistry." (TPD4 p1026)
 
 | Name | Year | Contribution (TPD4 p1025) |
 | :--- | :--- | :--- |
@@ -78693,7 +78819,7 @@ Eye with corneal and retinal absorption, and a panel of five hazards with their 
 
 As size falls, the quantum mechanical properties change and the material behaves very differently from its bulk form (TPD4 p1025).
 
-| Property | Change (Fig. 80.1, p1026, read from the page image) |
+| Property | Change (Fig. 80.1, p1026) |
 | :--- | :--- |
 | **Biological** | Increased cellular uptake; enhanced permeability and retention (EPR) effect; targeted delivery; theragnostic potential |
 | **Rheological** | Improved flow; altered fluid resistance; enhanced solubility |
@@ -79241,7 +79367,7 @@ An implant has no eruption potential. In a child it can cause discrepancy of the
 
 ### Table 81.1: Early Placement by Location and Growth
 
-*(Op Heij et al; TPD4 p1032, read from the page image)*
+*(Op Heij et al; TPD4 p1032)*
 
 | | Transverse | Sagittal | Vertical | Recommendation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -79272,7 +79398,7 @@ An implant has no eruption potential. In a child it can cause discrepancy of the
 | **Mandibular anterior** | Fewer growth variables; **symphyseal suture closes in the first 2 years** | **Best site before skeletal maturation.** From **5 years** with good results (Cronin et al; Smith et al) |
 | **Mandibular posterior** | Growth continues longer; implant may shift lingually *(Table 81.1)* | Lack of reports |
 
-**[NOTE]** The age for boys is given as **17 years** by quadrant and **18 years** in the general advice (p1032-1033). Quote 15 and 18 as the rule, and 17 for the maxillary quadrants.
+The age for boys is given as **17 years** by quadrant and **18 years** in the general advice (p1032-1033). Quote 15 and 18 as the rule, and 17 for the maxillary quadrants.
 
 ### Suggestions for Unaffected Patients
 
@@ -79460,7 +79586,7 @@ Both arches with zones colored by suitability for implants in a growing child, a
 | **Pictogram** | Popular method for the common man |
 | **Spot map, map diagram** | Geographic distribution |
 
-**[NOTE]** The text says the class interval of a histogram is on the vertical axis (p1080). Its own figures (87.5, 87.6) put classes along the horizontal axis and frequency on the vertical, which is the usual way (extra).
+The text says the class interval of a histogram is on the vertical axis (p1080). Its own figures (87.5, 87.6) put classes along the horizontal axis and frequency on the vertical, which is the usual way (extra).
 
 ### Bar Chart versus Histogram (TPD4 p1080)
 
@@ -79561,7 +79687,9 @@ Nominal is sorting by color, ordinal by how dirty, and ratio is putting it on a 
 
 > **Population:** "Group of all individuals who are the focus of investigation." (TPD4 p1077)
 
-> **Sampling units:** "Individuals who form the focus of study." **Sampling frame:** "List of sampling units." (TPD4 p1077)
+> **Sampling units:** "Individuals who form the focus of study." (TPD4 p1077)
+
+> **Sampling frame:** "List of sampling units." (TPD4 p1077)
 
 > **Element:** "is the unit of observation or unit about which information is collected and which is the subject of analysis." (TPD4 p1076)
 
@@ -79762,7 +79890,7 @@ One spoon tells you about the pot, if it was stirred. If the soup is in layers, 
 
 ### Measures of Central Tendency
 
-> **Average** "gives an idea about the location of the data whereas dispersion explains the variation within the data." (TOP p704)
+> **Average:** "gives an idea about the location of the data whereas dispersion explains the variation within the data." (TOP p704)
 
 | Measure | Definition | Merits | Demerits (TOP p705) |
 | :--- | :--- | :--- | :--- |
@@ -79785,7 +79913,7 @@ One spoon tells you about the pot, if it was stirred. If the soup is in layers, 
 
 * Mean = 50/10 = **5**; median = **5**; mode = **5**; range = **2-8**.
 
-**[NOTE]** TOP's first listing of these ages prints eleven values (an extra 7); its ordered list and table have the correct ten.
+TOP's first listing of these ages prints eleven values (an extra 7); its ordered list and table have the correct ten.
 
 ### Measures of Variability
 
@@ -79799,9 +79927,9 @@ One spoon tells you about the pot, if it was stirred. If the soup is in layers, 
 
 **Mean deviation** = sum of (X - mean) / N (TPD4 p1083). The sign must be ignored, otherwise the sum is zero (extra; TOP's table shows this sum as 0).
 
-> **Coefficient of variation** = SD x 100 / mean (TPD4 p1083)
+$$Coefficient of variation (CV) = SD × 100 / mean$$
 
-CV compares variability of **one character in two groups** with different magnitude, or **two characters in one group**, as a percentage. **Higher CV, greater variability.**
+CV (TPD4 p1083) compares variability of **one character in two groups** with different magnitude, or **two characters in one group**, as a percentage. **Higher CV, greater variability.**
 
 ### Calculating Standard Deviation
 
@@ -79847,7 +79975,7 @@ SD = square root of (28/10) = **1.67**.
 | 2.0-2.1 | 1 | 2.05 | 2.05 | 1.0 | 1.00 |
 | **Total** | **25** | | **26.25** | | **3.04** |
 
-**[WARNING]** The book prints 0.3 for the 1.6-1.7 row, totals 2.98, writes 2.90 in the formula and gives "SD = 0.124". That number is the **variance**: the square root was not taken. Recalculated: 3.04/24 = 0.127, SD = **0.36** (extra). Show the square root in the exam.
+The book prints 0.3 for the 1.6-1.7 row, totals 2.98, writes 2.90 in the formula and gives "SD = 0.124". That number is the **variance**: the square root was not taken. Recalculated: 3.04/24 = 0.127, SD = **0.36** (extra). Show the square root in the exam.
 
 ### Normal Distribution
 
@@ -79959,7 +80087,7 @@ Both buses are on average on time. One is always within a minute, the other swin
     * due to **chance or biological variation**: statistically **not significant**; or
     * due to **external factors**: statistically **significant** (p1084).
 
-> "The statistical procedures used for these comparisons are called tests of significance." (TOP p706)
+> **Tests of significance:** "The statistical procedures used for these comparisons are called tests of significance." (TOP p706)
 
 ### Classification
 
@@ -79978,7 +80106,9 @@ Parametric tests are usually used to test a **difference** (TPD4 p1084).
 
 (TPD4 p1084) Nonparametric, unlike the Z and t tests. Developed by **Karl Pearson**.
 
-> **Chi-square = sum of (O - E)^2 / E**, where O = observed value and E = expected value.
+$$Chi-square = sum of (O - E)² / E$$
+
+where **O** = observed value and **E** = expected value.
 
 | Application | Use |
 | :--- | :--- |
@@ -79998,7 +80128,7 @@ Parametric tests are usually used to test a **difference** (TPD4 p1084).
 | **Two-way** | Two factors |
 | **Multiway** | Three or more |
 
-> **F = mean square between samples / mean square within samples** (variance ratio)
+$$F (variance ratio) = mean square between samples / mean square within samples$$
 
 * **Between samples:** sample means of all groups against the population mean.
 * **Within samples:** the text describes it as the difference between the means of different samples (p1084). The usual meaning is the variation **inside** each sample (extra).
@@ -80151,7 +80281,7 @@ This ensures **validity** and prevents **bias** (TPD4 p1087):
 
 ### Hypothesis and Mill's Canons
 
-> **Hypotheses** "are the carefully constructed statements generated from the inferences, and they use the argument of induction." (TPD4 p1087)
+> **Hypotheses:** "are the carefully constructed statements generated from the inferences, and they use the argument of induction." (TPD4 p1087)
 
 **Mill's canons of inductive reasoning** relate association and causation:
 
@@ -80336,7 +80466,7 @@ The 4th edition moved sampling to the biostatistics chapter. These lines are fro
 
 **Reference population:** healthy or sick people, clients of a clinic, acceptors of a program, people with a set of problems or exposed to a stimulus.
 
-> "The total of the elements of the population under the survey is called 'sampling frame'." (TPD p991)
+> **Sampling frame:** "The total of the elements of the population under the survey is called 'sampling frame'." (TPD p991)
 
 | Requisite | Meaning (TPD p991) |
 | :--- | :--- |
@@ -80462,7 +80592,7 @@ The problem is why you need a house, the literature is looking at the neighbors'
 * **Descriptive:** correlational studies, cross-sectional surveys.
 * **Analytical:** observational (case-control, cohort) and intervention trials.
 
-**[NOTE]** TPD4 lists cross-sectional studies under both descriptive (p1088) and analytical (p1090), and treats experimental studies as a separate group.
+TPD4 lists cross-sectional studies under both descriptive (p1088) and analytical (p1090), and treats experimental studies as a separate group.
 
 ### Descriptive Studies
 
@@ -80522,7 +80652,7 @@ The problem is why you need a house, the literature is looking at the neighbors'
 * The investigator was not present at exposure, but **reconstructs** exposed and unexposed populations from **records** and then follows their morbidity or mortality (TPD4 p1090).
 * **Disadvantages:** relevant variables may be missing from the records; hard to know the population was free of disease at the start; attrition from lost or incomplete records; needs ingenuity to find suitable populations.
 
-**[NOTE]** The text says it is "also called trohoc study" (p1090). "Trohoc" is cohort spelled backwards and usually means the **case-control** study (extra).
+The text says it is "also called trohoc study" (p1090). "Trohoc" is cohort spelled backwards and usually means the **case-control** study (extra).
 
 ### Analytical Cross-Sectional and Ecological Studies
 
@@ -80631,7 +80761,7 @@ Case-control walks through the ashes asking what was there before. Cohort watche
 
 ### Experimental Studies
 
-> "An experiment or trial is an investigation in which the researcher studies the effects of exposure to a defined factor" (TPD4 p1091)
+> **Experiment or trial:** "An experiment or trial is an investigation in which the researcher studies the effects of exposure to a defined factor" (TPD4 p1091)
 
 * The final or definitive step in research: it confirms or rejects ideas and hypotheses (p1090).
 * Needs a **random sample** of sufficient size (p1091).
@@ -80801,15 +80931,15 @@ Staircase of phases I to IV with subjects, purpose and setting.
 
 (TPD4 p1094)
 
-> **Russell AL:** "An index is a graduated, numerical scale having upper and lower limits, with scores on the scale corresponding to specific criteria, which is designed to permit and facilitate comparison with other population classified by the same criteria and methods"
+> **Index (Russell AL):** "An index is a graduated, numerical scale having upper and lower limits, with scores on the scale corresponding to specific criteria, which is designed to permit and facilitate comparison with other population classified by the same criteria and methods"
 
-> **Irving Glickman:** "Epidemiological indices are attempts to quantitative clinical conditions on a graduated scale, thereby facilitating comparison among populations examined by the same criteria and methods"
+> **Epidemiological indices (Irving Glickman):** "Epidemiological indices are attempts to quantitative clinical conditions on a graduated scale, thereby facilitating comparison among populations examined by the same criteria and methods"
 
-> **Esther M Wilkins:** "An index is an expression of clinical observations in numeric values. It is used to describe the status of the individual or group with respect to a condition being measured."
+> **Index (Esther M Wilkins):** "An index is an expression of clinical observations in numeric values. It is used to describe the status of the individual or group with respect to a condition being measured."
 
 Wilkins adds that a numeric scale and a standard method give a score **more consistent and less subjective** than a word description.
 
-> **George P Barnes:** "Oral indices are essentially sets of values, usually numerical with maximum and minimum limits, used to describe variables or specific conditions on a graduated scale, which use the same criteria and method to compare a specific variable in individuals, samples or populations with that same variable as is found in other individuals, samples or population"
+> **Oral indices (George P Barnes):** "Oral indices are essentially sets of values, usually numerical with maximum and minimum limits, used to describe variables or specific conditions on a graduated scale, which use the same criteria and method to compare a specific variable in individuals, samples or populations with that same variable as is found in other individuals, samples or population"
 
 (The book spells Russell as "Russel".)
 
@@ -80856,7 +80986,7 @@ Wilkins adds that a numeric scale and a standard method give a score **more cons
 
 ### Indices for Dental Fluorosis
 
-> **Dental fluorosis** "is a hypoplasia or hypomineralization of tooth enamel or dentin produced by the chronic ingestion of excessive amounts of fluoride during the period when teeth are developing." (TPD4 p1098)
+> **Dental fluorosis:** "is a hypoplasia or hypomineralization of tooth enamel or dentin produced by the chronic ingestion of excessive amounts of fluoride during the period when teeth are developing." (TPD4 p1098)
 
 It ranges from barely visible whitish striations to **confluent pitting** and dark brown to black staining.
 
@@ -80977,7 +81107,7 @@ Classification tree of indices with an example on each branch.
 | **2** | More than 1/3, not more than 2/3 | Supragingival 1/3 to 2/3, and/or flecks of subgingival calculus |
 | **3** | More than 2/3 | Supragingival more than 2/3, and/or continuous heavy band of subgingival calculus |
 
-**[NOTE]** The calculus table prints **4** for the last grade (p1096). Its own picture and the maximum of 36 points (12 surfaces x 3) show it should be **3** (extra).
+The calculus table prints **4** for the last grade (p1096). Its own picture and the maximum of 36 points (12 surfaces x 3) show it should be **3** (extra).
 
 **Calculation:** index = (total buccal + total lingual points) / segments present. Each index **0 to 6**; **OHI 0 to 12**. Higher is poorer.
 
@@ -81569,7 +81699,7 @@ Teeth labelled D, M, F and sound, with the four PUFA signs.
 | Total protein (g/dl) | 4.6-7.4 | 6.1-6.7 | 6-8 | - |
 | Albumin (g/dl) | 3.6-5.4 | 4.4-5.3 | 3.5-4.7 | - |
 
-**[NOTE]** Units as printed look wrong in three rows. RBC is "x 10 /cu mm" with the power lost. Serum iron and iron binding capacity are printed in mg/dl; the values fit **micrograms/dl**. Calcium is printed in mEq/L; the values fit **mg/dl** (extra).
+Units as printed look wrong in three rows. RBC is "x 10 /cu mm" with the power lost. Serum iron and iron binding capacity are printed in mg/dl; the values fit **micrograms/dl**. Calcium is printed in mEq/L; the values fit **mg/dl** (extra).
 
 ### Major Exanthemas in Children
 
@@ -81901,7 +82031,7 @@ Learning to care for it, oiling it, fixing a small squeak at once, replacing a b
 | **Factors of impact** | Hallet 1954 | Energy, resilience, shape, direction | Energy = mass x velocity |
 | **Classification** | Ellis and Davey; Andreasen 1981 | 9 classes; 4 groups (WHO-based) | WHO 873.60-873.69 |
 | **Newer classifications** | Fried and Erickson 1995; Spinas 2002 (TPD4 p810) | Primary teeth I to VI; crown lesions A to D | b1, c1, d1 = pulp exposed; C = at least a third of the crown |
-| **Complicated crown fracture** | TPD4 p814; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
+| **Complicated crown fracture** | TPD4 p814; TOP p527 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
 | **Root fracture** | TPD4 p816-817; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD4) / 4 weeks (IADT) |
 | **Luxations** | TPD4 p818-821 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
 | **Avulsion** | DCNA 1995 (TPD4 p824) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |
