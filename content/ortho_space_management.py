@@ -46,14 +46,17 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition | Source |
-| :--- | :--- | :--- |
-| **Preventive orthodontics (Graber, 1966)** | "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." | TPD4 Reference, p446; TOP Reference, p388 |
-| **Preventive orthodontics (Profitt and Ackerman, 1980)** | "prevention of potential interference with occlusal development." | TOP p388 |
-| **Preventive orthodontics (TOP's own)** | "a comprehensive monitoring of the developing dentition in a child and applying suitable measures to guide it to normal occlusion." | TOP p388 |
-| **Interceptive orthodontics (American Association of Orthodontists, 1969)** | "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." | TPD4 p446; TOP p388 |
-| **Interceptive orthodontics (Profitt and Ackerman, 1980)** | "the elimination of existing interferences with the key factors involved in development of dentition." | TOP p388 |
-| **Interceptive orthodontics (TOP's own)** | "an early intervention in the developing dentition to minimize the developing malocclusion or eliminate the potential factors interfering with normal occlusion." | TOP p388 |"""
+                "content": """> **Preventive orthodontics (Graber, 1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time." *(TPD4 p446; TOP p388)*
+>
+> **Preventive orthodontics (Profitt and Ackerman, 1980):** "prevention of potential interference with occlusal development." *(TOP p388)*
+>
+> **Preventive orthodontics (TOP's own):** "a comprehensive monitoring of the developing dentition in a child and applying suitable measures to guide it to normal occlusion." *(TOP p388)*
+>
+> **Interceptive orthodontics (American Association of Orthodontists, 1969):** "that phase of science and art of orthodontics employed to recognize and eliminate the potential irregularities and malpositions in the developing dentofacial complex." *(TPD4 p446; TOP p388)*
+>
+> **Interceptive orthodontics (Profitt and Ackerman, 1980):** "the elimination of existing interferences with the key factors involved in development of dentition." *(TOP p388)*
+>
+> **Interceptive orthodontics (TOP's own):** "an early intervention in the developing dentition to minimize the developing malocclusion or eliminate the potential factors interfering with normal occlusion." *(TOP p388)*"""
             },
             {
                 "title": "3. Prevention versus Interception",
@@ -171,7 +174,7 @@ CHAPTERS = [
 * **Path of least resistance:** created when support is lost by extraction or a missing tooth.
 * **Position of the center of rotation of the mandible (Smyd):** the more the axis of mandibular rotation is lowered in respect to the occlusal plane, the less horizontal thrust is transmitted to teeth in occlusion.
 
-**Balance of forces (TOP Fig. 9.9, p394, read from page image)**
+**Balance of forces (TOP Fig. 9.9, p394)**
 
 | Site | Outer force | Tongue force |
 | :--- | :--- | :--- |
@@ -240,7 +243,7 @@ CHAPTERS = [
 | **Second year** | 1.8 mm | 4.5 mm | 2.7 mm | 3.1 mm |
 | **Third year** | 3.2 mm | 8.0 mm | 3.3 mm | 4.5 mm |
 
-**Unilateral space loss due to premature extraction, mm** *(TOP Table 4c, p391, read from page image)*
+**Unilateral space loss due to premature extraction, mm** *(TOP Table 4c, p391)*
 
 | Study | Max D | Max E | Max D+E | Mand D | Mand E | Mand D+E |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -488,7 +491,7 @@ Arch length, from the distal surface of one second primary molar around to the o
             },
             {
                 "title": "7. Space Discrepancy Analysis",
-                "content": """*(TOP Reference, p395, chart read from page image)*
+                "content": """*(TOP Reference, p395)*
 
 Compare **space required** with **space available**, by radiographs, study models or both. Do **at least two** of the following.
 
@@ -603,15 +606,19 @@ Compare **space required** with **space available**, by radiographs, study model
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition | Source |
-| :--- | :--- | :--- |
-| **Space maintenance (JC Brauer, 1941)** | "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." | TPD4 Reference, p447 |
-| **Space maintenance (TOP)** | "the provision of an appliance (active or passive) which is concerned only with the control of space loss without taking into consideration, measures to supervise the development of dentition." | TOP Reference, p396 |
-| **Space control (Gainsforth, 1955)** | "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." | TPD4 p447 |
-| **Space supervision (Moyers)** | "when the judgment of the dentist determines that the individual patient's occlusion will have a better chance of obtaining optimum development through supervised intervention of the transitional dentition than without clinician directed supervision." | TPD4 p447 |
-| **Space management (control)** | "includes measures that diagnose and prevent/intercept situations, so as to guide the development of dentition and occlusion." | TOP p396 |
-| **Space maintainer (Boucher)** | "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." | TPD4 p447 |
-| **Space maintainers (TOP)** | "appliances used to maintain space or regain minor amounts of space lost, so as to guide the unerupted tooth into a proper position in the arch." | TOP p396 |"""
+                "content": """> **Space maintenance (JC Brauer, 1941):** "the process of maintaining a space in a given arch previously occupied by a tooth or a group of teeth." *(TPD4 p447)*
+>
+> **Space maintenance (TOP):** "the provision of an appliance (active or passive) which is concerned only with the control of space loss without taking into consideration, measures to supervise the development of dentition." *(TOP p396)*
+>
+> **Space control (Gainsforth, 1955):** "careful supervision of the developing dentition; it reflects an understanding of the dynamic nature of occlusal development." *(TPD4 p447)*
+>
+> **Space supervision (Moyers):** "when the judgment of the dentist determines that the individual patient's occlusion will have a better chance of obtaining optimum development through supervised intervention of the transitional dentition than without clinician directed supervision." *(TPD4 p447)*
+>
+> **Space management (control):** "includes measures that diagnose and prevent/intercept situations, so as to guide the development of dentition and occlusion." *(TOP p396)*
+>
+> **Space maintainer (Boucher):** "a fixed or removable appliance designed to preserve the space created by the premature loss of a primary tooth or a group of teeth." *(TPD4 p447)*
+>
+> **Space maintainers (TOP):** "appliances used to maintain space or regain minor amounts of space lost, so as to guide the unerupted tooth into a proper position in the arch." *(TOP p396)*"""
             },
             {
                 "title": "3. Objectives and Requirements",
@@ -635,7 +642,7 @@ Compare **space required** with **space available**, by radiographs, study model
             },
             {
                 "title": "4. Classification (TPD4)",
-                "content": """*(TPD4 Reference, p450, table read from page image)*
+                "content": """*(TPD4 Reference, p450)*
 
 | Hitchcock | Raymond C Thourow | Hinrichsen |
 | :--- | :--- | :--- |
@@ -647,7 +654,7 @@ Compare **space required** with **space available**, by radiographs, study model
             },
             {
                 "title": "5. Classification (TOP)",
-                "content": """*(TOP Reference, p396, read from page image)*
+                "content": """*(TOP Reference, p396)*
 
 | Group | Divisions |
 | :--- | :--- |
@@ -692,7 +699,7 @@ Compare **space required** with **space available**, by radiographs, study model
             },
             {
                 "title": "8. Fixed Space Maintainers: General Points",
-                "content": """"Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." *(TPD4 Reference, p452)*
+                "content": """> **Fixed space maintainers:** "Fixed space maintainers are the appliances, which are fixed onto the teeth and utilize bands or crowns for their construction." *(TPD4 p452)*
 
 | Advantages (TPD4 p452) | Disadvantages (TPD4 p452) |
 | :--- | :--- |
@@ -854,7 +861,7 @@ More survival studies are in the topic on newer space maintainers and research."
             },
             {
                 "title": "6. Direct Band Construction Step by Step",
-                "content": """*(TPD4 Reference, p454, flowchart read from page image; figures p454-456)*
+                "content": """*(TPD4 Reference, p454; figures p454-456)*
 
 1. **Place separators** interdentally.
 2. **Select** the band material.
@@ -994,7 +1001,7 @@ After pinching, the band is transferred to the impression. It is held there so t
             },
             {
                 "title": "2. Definition and Indications",
-                "content": """**Definition:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." *(TPD4 Reference, p460)*
+                "content": """> **Band and loop space maintainer:** "It is a unilateral, nonfunctional, passive, fixed appliance indicated for space maintenance in the posterior segments when single tooth is lost." *(TPD4 Reference, p460)*
 
 **Indications** *(TPD4 p460)*
 
@@ -1162,7 +1169,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "2. Lingual Arch: Description and Indications",
-                "content": """**Description:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." *(TPD4 Reference, p463)*
+                "content": """> **Lingual arch:** "It is a bilateral, nonfunctional, passive/active, mandibular fixed appliance. It is the most effective appliance of space maintenance and minor tooth movement in lower arch." *(TPD4 Reference, p463)*
 
 * TOP: fixed, nonfunctional, passive. It controls anteroposterior movement and prevents distortion of arch perimeter by controlling lingual collapse *(TOP Reference, p401)*.
 * A round stainless steel or precious alloy wire adapted to the lingual surfaces and anchored to bands on the **first permanent molars**; rarely the second deciduous molars *(TOP p401)*.
@@ -1230,7 +1237,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "6. Nance Palatal Arch",
-                "content": """**Definition:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." *(TPD4 Reference, p464)*
+                "content": """> **Nance palatal arch:** "Bilateral, nonfunctional, passive, maxillary fixed appliance that does not contact the anterior teeth but approximates the anterior palate via an acrylic button that contacts the palatal tissue, which provides resistance to the anterior movement of posterior teeth in a horizontal direction." *(TPD4 Reference, p464)*
 
 * **History:** developed by Nance in **1947**, who first named it the "Preventive lingual wire" *(TPD4 p464; TOP Reference, p405)*.
 * **Indications:** holds the maxillary first permanent molars after **bilateral** premature loss of primary teeth, with no loss of space and a favorable mixed dentition analysis *(TPD4 p465)*; may be combined with a **habit breaking appliance** on the button *(TOP p407)*.
@@ -1247,7 +1254,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "7. Transpalatal Arch",
-                "content": """**Description:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary first permanent molars when primary molars require extraction." *(TPD4 Reference, p465)*
+                "content": """> **Transpalatal arch:** "Unilateral, nonfunctional, passive, maxillary fixed appliance that has been recommended for stabilizing the maxillary first permanent molars when primary molars require extraction." *(TPD4 Reference, p465)*
 
 **History:** first reported by **Goshgarian (1972)**; construction described by Hill et al (1975) and Tsamtsouries and White (1977) *(TPD4 p465)*.
 
@@ -1526,7 +1533,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "3. Indirect Technique",
-                "content": """*(TPD4 Reference, p472, flowchart read from page image)*
+                "content": """*(TPD4 Reference, p472)*
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutment teeth for steel crowns.
@@ -1538,7 +1545,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "4. Direct Technique: Double Abutment",
-                "content": """*(TPD4 Reference, p473, flowchart read from page image)*
+                "content": """*(TPD4 Reference, p473)*
 
 1. Examine the patient and check the occlusion.
 2. Prepare the abutments and adapt steel crowns.
@@ -1553,7 +1560,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "5. Direct Technique: Cantilever",
-                "content": """*(TPD4 Reference, p474, flowchart read from page image)*
+                "content": """*(TPD4 Reference, p474)*
 
 1. Examine the patient and check the occlusion.
 2. **No preparation** is required because a first permanent molar is used. Adapt a stainless steel crown and crimp.
@@ -1680,7 +1687,7 @@ Full steps are in the topic on band construction."""
             },
             {
                 "title": "2. Definition and Construction",
-                "content": """**Definition:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." *(TPD4 Reference, p476)*
+                "content": """> **Removable space maintainers:** "They are space maintainers that can be removed and reinserted into the oral cavity by the patients." *(TPD4 Reference, p476)*
 
 * In most cases a **removable partial denture** with acrylic base, wrought wire clasp and artificial teeth serves the purpose *(TOP Reference, p408)*.
 * Rarely, for prolonged use, a **cast chrome-cobalt framework** may be considered *(TOP p408)*.
@@ -1846,7 +1853,7 @@ Full steps are in the topic on band construction."""
                 "title": "5. Gerber's Appliance Step by Step",
                 "content": """**In short** *(TPD4 Reference, p479)*: a U assembly is fitted in a tube. The band, tube and wire are placed in the mouth to find the length of the push coil springs, which are compressed enough for the assembly to fit the space.
 
-**Full steps** *(TPD Reference, p446, flowchart read from page image; not in the 4th edition)*
+**Full steps** *(TPD Reference, p446; not in the 4th edition)*
 
 1. Select and fit a **seamless orthodontic band or crown** on the abutment.
 2. Mark the **mesial surface** for the **U assembly**, which may be welded or soldered.

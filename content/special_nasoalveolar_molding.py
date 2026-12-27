@@ -286,7 +286,7 @@ The incidence figures of the older books and all classifications are in the Chap
             },
             {
                 "title": "7. Activation",
-                "content": """*(TPD4 Reference, p1066-1067; Fig 86.8 read from the page image)*
+                "content": """*(TPD4 Reference, p1066-1067; Fig 86.8)*
 
 * **Weekly** visits (interval may vary).
 * **Principle:** "Negative sculpturing and Passive molding".
@@ -405,7 +405,7 @@ The incidence figures of the older books and all classifications are in the Chap
 3. **Nasal bridge:** a horizontal band of denture material joining the left and right lower lobes across the base of the columella. It sits at the **nasolabial junction** and defines the nasolabial angle while the tip is lifted.
 4. **Prolabium tape:** adhered to the prolabium, stretched **downward** to the retention arm with elastics, as a counter stretch to the stents.
 5. **Horizontal lip tape** goes on **after** the prolabium tape.
-6. **Plate adjustment** *(Fig 86.9E, read from the page image)*: soft material is added on the inner side and acrylic removed on the outer side of both posterior segments.
+6. **Plate adjustment** *(Fig 86.9E)*: soft material is added on the inner side and acrylic removed on the outer side of both posterior segments.
 
 ### Three Force Vectors
 

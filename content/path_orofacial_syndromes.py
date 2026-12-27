@@ -43,7 +43,7 @@ CHAPTERS = [
                 "title": "2. Definition",
                 "content": """> **Syndrome:** "A syndrome is a group of signs and symptoms that occur together and characterize a particular abnormality or condition." *(TPD4 p959)*
 
-> **TOP p598:** "A syndrome is a group of signs and symptoms that occur together and characterize a disease."
+> **Syndrome (TOP p598):** "A syndrome is a group of signs and symptoms that occur together and characterize a disease."
 
 The manifestations may be related by common developmental or metabolic conditions *(TOP p598)*."""
             },
@@ -724,7 +724,7 @@ Treatment and genetics are in the periodontal topic on systemic disease (Chapter
             },
             {
                 "title": "2. Blood and Skin",
-                "content": """*(TOP Table 11.21; read from the page images)*
+                "content": """*(TOP Table 11.21)*
 
 | Syndrome | Etiology | Craniofacial features | Other features |
 | :--- | :--- | :--- | :--- |

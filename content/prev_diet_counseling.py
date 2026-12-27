@@ -236,13 +236,13 @@ CHAPTERS = [
             },
             {
                 "title": "4. Counting Exposures and Acid Time",
-                "content": """> "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." *(TOP Reference, p237)*
+                "content": """> **Exposure:** "Exposure is defined as eating the food at one time and is not related to the amount of food sucrose ingested." *(TOP Reference, p237)*
 
 **Total acid time = total exposures x 20 minutes** *(TOP p237; TPD4 p307)*
 
 The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical level for an average of 20 minutes after sucrose enters the mouth *(TOP p237)*. It gives the patient only a **rough idea** of the risk *(TOP p238)*.
 
-### Worked Example *(TOP Table 6.8, p237; read from page image)*
+### Worked Example *(TOP Table 6.8, p237)*
 | Time | Eaten | Sugar exposures |
 | :--- | :--- | :--- |
 | **7.30 am, breakfast** | 3 idly; milk with 2 t sugar | Milk with sugar |
@@ -264,7 +264,7 @@ The 20 minutes come from **Stephan's curve**: plaque pH stays below the critical
             },
             {
                 "title": "5. Dental Health Diet Score",
-                "content": """*(TPD4 Reference, p306; table read from page image)*
+                "content": """*(TPD4 Reference, p306)*
 
 A simple scoring procedure that can disclose a potential dietary problem likely to affect dental health.
 
@@ -311,7 +311,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "6. Checking Adequacy: The Diet Workbook",
-                "content": """Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD4 Fig. 25.1, p307; read from page image)*:
+                "content": """Count servings in each food group and compare with the recommended number *(TOP p238)*. The sample workbook does this over 5 days *(TPD4 Fig. 25.1, p307)*:
 
 | Group | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Average | Should have | Difference |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -480,7 +480,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
             },
             {
                 "title": "6. Diet Prescription, Menu and Substitutes",
-                "content": """### Sample Prescription *(TPD4 Fig. 25.1, p307; read from page image)*
+                "content": """### Sample Prescription *(TPD4 Fig. 25.1, p307)*
 * **Continue eating:** milk group, bread-cereal group. **Eat more of:** meat group (eggs, cheeseburger, bologna, tuna fish); vegetable-fruit group (apples, peaches, tomato juice, raw carrot).
 
 | Time | Suggested menu |
@@ -504,7 +504,7 @@ A simple scoring procedure that can disclose a potential dietary problem likely 
 Peanuts, walnuts, pecans, almonds and other nuts; popcorn, corn chips, potato chips, whole wheat biscuits, unsweetened dry cereal; unsweetened cold meats; cheese cubes; pizza, toast; fresh fruit, salad; carrot, celery and cucumber; baked and fried potatoes; hamburgers, hot dogs; unsweetened or freshly squeezed juice; sugarless gum; sandwiches.
 
 * The substitute must satisfy the **dentist** (less cariogenic) and the **patient** (taste). Make the list jointly.
-* **Katz and others, 1981:** "nuts and cheese tend to diminish the pH in plaque after the ingestion of acetic foods or those containing sugar" *(verbatim, TOP p238)*. **Print note:** the sense intended is probably that they reduce the pH **drop** *(extra: not in the source)*.
+* **Katz and others, 1981:** "nuts and cheese tend to diminish the pH in plaque after the ingestion of acetic foods or those containing sugar" *(TOP p238)*. **Print note:** the sense intended is probably that they reduce the pH **drop** *(extra: not in the source)*.
 * It is not fair to cut all sugar. **Intelligent use:** at mealtime, followed by oral hygiene. A **compromise** from very to less cariogenic is acceptable."""
             },
             {

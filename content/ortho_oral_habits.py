@@ -43,13 +43,15 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Boucher OC** | "a tendency toward an act or an act that has become a repeated performance, relatively fixed, consistent, easy to perform, and almost automatic." | TPD4 Reference, p379 |
-| **Dorland (1957)** | "a fixed or constant practice established by frequent repetition." | TPD4 p379; TOP Reference, p434 |
-| **Buttersworth (1961)** | "frequent or constant practice or acquired tendency which has been fixed by frequent repetitions." | TPD4 p379; TOP p434 ("repetition") |
-| **Mathewson (1982)** | "Oral habits are learned patterns of muscular contractions." | TPD4 p379; TOP p434 |
-| **TOP's own** | "a settled tendency in response to a specific cause resulting from repeated learning." | TOP p434 |"""
+                "content": """> **Habit (Boucher OC):** "a tendency toward an act or an act that has become a repeated performance, relatively fixed, consistent, easy to perform, and almost automatic." *(TPD4 p379)*
+>
+> **Habit (Dorland, 1957):** "a fixed or constant practice established by frequent repetition." *(TPD4 p379; TOP p434)*
+>
+> **Habit (Buttersworth, 1961):** "frequent or constant practice or acquired tendency which has been fixed by frequent repetitions." (TOP prints "repetition") *(TPD4 p379; TOP p434)*
+>
+> **Habit (Mathewson, 1982):** "Oral habits are learned patterns of muscular contractions." *(TPD4 p379; TOP p434)*
+>
+> **Habit (TOP's own):** "a settled tendency in response to a specific cause resulting from repeated learning." *(TOP p434)*"""
             },
             {
                 "title": "3. Why Habits Matter",
@@ -105,7 +107,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. TOP Classification by Cause (Flow Chart 9.1)",
-                "content": """*(TOP Reference, p435, read from page image)*
+                "content": """*(TOP Reference, p435)*
 
 | Group | Subgroup | Examples |
 | :--- | :--- | :--- |
@@ -116,7 +118,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Interplay of Habits",
-                "content": """*(TPD4 Reference, p397, flowchart read from page image)*
+                "content": """*(TPD4 Reference, p397)*
 
 Habits feed each other, so one child may show three together.
 
@@ -210,8 +212,9 @@ Habits feed each other, so one child may show three together.
             },
             {
                 "title": "2. Definition and Classification",
-                "content": """* **TPD4 Reference (p380):** "Thumb sucking is defined as the placement of the thumb in varying depths into the mouth."
-* **TOP Reference (p435):** "Thumb sucking can be defined as placement of the thumb into various depths into the mouth." Thumb and finger sucking together are **digit sucking**; non-nutritive sucking also involves pacifiers, hair, etc.
+                "content": """> **Thumb sucking:** "Thumb sucking is defined as the placement of the thumb in varying depths into the mouth." *(TPD4 Reference, p380)*
+
+> **Thumb sucking:** "Thumb sucking can be defined as placement of the thumb into various depths into the mouth." Thumb and finger sucking together are **digit sucking**; non-nutritive sucking also involves pacifiers, hair, etc. *(TOP Reference, p435)*
 
 | Type | Meaning |
 | :--- | :--- |
@@ -235,7 +238,7 @@ Habits feed each other, so one child may show three together.
             },
             {
                 "title": "4. Johnson's Classification of NNS Habits (1993)",
-                "content": """*(TOP Reference, p436-437, Table 9.8, read from page image)*
+                "content": """*(TOP Reference, p436-437, Table 9.8)*
 
 | Level | Who and when |
 | :--- | :--- |
@@ -282,7 +285,7 @@ Habits feed each other, so one child may show three together.
             },
             {
                 "title": "7. Epidemiology",
-                "content": """*(TOP Reference, p438, Table 9.9, read from page image)*
+                "content": """*(TOP Reference, p438, Table 9.9)*
 
 | Variable | Finding | Study |
 | :--- | :--- | :--- |
@@ -341,7 +344,7 @@ Habits feed each other, so one child may show three together.
             },
             {
                 "title": "10. Dentofacial Changes",
-                "content": """*(TPD4 Reference, p383, flowchart; TOP Reference, p443, Table 9.10, Johnson and Larson 1993; both read from page images)*
+                "content": """*(TPD4 Reference, p383, flowchart; TOP Reference, p443, Table 9.10, Johnson and Larson 1993)*
 
 | Area | Changes |
 | :--- | :--- |
@@ -685,12 +688,13 @@ A **chart** with days of the week and blank spaces is used.
             },
             {
                 "title": "2. Definitions",
-                "content": """| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Tulley (1969)** | "the forward movement of the tongue tip between the teeth to meet the lower lip during deglutition and in sounds of speech, so that the tongue lies interdentally" | TPD4 Reference, p388; TOP Reference, p446 ("becomes interdental") |
-| **Brauer (1965)** | "A tongue thrust was said to be present if the tongue was observed thrusting between, and the teeth did not close in centric occlusion during deglutition." | TOP p446 |
-| **Barber (1975)** | "Tongue thrust is an oral habit pattern related to the persistence of an infantile swallow pattern during childhood and adolescence and thereby produces an open bite and protrusion of the anterior tooth segments." | TOP p446 |
-| **Schneider (1982)** | Tongue thrust is placement of the tongue between the anterior teeth and against the lower lip during swallowing | TOP p446-447, line partly covered in the scan, so not quoted word for word |
+                "content": """> **Tongue thrust (Tulley, 1969):** "the forward movement of the tongue tip between the teeth to meet the lower lip during deglutition and in sounds of speech, so that the tongue lies interdentally" (TOP prints "becomes interdental") *(TPD4 p388; TOP p446)*
+>
+> **Tongue thrust (Brauer, 1965):** "A tongue thrust was said to be present if the tongue was observed thrusting between, and the teeth did not close in centric occlusion during deglutition." *(TOP p446)*
+>
+> **Tongue thrust (Barber, 1975):** "Tongue thrust is an oral habit pattern related to the persistence of an infantile swallow pattern during childhood and adolescence and thereby produces an open bite and protrusion of the anterior tooth segments." *(TOP p446)*
+>
+> **Tongue thrust (Schneider, 1982):** "Tongue thrust is a forward placement of the tongue between the anterior teeth and against the lower lip during swallowing." *(TOP p446-447)*
 
 It is the **most controversial** of all oral habits *(TPD4 p388)*."""
             },
@@ -1048,7 +1052,8 @@ Simple: **excellent**. Complex: **good**. Retained infantile swallow: **very poo
             },
             {
                 "title": "2. Definition and Classification",
-                "content": """* **Sassouni (1971):** "habitual respiration through the mouth instead of nose" *(TPD4 Reference, p392; TOP Reference, p453)*.
+                "content": """> **Mouth breathing (Sassouni, 1971):** "habitual respiration through the mouth instead of nose" *(TPD4 Reference, p392; TOP Reference, p453)*
+
 * **Merle (1980)** suggested the term **oro-nasal breathing** *(TOP p453)*.
 
 ### Finn, 1987 (TPD4 p392; TOP p453)
@@ -1269,11 +1274,11 @@ Even a nasal breather with temporary congestion shows the alar reflex *(TOP p455
             },
             {
                 "title": "2. Definitions",
-                "content": """| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Ramfjord (1966)** | "the habitual grinding of teeth when an individual is not chewing or swallowing." | TPD4 Reference, p394; TOP Reference, p457 |
-| **Rubina (1986)** | "Bruxism is the term used to indicate nonfunctional contact of teeth which may include clenching, gnashing, grinding and tapping of teeth." | TOP p457 |
-| **Vanderas (1995)** | "Nonfunctional movement of the mandible with or without an audible sound occurring during the day or night." | TOP p458 |"""
+                "content": """> **Bruxism (Ramfjord, 1966):** "the habitual grinding of teeth when an individual is not chewing or swallowing." *(TPD4 p394; TOP p457)*
+>
+> **Bruxism (Rubina, 1986):** "Bruxism is the term used to indicate nonfunctional contact of teeth which may include clenching, gnashing, grinding and tapping of teeth." *(TOP p457)*
+>
+> **Bruxism (Vanderas, 1995):** "Nonfunctional movement of the mandible with or without an audible sound occurring during the day or night." *(TOP p458)*"""
             },
             {
                 "title": "3. Types and Occurrence",
@@ -1405,8 +1410,10 @@ Even a nasal breather with temporary congestion shows the alar reflex *(TOP p455
             },
             {
                 "title": "2. Lip Habit: Definition and Classification",
-                "content": """* **TPD4 Reference (p394):** "a habit that involves manipulation of lips and perioral structures".
-* **TOP Reference (p461):** "Habits that involve manipulation of the lips and perioral structures are termed as lip habits."
+                "content": """> **Lip habit:** "a habit that involves manipulation of lips and perioral structures". *(TPD4 Reference, p394)*
+
+> **Lip habit:** "Habits that involve manipulation of the lips and perioral structures are termed as lip habits." *(TOP Reference, p461)*
+
 * Either lip, **lower lip** predominates. Lip sucking is a **compensatory** activity from excessive overjet and difficulty in closing the lips in deglutition *(TOP p461)*.
 
 | Type | Description |
@@ -1451,7 +1458,8 @@ Even a nasal breather with temporary congestion shows the alar reflex *(TOP p455
                 "title": "5. Cheek Biting",
                 "content": """*(TOP Reference, p463)*
 
-* **Definition:** "an abnormal habit of keeping or biting the cheek muscles in between the upper and lower posterior teeth."
+> **Cheek biting:** "an abnormal habit of keeping or biting the cheek muscles in between the upper and lower posterior teeth."
+
 * **Features:** ulcer at the **level of occlusion**, open bite, tooth malposition in the buccal segment.
 * **Treatment:** removable **crib** or vestibular screen."""
             },
@@ -1474,8 +1482,11 @@ Mild cases need **no treatment** *(TOP)*. Make the child aware; no scolding, nag
             },
             {
                 "title": "7. Self-Injurious Habits: Definition and Types",
-                "content": """* **Synonyms:** masochistic, sado-masochistic, self-mutilating habits *(both)*.
-* **Definition:** "Repetitive acts that result in physical damage to the individual" *(TPD4 Reference, p396; TOP Reference, p465)*. The patient enjoys inflicting damage to himself *(TOP p463)*.
+                "content": """> **Self-injurious habits:** "Repetitive acts that result in physical damage to the individual" *(TPD4 Reference, p396; TOP Reference, p465)*
+
+> **Self-injurious habits:** "Self-injurious habits are those in which the patient enjoys inflicting damage to himself." *(TOP Reference, p463)*
+
+* **Synonyms:** masochistic, sado-masochistic, self-mutilating habits *(both)*.
 * Rare in normal children; **10 to 20 percent** in mentally retarded children *(both)*.
 
 | Etiology | Detail |

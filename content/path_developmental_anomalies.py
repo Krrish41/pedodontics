@@ -44,13 +44,15 @@ CHAPTERS = [
                 "title": "2. Definitions",
                 "content": """> **Developmental anomalies:** "Malformations or defects resulting from disturbance of growth and development are known as developmental anomalies." *(TPD4 p945)*
 
-| Type | Definition *(TPD4 p945)* |
-| :--- | :--- |
-| **Congenital** | "The defects, which are present at or before birth during the intrauterine life." |
-| **Hereditary** | "When certain defects are inherited by the offspring from either of the parent, it is called hereditary developmental anomalies." Always transmitted by genes |
-| **Acquired** | "Developed during intrauterine life due to some pathological environmental conditions." Not transmitted through genes |
-| **Hamartomatous** | "A hamartoma can be defined as an excessive, focal overgrowth of mature, normal cells and tissues, which are native to that particular anatomic location." |
-| **Idiopathic** | "Developmental anomalies of unknown cause." |"""
+> **Congenital anomalies:** "The defects, which are present at or before birth during the intrauterine life." *(TPD4 p945)*
+>
+> **Hereditary anomalies:** "When certain defects are inherited by the offspring from either of the parent, it is called hereditary developmental anomalies." Always transmitted by genes. *(TPD4 p945)*
+>
+> **Acquired anomalies:** "Developed during intrauterine life due to some pathological environmental conditions." Not transmitted through genes. *(TPD4 p945)*
+>
+> **Hamartomatous anomalies:** "A hamartoma can be defined as an excessive, focal overgrowth of mature, normal cells and tissues, which are native to that particular anatomic location." *(TPD4 p945)*
+>
+> **Idiopathic anomalies:** "Developmental anomalies of unknown cause." *(TPD4 p945)*"""
             },
             {
                 "title": "3. Classification of Dental Anomalies",
@@ -68,7 +70,7 @@ The structure tables add **dentin dysplasia** *(p954)*."""
             },
             {
                 "title": "4. Anomalies of Number: Missing Teeth",
-                "content": """*(TPD4 table, p946; read from the page image)*
+                "content": """*(TPD4 table, p946)*
 
 | Point | Anodontia | Hypodontia | Oligodontia |
 | :--- | :--- | :--- | :--- |
@@ -387,7 +389,7 @@ TOP places the talon cusp at half or more of the crown height and treats dens ev
             },
             {
                 "title": "3. Classification of Dentin Disorders",
-                "content": """*(TPD4 p954; read from the page image)*
+                "content": """*(TPD4 p954)*
 
 | Shields | Clinical presentation | Witkop |
 | :--- | :--- | :--- |
@@ -522,13 +524,13 @@ TOP places the talon cusp at half or more of the crown height and treats dens ev
                 "title": "2. Definition and Etiology",
                 "content": """> **Amelogenesis imperfecta (AI):** "Complicated group of conditions that demonstrate developmental alterations in structure of enamel in absence of systemic disease" *(TPD4 p956)*
 
-> **TOP p109:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
+> **Amelogenesis imperfecta (AI) (TOP p109):** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
 
 **Etiology:** autosomal dominant or recessive depending on the subtype *(TPD4 p956)*; X-linked in others *(TPD4 p957)*."""
             },
             {
                 "title": "3. Classification (15 Subtypes)",
-                "content": """*(TPD4 p957; read from the page image)*
+                "content": """*(TPD4 p957)*
 
 | Type | Pattern | Specific feature | Inheritance |
 | :--- | :--- | :--- | :--- |

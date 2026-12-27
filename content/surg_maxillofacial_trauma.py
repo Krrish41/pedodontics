@@ -319,7 +319,7 @@ OPG combined with Towne's view generally gives excellent imaging of mandibular f
 * **Short Notes (5 Marks each):** (a) Management of facial soft tissue injuries in children; (b) Classification of soft tissue injuries; (c) Burns in children; (d) Bite wounds.
 * **Brief Answers (2 Marks each):** (1) Define abrasion; (2) What is accidental tattoo? (3) When are facial sutures removed? (4) When is secondary closure needed? (5) Minor burn in a child under 6 per ABA.
 
-### Formal Verbatim Definitions *(TOP Reference, p498)*
+### Definitions *(TOP Reference, p498)*
 > **Contusion:** "Injury produced by blunt trauma that results in edema and hematoma formation in the subcutaneous tissues."
 
 > **Abrasions:** "Injury that results from friction along a surface, removing or 'peeling off' of the superficial layers of the skin, that results in a raw, exposed or bleeding surface."

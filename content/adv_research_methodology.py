@@ -88,7 +88,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Hypothesis and Mill's Canons",
-                "content": """> **Hypotheses** "are the carefully constructed statements generated from the inferences, and they use the argument of induction." *(TPD4 p1087)*
+                "content": """> **Hypotheses:** "are the carefully constructed statements generated from the inferences, and they use the argument of induction." *(TPD4 p1087)*
 
 **Mill's canons of inductive reasoning** relate association and causation:
 
@@ -258,7 +258,7 @@ The research committee reviews the protocol and its suggestions go into the fina
 
 **Reference population:** healthy or sick people, clients of a clinic, acceptors of a program, people with a set of problems or exposed to a stimulus.
 
-> "The total of the elements of the population under the survey is called 'sampling frame'." *(TPD p991)*
+> **Sampling frame:** "The total of the elements of the population under the survey is called 'sampling frame'." *(TPD p991)*
 
 | Requisite | Meaning *(TPD p991)* |
 | :--- | :--- |
@@ -370,7 +370,7 @@ The research committee reviews the protocol and its suggestions go into the fina
 * **Descriptive:** correlational studies, cross-sectional surveys.
 * **Analytical:** observational (case-control, cohort) and intervention trials.
 
-**[NOTE]** TPD4 lists cross-sectional studies under both descriptive *(p1088)* and analytical *(p1090)*, and treats experimental studies as a separate group."""
+TPD4 lists cross-sectional studies under both descriptive *(p1088)* and analytical *(p1090)*, and treats experimental studies as a separate group."""
             },
             {
                 "title": "3. Descriptive Studies",
@@ -430,7 +430,7 @@ The research committee reviews the protocol and its suggestions go into the fina
                 "content": """* The investigator was not present at exposure, but **reconstructs** exposed and unexposed populations from **records** and then follows their morbidity or mortality *(TPD4 p1090)*.
 * **Disadvantages:** relevant variables may be missing from the records; hard to know the population was free of disease at the start; attrition from lost or incomplete records; needs ingenuity to find suitable populations.
 
-**[NOTE]** The text says it is "also called trohoc study" *(p1090)*. "Trohoc" is cohort spelled backwards and usually means the **case-control** study (extra)."""
+The text says it is "also called trohoc study" *(p1090)*. "Trohoc" is cohort spelled backwards and usually means the **case-control** study (extra)."""
             },
             {
                 "title": "7. Analytical Cross-Sectional and Ecological Studies",
@@ -526,7 +526,7 @@ The research committee reviews the protocol and its suggestions go into the fina
             },
             {
                 "title": "2. Experimental Studies",
-                "content": """> "An experiment or trial is an investigation in which the researcher studies the effects of exposure to a defined factor" *(TPD4 p1091)*
+                "content": """> **Experiment or trial:** "An experiment or trial is an investigation in which the researcher studies the effects of exposure to a defined factor" *(TPD4 p1091)*
 
 * The final or definitive step in research: it confirms or rejects ideas and hypotheses *(p1090)*.
 * Needs a **random sample** of sufficient size *(p1091)*.

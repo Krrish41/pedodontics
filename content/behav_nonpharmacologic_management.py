@@ -49,7 +49,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Objectives of behavior management (*TPD4 p267*); (b) Word picture of a 3-year-old child; (c) Differentiate behaviour management and behaviour modification (*TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Define behavioural science (*TOP p160*); (2) Define behavioral pedodontics; (3) Define behavior shaping; (4) Attention span of a 4-year-old; (5) Name the fundamentals of behavior management.
 
-### Definitions (quote word for word)
+### Definitions
 > **Behavior (TPD4):** "Behavior is any activity that can be observed, recorded, and measured. It is an observable act or any change in the functioning of an organism." *(TPD4 Reference, p247)*
 
 > **Behaviour (TOP):** "is an observable act, which can be described in similar ways by more than one person. It is defined as any change observed in the functioning of an organism." *(TOP Reference, p146)*
@@ -676,7 +676,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 | **7. Handicapped** | Physically, mentally or emotionally handicapped |
 | **8. Emotionally immature** | Young children without sufficient emotional maturity to rationalize the need for treatment and to cope with it |
 
-### Wilson's Classification (1933) *(TOP p146; read from page image)*
+### Wilson's Classification (1933) *(TOP p146)*
 | Type | Description |
 | :--- | :--- |
 | **a) Normal or bold** | Brave enough to face new situations, cooperative and friendly with the dentist |
@@ -690,7 +690,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 * **Category III** - Frightened child
 * **Category IV** - Child who is adverse to authority
 
-### Table 4.6: Child's Behaviour Observed in the Dental Clinic *(TOP p147; read from page image)*
+### Table 4.6: Child's Behaviour Observed in the Dental Clinic *(TOP p147)*
 | Co-operative behavior | Lacking co-operation | Disruptive behavior |
 | :--- | :--- | :--- |
 | Positive | Disabled physically | Seductive or demanding |
@@ -779,7 +779,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 * **Short Notes (5 Marks each):** (a) Preappointment behavior modification (*TPD4 p267*); (b) Communication with the child; (c) Euphemisms (*TPD4 p267*); (d) Tell-show-do (*TPD4 p267; TOP p160*).
 * **Brief Answers (2 Marks each):** (1) Reframing; (2) Four euphemisms; (3) Indications of TSD; (4) Animism; (5) Nonverbal communication.
 
-### Definitions (quote word for word)
+### Definitions
 > **Euphemisms (TOP):** "Euphemisms are substitute words, which can be used in the presence of children." *(TOP Reference, p154)*
 
 > **Reframing (Benjamin Peretz 1999) (TOP):** "It is defined as taking a situation outside the frame that up to that moment contained the individual in different conditions, and visualize (reframe) it in a way acceptable to the person involved and with this reframing, such that both the original threat and the threatened situation can be safely abandoned." *(TOP Reference, p154)*
@@ -791,7 +791,7 @@ If a child has previously experienced a stressful situation with someone in **wh
 | Desensitization; contingency management; visual imagery; modeling; behavior shaping | Physical restraints | Conscious sedation |
 | Assimilation and coping; hypnosis; retraining; distraction; externalization; parental presence or absence; reframing; voice control | - | General anesthesia |
 
-### Classification in TOP Reference *(p153; read from page image)*
+### Classification in TOP Reference *(p153)*
 | Non-pharmacological (psychological approach) | Pharmacological |
 | :--- | :--- |
 | **1. Communication** | **1. Pre-medication:** a) sedatives and hypnotics, b) anti-anxiety drugs, c) antihistamines |
@@ -1001,7 +1001,7 @@ Tell and show every step and instrument continuously and **in grades from the le
 * **Short Notes (5 Marks each):** (a) Modeling - indications and procedure (*TPD4 p267*); (b) Desensitization (*TOP p160*); (c) Contingency management (*TOP p160*); (d) Behavior shaping; (e) Retraining.
 * **Brief Answers (2 Marks each):** (1) Stimulus-response theory (*TOP p160*); (2) Positive and negative reinforcers; (3) Time-out; (4) Hierarchy of fear in dentistry; (5) Reward versus bribe.
 
-### Definitions (quote word for word)
+### Definitions
 > **Desensitization (TPD4):** "Desensitization is a therapeutic technique that pairs an anxiety-evoking stimulus with a response inhibitory to anxiety." *(TPD4 Reference, p257)*
 
 > **Behavior shaping (Lenchner and Wright, 1975) (TPD4):** "It is defined as a process which slowly develops a behavior by reinforcing successive approximations of the desired behavior until the desired behavior is expressed." *(TPD4 Reference, p258)*
@@ -1092,7 +1092,7 @@ Tell and show every step and instrument continuously and **in grades from the le
 | **Omission / time-out** | Pleasant stimulus withdrawn | Decreases | Asking the mother to stay out of the operatory |
 | **Punishment** | Unpleasant stimulus presented | Decreases | Voice control, hand over mouth exercise |
 
-[NOTE] The books differ on withdrawing the mother: TPD4 p259 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
+The books differ on withdrawing the mother: TPD4 p259 gives it as **time-out (omission)**; TOP p157 gives withdrawal of the mother as an example of a **negative reinforcer**, "usually a termination of an aversive stimulus". Quote each with its source.
 
 ### Types of Reinforcers *(TPD4 p259; TOP p157)*
 | Type | Examples | Comment |
@@ -1198,12 +1198,12 @@ Tell and show every step and instrument continuously and **in grades from the le
 * **Short Notes (5 Marks each):** (a) Distraction (*TPD4 p267*); (b) Hypnosis in pediatric dentistry; (c) Coping; (d) Audio analgesia; (e) Use of poetry and drawings.
 * **Brief Answers (2 Marks each):** (1) What is audio analgesia / white noise? (*TOP p160*); (2) What is hypnodontics? (*TOP p160*); (3) Biofeedback; (4) Visual imagery; (5) Signal system; (6) Functions of humor.
 
-### Definitions (quote word for word)
+### Definitions
 > **Externalization (TPD4):** "It is a process by which child's attention is focused away from the sensation associated with dental treatment by involving in verbal or dental activity." *(TPD4 Reference, p259)*
 
 > **Coping (TPD4):** "Coping refers to cognitive and behavioral efforts made by individuals to master, tolerate, or reduce stressful situations." *(TPD4 Reference, p260)*
 
-> **Coping (TOP; author printed "Lazaue 1980"):** "It is the mechanism by which the child copes up with the dental treatment. It is defined as the cognitive and behavioral efforts made by an individual to master, tolerate or reduce stressful situations." *(TOP Reference, p158)*
+> **Coping (TOP):** "It is the mechanism by which the child copes up with the dental treatment. It is defined as the cognitive and behavioral efforts made by an individual to master, tolerate or reduce stressful situations." *(TOP Reference, p158; author printed "Lazaue 1980")*
 
 > **Hypnosis (TPD4):** "It is defined as a state of mental relaxation and restricted awareness in which subjects are usually engrossed in their inner experiences such as imagery, are less analytical and logical in their thinking, and have enhanced capacity to respond to suggestions in an automatic and dissociated manner." *(TPD4 Reference, p263)*
 
@@ -1401,7 +1401,7 @@ Tell and show every step and instrument continuously and **in grades from the le
 * **Short Notes (5 Marks each):** (a) Memory restructuring; (b) Ask-Tell-Ask and Tell-Play-Do; (c) Signaling; (d) Relaxation breathing and progressive muscle relaxation; (e) Positive previsit imagery and direct observation.
 * **Brief Answers (2 Marks each):** (1) Define nonverbal communication; (2) Descriptive praise with an example; (3) Four components of memory restructuring; (4) Objectives of direct observation; (5) Principle of progressive muscle relaxation.
 
-### Definitions (quote word for word)
+### Definitions
 > **Nonverbal communication:** "Nonverbal communication is the reinforcement and guidance of behavior through appropriate contacts, posture, facial expression and body language." *(TPD4 Reference, p254)*
 
 > **Descriptive praise:** "This praise emphasizes specific cooperative behaviors (e.g. 'Thank you for sitting still', 'you are doing a great job keeping your hands in your lap') rather than a generalized praise (e.g. 'good job')." *(TPD4 Reference, p255)*
@@ -1421,7 +1421,7 @@ Tell and show every step and instrument continuously and **in grades from the le
 | **Objective 1** | Give children and parents visual information on what to expect during the visit | Familiarize the patient with the dental setting (printed "sitting") and the specific steps of a procedure |
 | **Objective 2** | Give children context, to be able to ask the provider relevant questions before procedures are initiated | Give patient and parents an opportunity to ask questions about the procedure in a safe environment |
 
-[NOTE] Direct observation overlaps with **modeling** (audiovisual or live); the book lists it separately, straight after modeling *(TPD4 p258)*."""
+Direct observation overlaps with **modeling** (audiovisual or live); the book lists it separately, straight after modeling *(TPD4 p258)*."""
             },
             {
                 "title": "3. Talking With the Child: Nonverbal Communication, Praise and Signaling",
@@ -1572,7 +1572,7 @@ The book gives an example only for the visual reminder; the other three examples
 * **Short Notes (5 Marks each):** (a) Voice control (*TOP p160*); (b) HOME (*TOP p160*); (c) Mechanical restraints used for immobilization (*TPD4 p267*); (d) Implosion therapy.
 * **Brief Answers (2 Marks each):** (1) What is aversive conditioning? (*TOP p160*); (2) HOMAR; (3) Papoose board; (4) Pedi-Wrap; (5) Contraindications of protective stabilization.
 
-### Definitions (quote word for word)
+### Definitions
 > **Voice control (TPD4):** "Sudden and firm commands that are used to get the child's attention and stop the child from his current activity." *(TPD4 Reference, p262)*
 
 > **Voice control (TOP):** "It is the modification of intensity and pitch of one's own voice in an attempt to dominate the interaction between the dentist and the child." *(TOP Reference, p158)*
@@ -1581,7 +1581,7 @@ The book gives an example only for the visual reminder; the other three examples
 
 > **Implosion therapy (TOP):** "Sudden flooding with a barrage of stimuli which have affected him adversely and the child has no other choice but to face the stimuli until a negative response disappears." *(TOP Reference, p158)*
 
-> **Hand over mouth, Evangeline Jordan (1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." *(TPD4 Reference, p263)*"""
+> **Hand over mouth (Evangeline Jordan, 1920):** "If a normal child will not listen but continues to cry and struggle - hold a folded napkin over the child's mouth and gently but firmly hold the mouth shut. His scream increases his condition of hysteria, but if the mouth is held closed, there is little sound, and he soon begins to reason." *(TPD4 Reference, p263)*"""
             },
             {
                 "title": "2. Voice Control",

@@ -185,7 +185,7 @@ Such changes are hard to compensate if an implant is placed in a girl of 9-10 ye
             },
             {
                 "title": "3. Table 81.1: Early Placement by Location and Growth",
-                "content": """*(Op Heij et al; TPD4 p1032, read from the page image)*
+                "content": """*(Op Heij et al; TPD4 p1032)*
 
 | | Transverse | Sagittal | Vertical | Recommendation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -216,7 +216,7 @@ Such changes are hard to compensate if an implant is placed in a girl of 9-10 ye
 | **Mandibular anterior** | Fewer growth variables; **symphyseal suture closes in the first 2 years** | **Best site before skeletal maturation.** From **5 years** with good results (Cronin et al; Smith et al) |
 | **Mandibular posterior** | Growth continues longer; implant may shift lingually *(Table 81.1)* | Lack of reports |
 
-**[NOTE]** The age for boys is given as **17 years** by quadrant and **18 years** in the general advice *(p1032-1033)*. Quote 15 and 18 as the rule, and 17 for the maxillary quadrants."""
+The age for boys is given as **17 years** by quadrant and **18 years** in the general advice *(p1032-1033)*. Quote 15 and 18 as the rule, and 17 for the maxillary quadrants."""
             },
             {
                 "title": "6. Suggestions for Unaffected Patients",

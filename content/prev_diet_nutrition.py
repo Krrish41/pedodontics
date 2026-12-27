@@ -44,20 +44,29 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Nutrition** (Oxford Dental Dictionary) | "The sum processes concerned in the growth, maintenance and repair of living body as a whole or its constituent parts." | TOP p231 |
-| **Nutrition** (WHO 1971) | "Science of food and its relationships to health. It is concerned primarily with the part played by the nutrients in body growth, development and maintenance." | TOP p231 |
-| **Food** (Oxford Dental Dictionary) | "Any substance which when taken into the body of an organ may be used either to supply energy or to build a tissue." | TOP p231 |
-| **Food** (Nizel 1989) | "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." | TOP p231 |
-| **Diet** (Oxford Dental Dictionary) | "referred to as food and drink regularly consumed." | TOP p231 |
-| **Diet** (Nizel 1989) | "Total oral intake of a substance that provides nourishment and energy." | TOP p231 |
-| **Balanced diet** | "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." | TPD4 p295, p304 |
-| **Balanced diet** (Chauliac 1984) | "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." | TOP p231 |
-| **Basal metabolism** | "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." | TPD4 p295 |
-| **Basal metabolic rate (BMR)** | "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." | TPD4 p295 |
-| **Specific dynamic action (SDA)** | "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." | TPD4 p296 |
-| **RDA** | "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." | TPD4 p296 |"""
+                "content": """> **Nutrition (Oxford Dental Dictionary):** "The sum processes concerned in the growth, maintenance and repair of living body as a whole or its constituent parts." *(TOP p231)*
+>
+> **Nutrition (WHO, 1971):** "Science of food and its relationships to health. It is concerned primarily with the part played by the nutrients in body growth, development and maintenance." *(TOP p231)*
+>
+> **Food (Oxford Dental Dictionary):** "Any substance which when taken into the body of an organ may be used either to supply energy or to build a tissue." *(TOP p231)*
+>
+> **Food (Nizel, 1989):** "Anything that is eaten, drunk or absorbed for maintenance of life, growth and repair of the tissues." *(TOP p231)*
+>
+> **Diet (Oxford Dental Dictionary):** "referred to as food and drink regularly consumed." *(TOP p231)*
+>
+> **Diet (Nizel, 1989):** "Total oral intake of a substance that provides nourishment and energy." *(TOP p231)*
+>
+> **Balanced diet:** "A balanced diet is one in which nutrients from each food group in recommended servings is present for the optimal functioning of the human." *(TPD4 p295, p304)*
+>
+> **Balanced diet (Chauliac, 1984):** "one which contains varieties of foods in such quantities and proportion that the need for energy, amino acids, vitamins, fats, carbohydrates and other nutrients is adequately met for maintaining health, vitality and general well-being and also makes provision for a short duration of leanness." *(TOP p231)*
+>
+> **Basal metabolism:** "Basal metabolism is the minimum amount of energy needed to regulate and maintain the involuntary essential life processes, such as breathing, circulation of the blood, cellular activity, keeping muscles in good tone, and maintaining body temperature." *(TPD4 p295)*
+>
+> **Basal metabolic rate (BMR):** "The basal metabolic rate (BMR) is defined as the number of kilocalories expended by the organism per square meter of body surface per hour (kcal/m²/h)." *(TPD4 p295)*
+>
+> **Specific dynamic action (SDA):** "SDA is the term used to describe the expenditure of calories during the digestion and absorption of food." *(TPD4 p296)*
+>
+> **RDA:** "The RDAs are sets of values for levels of intake of the nutrients currently considered essential and which meet the physiological needs of nearly all individuals." *(TPD4 p296)*"""
             },
             {
                 "title": "3. How Food Affects Health",
@@ -114,7 +123,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
 4. Formulation of new food products
 5. Food provided by community resources: senior centers, home-delivered meals, food stamps
 
-### Daily Calorie and Protein Need by Age *(TOP Table 6.6, p234; read from page image)*
+### Daily Calorie and Protein Need by Age *(TOP Table 6.6, p234)*
 | | Toddler | Preschool | School | Adolescent | Adult | Pregnant women |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Calories** | 1200-1500 | 1500 | 1800 | 2500 | 2800 | 2800 |
@@ -200,7 +209,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "2. Water-Soluble Vitamins",
-                "content": """*(TPD4 Table 24.1, p296-297; read from page image)*
+                "content": """*(TPD4 Table 24.1, p296-297)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -218,7 +227,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "3. Fat-Soluble Vitamins",
-                "content": """*(TPD4 Table 24.1, p297; read from page image)*
+                "content": """*(TPD4 Table 24.1, p297)*
 
 | Vitamin | Functions | Deficiency | RDA | Food sources | Oral manifestations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -227,11 +236,11 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **E Tocopherol** | Antioxidant; stabilizes cell membrane; prevents fats from decay | Anemia | 10-20 IU | Cereals, soybean, corn, meat, milk, egg | **No oral manifestation** |
 | **K Menadione** | Synthesis of prothrombin and other clotting factors | Clotting disorders | 70-140 µg/day | Lettuce, spinach, cauliflower, cabbage | Increased risk of **bleeding** and candidiasis |
 
-**Unsure wording:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is read here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs."""
+**Print note:** the vitamin D cell prints "alveolar bone excess—Pulp calcification, enamel hypoplasia". It is taken here as deficiency giving incomplete mineralization and hypoplasia, and excess giving pulp calcification; the print does not say to which side hypoplasia belongs."""
             },
             {
                 "title": "4. Major Minerals",
-                "content": """*(TPD4 Table 24.2, p298; read from page image)*
+                "content": """*(TPD4 Table 24.2, p298)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -244,7 +253,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "5. Trace Minerals",
-                "content": """*(TPD4 Table 24.2, p298; read from page image)*
+                "content": """*(TPD4 Table 24.2, p298)*
 
 | Mineral | Functions | Sources | Deficiency |
 | :--- | :--- | :--- | :--- |
@@ -372,7 +381,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "4. Servings by Age and Sex",
-                "content": """*(TPD Reference, p266; uncaptioned chart of the 3rd edition, read from page image. The 4th edition leaves it out)*
+                "content": """*(TPD Reference, p266; uncaptioned chart of the 3rd edition. The 4th edition leaves it out)*
 
 | Group | 2-3 y | 4-8 y | 9-13 y | Teen F 14-18 | Teen M 14-18 | F 19-50 | M 19-50 | F 51+ | M 51+ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -392,7 +401,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "5. Indian Food Groups: Protein and Calories per Serving",
-                "content": """*(TOP Table 6.4, p233; read from page image)*
+                "content": """*(TOP Table 6.4, p233)*
 
 | Food | Amount a day | Servings | Per serving | Standard cup | Protein | Calories |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -413,7 +422,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "6. Daily Food Plan by Age",
-                "content": """*(TOP Table 6.5, p234; read from page image. Each cell: servings - grams)*
+                "content": """*(TOP Table 6.5, p234. Each cell: servings - grams)*
 
 | Food | Toddler | Pre-school | School | Adolescent | Adult | Pregnant women |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -520,7 +529,7 @@ Energy has such high priority that **protein**, whose primary function is to bui
             },
             {
                 "title": "2. Definition and Early Work",
-                "content": """> "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD4 Reference, p300)*
+                "content": """> **Food guide pyramid:** "A food guide pyramid is a pyramid-shaped guide of healthy foods divided into sections to show the recommended intake for each food group." *(TPD4 Reference, p300)*
 
 * **1894:** first USDA dietary guidelines, by **Dr Wilbur Olin Atwater**.
 * **1904:** Atwater's *Principles of Nutrition and Nutritive Value of Food* advocated **variety, proportionality and moderation**, measuring calories, and an efficient, affordable diet with less fat, sugar and starch.
@@ -558,13 +567,13 @@ Energy has such high priority that **protein**, whose primary function is to bui
 | **Meat** | Protein, iron, certain B vitamins; includes eggs, dry beans and peas, peanut butter |
 | **Cereals and breads** | Iron, B vitamins, carbohydrate, protein, fiber |
 
-**Amounts on the basic four chart** *(TPD4 Fig. 24.2, p301; read from page image)*: milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
+**Amounts on the basic four chart** *(TPD4 Fig. 24.2, p301)*: milk 2 to 3 cups under 9 years, 3 or more at 9 to 12, 4 or more for teenagers, 2 or more for adults; meat 2 or more servings; vegetable-fruit 4 or more; bread-cereal 4 or more.
 
 **"Other foods"** (extra servings, butter, margarine, salad dressing, oil, sauces, jellies, syrups) round out meals and satisfy appetite."""
             },
             {
                 "title": "4. The Pyramids",
-                "content": """### Food Wheel and 1992 Pyramid *(TPD4 Fig. 24.4 and 24.5, p301-302; read from page image)*
+                "content": """### Food Wheel and 1992 Pyramid *(TPD4 Fig. 24.4 and 24.5, p301-302)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Bread, cereal, rice and pasta | **6-11** |
@@ -595,7 +604,7 @@ On the food wheel the milk segment is marked **2** servings.
 
 **Print note:** the child chart gives ages "2-5" and "4 - II"; the ranges overlap, so the second is probably 6-11.
 
-### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD4 Fig. 24.8, p303; read from page image)*
+### Vegetarian Pyramid, Loma Linda University, 2008 *(TPD4 Fig. 24.8, p303)*
 | Level | Group | Servings |
 | :--- | :--- | :--- |
 | **Base** | Whole grains / Legumes and soy | 5-12 / 1-3 |

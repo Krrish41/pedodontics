@@ -124,7 +124,7 @@ CHAPTERS = [
 | **Pictogram** | Popular method for the common man |
 | **Spot map, map diagram** | Geographic distribution |
 
-**[NOTE]** The text says the class interval of a histogram is on the vertical axis *(p1080)*. Its own figures (87.5, 87.6) put classes along the horizontal axis and frequency on the vertical, which is the usual way (extra)."""
+The text says the class interval of a histogram is on the vertical axis *(p1080)*. Its own figures (87.5, 87.6) put classes along the horizontal axis and frequency on the vertical, which is the usual way (extra)."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
@@ -212,7 +212,9 @@ CHAPTERS = [
 
 > **Population:** "Group of all individuals who are the focus of investigation." *(TPD4 p1077)*
 
-> **Sampling units:** "Individuals who form the focus of study." **Sampling frame:** "List of sampling units." *(TPD4 p1077)*
+> **Sampling units:** "Individuals who form the focus of study." *(TPD4 p1077)*
+
+> **Sampling frame:** "List of sampling units." *(TPD4 p1077)*
 
 > **Element:** "is the unit of observation or unit about which information is collected and which is the subject of analysis." *(TPD4 p1076)*
 
@@ -399,7 +401,7 @@ A **pilot study** gives an idea of the size; statisticians should be consulted."
             },
             {
                 "title": "2. Measures of Central Tendency",
-                "content": """> **Average** "gives an idea about the location of the data whereas dispersion explains the variation within the data." *(TOP p704)*
+                "content": """> **Average:** "gives an idea about the location of the data whereas dispersion explains the variation within the data." *(TOP p704)*
 
 | Measure | Definition | Merits | Demerits *(TOP p705)* |
 | :--- | :--- | :--- | :--- |
@@ -422,7 +424,7 @@ A **pilot study** gives an idea of the size; statisticians should be consulted."
 
 * Mean = 50/10 = **5**; median = **5**; mode = **5**; range = **2-8**.
 
-**[NOTE]** TOP's first listing of these ages prints eleven values (an extra 7); its ordered list and table have the correct ten."""
+TOP's first listing of these ages prints eleven values (an extra 7); its ordered list and table have the correct ten."""
             },
             {
                 "title": "4. Measures of Variability",
@@ -436,9 +438,9 @@ A **pilot study** gives an idea of the size; statisticians should be consulted."
 
 **Mean deviation** = sum of (X - mean) / N *(TPD4 p1083)*. The sign must be ignored, otherwise the sum is zero (extra; TOP's table shows this sum as 0).
 
-> **Coefficient of variation** = SD x 100 / mean *(TPD4 p1083)*
+$$Coefficient of variation (CV) = SD × 100 / mean$$
 
-CV compares variability of **one character in two groups** with different magnitude, or **two characters in one group**, as a percentage. **Higher CV, greater variability.**"""
+CV *(TPD4 p1083)* compares variability of **one character in two groups** with different magnitude, or **two characters in one group**, as a percentage. **Higher CV, greater variability.**"""
             },
             {
                 "title": "5. Calculating Standard Deviation",
@@ -484,7 +486,7 @@ SD = square root of (28/10) = **1.67**.
 | 2.0-2.1 | 1 | 2.05 | 2.05 | 1.0 | 1.00 |
 | **Total** | **25** | | **26.25** | | **3.04** |
 
-**[WARNING]** The book prints 0.3 for the 1.6-1.7 row, totals 2.98, writes 2.90 in the formula and gives "SD = 0.124". That number is the **variance**: the square root was not taken. Recalculated: 3.04/24 = 0.127, SD = **0.36** (extra). Show the square root in the exam."""
+The book prints 0.3 for the 1.6-1.7 row, totals 2.98, writes 2.90 in the formula and gives "SD = 0.124". That number is the **variance**: the square root was not taken. Recalculated: 3.04/24 = 0.127, SD = **0.36** (extra). Show the square root in the exam."""
             },
             {
                 "title": "6. Normal Distribution",
@@ -584,7 +586,7 @@ If data are normal, the mean and SD describe them completely. Data that are not 
     * due to **chance or biological variation**: statistically **not significant**; or
     * due to **external factors**: statistically **significant** *(p1084)*.
 
-> "The statistical procedures used for these comparisons are called tests of significance." *(TOP p706)*"""
+> **Tests of significance:** "The statistical procedures used for these comparisons are called tests of significance." *(TOP p706)*"""
             },
             {
                 "title": "3. Classification",
@@ -603,7 +605,9 @@ Parametric tests are usually used to test a **difference** *(TPD4 p1084)*."""
                 "title": "4. Chi-square Test",
                 "content": """*(TPD4 p1084)* Nonparametric, unlike the Z and t tests. Developed by **Karl Pearson**.
 
-> **Chi-square = sum of (O - E)^2 / E**, where O = observed value and E = expected value.
+$$Chi-square = sum of (O - E)² / E$$
+
+where **O** = observed value and **E** = expected value.
 
 | Application | Use |
 | :--- | :--- |
@@ -623,7 +627,7 @@ Parametric tests are usually used to test a **difference** *(TPD4 p1084)*."""
 | **Two-way** | Two factors |
 | **Multiway** | Three or more |
 
-> **F = mean square between samples / mean square within samples** (variance ratio)
+$$F (variance ratio) = mean square between samples / mean square within samples$$
 
 * **Between samples:** sample means of all groups against the population mean.
 * **Within samples:** the text describes it as the difference between the means of different samples *(p1084)*. The usual meaning is the variation **inside** each sample (extra).

@@ -42,13 +42,17 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """*(TOP Reference, p371; read from the page image)*
+                "content": """*(TOP Reference, p371)*
 
-* **Incipient:** "Beginning to exist or coming to existence."
-* **Malocclusion:** "Such malposition and contact of maxillary and mandibular teeth as to interfere with the highest efficiency during excursive movements of jaws which are essential for mastication and normal functions."
-* **Incipient malocclusion:** "A incipient malocclusion may be defined as a condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship."
-* **Diagnosis:** "Diagnosis is the study and interpretation of data concerning a clinical problem in order to determine the presence or absence of an abnormality."
-* **Graber (1994):** "the goal of the diagnostic process is to produce a list of all the patient's problems and to state them clearly and concisely" *(p372)*."""
+> **Incipient:** "Beginning to exist or coming to existence."
+
+> **Malocclusion:** "Such malposition and contact of maxillary and mandibular teeth as to interfere with the highest efficiency during excursive movements of jaws which are essential for mastication and normal functions."
+
+> **Incipient malocclusion:** "A incipient malocclusion may be defined as a condition which shows a tendency to develop into a deviation from the normal dentofacial or occlusal relationship."
+
+> **Diagnosis:** "Diagnosis is the study and interpretation of data concerning a clinical problem in order to determine the presence or absence of an abnormality."
+
+> **Diagnosis (Graber, 1994):** "the goal of the diagnostic process is to produce a list of all the patient's problems and to state them clearly and concisely" *(p372)*"""
             },
             {
                 "title": "3. Types of Incipient Malocclusion",
@@ -136,7 +140,7 @@ CHAPTERS = [
 | **Cotton (butterfly) test**, cotton over the upper lip below the nostrils | Cotton **flutters down**; also detects unilateral nasal blocking | No flutter |
 | **Water test**, mouth filled with water | Retained with ease | Finds it difficult |
 
-**Speech difficulties indicating dental problems (Bell 1980)** *(Table 9.2, p379; read from the page image)*
+**Speech difficulties indicating dental problems (Bell 1980)** *(Table 9.2, p379)*
 
 | Speech sound | Type | Dental problem |
 | :--- | :--- | :--- |
@@ -150,7 +154,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Functional Assessment: Swallowing and Occlusal Interference",
-                "content": """**Differential diagnosis of swallowing types** *(TOP Reference, Table 9.3, p379; read from the page image)*
+                "content": """**Differential diagnosis of swallowing types** *(TOP Reference, Table 9.3, p379)*
 
 | Signs and symptoms | Infantile | Mature | Simple tongue thrust | Complex tongue thrust | Retained infantile |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -290,7 +294,7 @@ CHAPTERS = [
 2. After the permanent **maxillary incisors** begin to erupt: **age 6.5**.
 3. After the permanent **maxillary lateral incisors** begin to erupt: **age 7.5 to 8**.
 
-**Leighton's prediction (1971)** *(p382; read from the page image)*
+**Leighton's prediction (1971)** *(p382)*
 
 | Spacing in deciduous dentition | Chance of crowding in permanent dentition |
 | :--- | :--- |
@@ -331,7 +335,7 @@ CHAPTERS = [
                 "title": "6. Terminal Planes and Developing Occlusion",
                 "content": """By **3 years** the occlusion of the 20 primary teeth is usually established *(TOP Reference, p383)*.
 
-**Second primary molar relationship** *(Table 9.4, p384; read from the page image)*
+**Second primary molar relationship** *(Table 9.4, p384)*
 
 | Primary terminal plane | Initial permanent first molar occlusion | Final occlusion |
 | :--- | :--- | :--- |
@@ -368,7 +372,7 @@ Each column is a share of all children, so read the columns down; the final colu
 | **Supernumerary teeth** | About **0.3 percent** of children in the primary dentition |
 | **Ectopic eruption** | See definition below. Commonest at the **upper first permanent molar**, resorbing the deciduous second molar roots; also mandibular anteriors |
 
-**Ectopic eruption, definition:** "The situation where the erupting permanent tooth causes resorption of primary tooth due to improper direction of eruption can be termed as ectopic eruption." *(p387)*
+> **Ectopic eruption:** "The situation where the erupting permanent tooth causes resorption of primary tooth due to improper direction of eruption can be termed as ectopic eruption." *(p387)*
 
 **Functional malocclusion** *(p386-387)*: interferences prompt a reflex shift of the mandible to a position dictated by the cusps. Important because it can affect future growth and distort the alveolar arches."""
             },
@@ -379,7 +383,7 @@ Each column is a share of all children, so read the columns down; the final colu
 **Factors influencing drift**
 
 * **Crowding:** directly related to the rate and extent of drift. Little or none in an uncrowded arch; quick in a crowded arch.
-* **Tooth extracted** *(table, p386; read from the page image)*
+* **Tooth extracted** *(table, p386)*
 
 | Primary tooth extracted | Mesial drift | Distal drift |
 | :--- | :--- | :--- |
@@ -477,8 +481,9 @@ Each column is a share of all children, so read the columns down; the final colu
                 "title": "2. Definitions",
                 "content": """*(TPD4 Reference, p411)*
 
-* **Graber (1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
-* **Proffit and Ackerman (1980):** "the prevention of potential interference with occlusal development."
+> **Preventive orthodontics (Graber, 1966):** "the action taken to preserve the integrity of what appears to be normal occlusion at a specific time."
+
+> **Preventive orthodontics (Proffit and Ackerman, 1980):** "the prevention of potential interference with occlusal development."
 
 **Preventive or interceptive?** The same procedure can be either; the **timing** differs. Extracting a supernumerary tooth **before** it displaces others is preventive; extracting it **after** signs of malocclusion appear is interceptive. The definitions of `TOP Reference` are in the Chapter 35 topic on preventive and interceptive orthodontics.
 
@@ -579,7 +584,9 @@ Each column is a share of all children, so read the columns down; the final colu
             },
             {
                 "title": "8. Space Maintenance",
-                "content": """**Definition** *(TPD4 Reference, p416)*: "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
+                "content": """> **Space maintainer:** "Space maintainer is a device used to maintain the space created by the loss of a deciduous tooth." *(TPD4 Reference, p416)*
+
+Loss leads to drifting, abnormal axial inclination, spacing and midline shift. Full details are in Chapter 35.
 
 **Factors affecting planning** *(p416)*: time elapsed since tooth loss; dental age; thickness of bone covering the unerupted teeth; sequence of eruption; delayed eruption of permanent teeth; congenital absence of a permanent tooth.
 
@@ -669,9 +676,11 @@ Each column is a share of all children, so read the columns down; the final colu
                 "title": "2. Definitions",
                 "content": """*(TPD4 Reference, p418)*
 
-* **American Association of Orthodontists:** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
-* **Graber:** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
-* **Ackerman and Proffit (1980):** "Elimination of existing interferences with the key factors involved in the development of the dentition."
+> **Interceptive orthodontics (American Association of Orthodontists):** "That phase of the science and art of orthodontics employed to recognize and eliminate potential irregularities and malpositions in the developing dentofacial complex."
+
+> **Interceptive orthodontics (Graber):** "Measures undertaken to intercept a malocclusion that has already developed or is developing, and the goal is to restore a normal function."
+
+> **Interceptive orthodontics (Ackerman and Proffit, 1980):** "Elimination of existing interferences with the key factors involved in the development of the dentition."
 
 **TOP's concept** *(TOP Reference, p412)*: it revolves around **minor problems** during development of the dentition which, if untreated, may increase in complexity. Procedures start once the problem is detected, at an early stage, so it is the **secondary level of prevention**. Common problems: space regaining, crowding, crossbites, midline diastemas and orthopedic guidance."""
             },
@@ -749,7 +758,7 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
                 "title": "6. Control of Habits and Space Regaining",
                 "content": """**Habits** *(TPD4 Reference, p421)*: actions involving the teeth and other oral or perioral structures, "repeated often enough to have a profound and deleterious effect on the dentofacial structures." Details in Chapter 30.
 
-**Chart of common habits** *(Fig. 32.20, p421; read from the page image)*
+**Chart of common habits** *(Fig. 32.20, p421)*
 
 | Habit | Clinical features | Management shown |
 | :--- | :--- | :--- |
@@ -1006,18 +1015,18 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
             },
             {
                 "title": "2. Definitions and Classification",
-                "content": """**TPD4:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." *(TPD4 Reference, p418)*
+                "content": """> **Anterior crossbite:** "Anterior cross bite is a condition in which one or more maxillary anterior teeth are in lingual relation to the mandibular teeth." *(TPD4 Reference, p418)*
 
-**TOP:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." *(TOP Reference, p419)*
+> **Anterior crossbite:** "An anterior crossbite is an abnormal labiolingual relationship between one or more maxillary and mandibular anterior teeth while a posterior crossbite is an abnormal buccolingual relationship of a tooth or teeth in the maxilla or mandible, or both, when the two dental arches are brought into a centric occlusion." *(TOP Reference, p419)*
 
 **Classification**
 
 * **TPD4** *(p418)*, anterior: **dentoalveolar, functional, skeletal**.
-* **TOP** *(p419, chart read from the page image)*: anterior or posterior; unilateral or bilateral; true or functional; combination of the above."""
+* **TOP** *(p419)*: anterior or posterior; unilateral or bilateral; true or functional; combination of the above."""
             },
             {
                 "title": "3. Etiology",
-                "content": """May be dental, skeletal or a combination *(TOP Reference, Table 9.6, p420; read from the page image)*
+                "content": """May be dental, skeletal or a combination *(TOP Reference, Table 9.6, p420)*
 
 | Anterior crossbite | Posterior crossbite |
 | :--- | :--- |
@@ -1182,13 +1191,13 @@ Carpezza (1997) calls it **supervised neglect** if incipient malocclusions are n
             },
             {
                 "title": "2. Definition",
-                "content": """**Maxillary midline diastema:** "a space greater than 0.5 mm between the proximal surfaces of adjacent teeth." *(TOP Reference, p426)*
+                "content": """> **Maxillary midline diastema:** "a space greater than 0.5 mm between the proximal surfaces of adjacent teeth." *(TOP Reference, p426)*
 
 A common complaint. Incidence varies culturally, racially and with age."""
             },
             {
                 "title": "3. Etiology and Treatment Plan",
-                "content": """*(TOP Reference, Table 9.7, p425; read from the page image)*
+                "content": """*(TOP Reference, Table 9.7, p425)*
 
 | Etiology | Treatment plan |
 | :--- | :--- |

@@ -41,8 +41,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition",
-                "content": """* **Operative dentistry (TPD4 Reference, p575):** "Operative dentistry is the art and science of the diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function, and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient."
-* **Pediatric operative dentistry** is "a dynamic combination of ever improving materials and new techniques" *(TPD4 p575)*.
+                "content": """> **Operative dentistry:** "Operative dentistry is the art and science of the diagnosis, treatment, and prognosis of defects of teeth that do not require full coverage restorations for correction. Such treatment should result in the restoration of proper tooth form, function, and esthetics while maintaining the physiologic integrity of the teeth in harmonious relationship with the adjacent hard and soft tissues, all of which should enhance the general health and welfare of the patient." *(TPD4 Reference, p575)*
+
+> **Pediatric operative dentistry:** "a dynamic combination of ever improving materials and new techniques" *(TPD4 p575)*
 * **GV Black, 1924:** outlined several steps for preparing carious permanent teeth for amalgam. The same steps are used in primary teeth, slightly modified *(TPD4 p575)*."""
             },
             {
@@ -68,7 +69,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. General and Crown Differences",
-                "content": """TPD4 rows are from Table 44.1 *(p576-577)*; TOP rows are from Table 7.1 *(p281-282, read from page images)*.
+                "content": """TPD4 rows are from Table 44.1 *(p576-577)*; TOP rows are from Table 7.1 *(p281-282)*.
 
 | Feature | Primary | Permanent | Source |
 | :--- | :--- | :--- | :--- |
@@ -381,14 +382,21 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions of the Forms",
-                "content": """* **Outline form (TPD4 Reference, p578):** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces."
-* **Primary resistance form (TPD4 p578):** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth."
-* **Resistance form (TOP Reference, p287):** "It is the shape given to the cavity to enable the tooth as well as the restoration to withstand the stresses of mastication to which it is subjected."
-* **Primary retention form (TPD4 p578):** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces."
-* **Retention form (TOP p288):** "It is comprised of those factors of cavity design that prevent the restoration from being displaced."
-* **Convenience form (TPD4 p578):** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth."
-* **Convenience form (TOP p288):** "It includes shaping the cavity to facilitate access for instrumentation, for condensation, adaptation and finishing."
-* **Finishing the enamel walls (TOP p288):** "It is the further development of specific cavosurface design and degree of smoothness that will bring about the maximum effectiveness of the restorative material being used." """
+                "content": """> **Outline form:** "the location that the peripheries of the completed tooth preparation will occupy on tooth surfaces." *(TPD4 Reference, p578)*
+
+> **Primary resistance form:** "That shape and placement of the preparation walls that best enable both the restoration and the tooth to withstand, without fracture, masticatory forces delivered principally in the long axis of the tooth." *(TPD4 p578)*
+
+> **Resistance form:** "It is the shape given to the cavity to enable the tooth as well as the restoration to withstand the stresses of mastication to which it is subjected." *(TOP Reference, p287)*
+
+> **Primary retention form:** "It is that shape or form of the conventional preparation that resist displacement or removal of the restoration from tipping or lifting forces." *(TPD4 p578)*
+
+> **Retention form:** "It is comprised of those factors of cavity design that prevent the restoration from being displaced." *(TOP p288)*
+
+> **Convenience form:** "That shape or form of the preparation that provides for adequate observation, accessibility, and ease of operation in preparing and restoring the tooth." *(TPD4 p578)*
+
+> **Convenience form:** "It includes shaping the cavity to facilitate access for instrumentation, for condensation, adaptation and finishing." *(TOP p288)*
+
+> **Finishing the enamel walls:** "It is the further development of specific cavosurface design and degree of smoothness that will bring about the maximum effectiveness of the restorative material being used." *(TOP p288)*"""
             },
             {
                 "title": "3. Steps of Tooth Preparation",
@@ -499,7 +507,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Iatrogenic Factors Affecting the Pulp",
-                "content": """*(TOP Reference, p289, Table 7.2b; read from page image)*
+                "content": """*(TOP Reference, p289, Table 7.2b)*
 
 | Factor | Effect | Prevention |
 | :--- | :--- | :--- |
@@ -517,7 +525,7 @@ CHAPTERS = [
 | **Polishing** | Frictional heat | Wet field |
 | **Orthodontic treatment** | Apical vessels disturbed; severe cases, necrosis | Force below **50 to 70 g** |
 
-**Unsure:** the high speed pressure limit reads "12 ounces" on the scan but is larger than the low speed limit and carries a pen mark over the digit. Check another copy before quoting it."""
+**Print note:** the two pressure limits are probably exchanged, because high speed needs the lighter pressure (extra). Check another book before quoting them."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
@@ -854,7 +862,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
 
 | Tooth | Clamp (TOP p294) |
 | :--- | :--- |
-| Partially erupted permanent molar | "154A" as it reads on the scan (**unsure**), 8A Ivory |
+| Partially erupted permanent molar | "154A" as printed, probably 14A; 8A Ivory |
 | Fully erupted permanent molar | 14, 8 Ivory |
 | Second primary molar | 26, 27 SS White; 3 Ivory |
 | First primary molar, bicuspid, permanent canine | 2, 2A Ivory |
@@ -871,7 +879,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "5. Clamp Chart (TPD4 p583, Fig 44.10)",
-                "content": """*(Read from page image)*
+                "content": """
 
 | Clamp | Use |
 | :--- | :--- |
@@ -897,7 +905,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "6. Punching the Holes in the Primary Dentition",
-                "content": """The dam is routinely placed over **c, d, e**. Marking is by this method or by a ready template *(TOP Reference, p294-295; read from page image)*.
+                "content": """The dam is routinely placed over **c, d, e**. Marking is by this method or by a ready template *(TOP Reference, p294-295)*.
 
 | Step | Maxillary arch | Mandibular arch |
 | :--- | :--- | :--- |
@@ -933,7 +941,7 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
                 "content": """*(TPD4 Reference, p587-588)*
 
 * **Quick dam or Insta-dam:** pre-attached frame; easy; quick; radiographs simpler; rectangle or circle.
-* **InstaDam steps (TPD4 p587, Fig 44.20, read from page image; the maker calls it a 9 second system):**
+* **InstaDam steps (TPD4 p587, Fig 44.20; the maker calls it a 9 second system):**
   1. Preframed dam, bubblegum flavor, choice of colors.
   2. Punch a hole on the bigger side, which is the working side. Engage the clamp wings in the hole. An autoclavable stick in the prepunched holes of the frame acts as a handle while placing suction or taking radiographs.
   3. Engage the forceps in the clamp and carry the whole assembly to the mouth.
@@ -1042,9 +1050,11 @@ Patient acceptance; poorly retentive clamps; tissue trauma; frame pressure marks
             },
             {
                 "title": "2. Definitions",
-                "content": """* **Matricing (TPD4 Reference, p579):** "Matricing is a procedure whereby a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix."
-* **Matricing (TOP Reference, p297):** "Matricing is the procedure whereby a temporary wall is created opposite to axial walls, surrounding areas of tooth structure that were lost during preparation."
-* **Wedge (TPD4 p580-581):** "a piece of wood, metal, etc., one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways." """
+                "content": """> **Matricing:** "Matricing is a procedure whereby a temporary wall is created opposite the axial wall surrounding the areas of tooth structure lost during preparation. The appliance used for building these walls is called matrix." *(TPD4 Reference, p579)*
+
+> **Matricing:** "Matricing is the procedure whereby a temporary wall is created opposite to axial walls, surrounding areas of tooth structure that were lost during preparation." *(TOP Reference, p297)*
+
+> **Wedge:** "a piece of wood, metal, etc., one end of which is an acute angled edge formed by two converging planes used to tighten or exert force in various ways." *(TPD4 p580-581)*"""
             },
             {
                 "title": "3. Rationale, Functions and Requirements",
@@ -1199,7 +1209,8 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
             },
             {
                 "title": "2. Definition and History",
-                "content": """* **Definition (TPD4 Reference, p589):** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue."
+                "content": """> **Air abrasion:** "Air abrasion can be best described as a pseudomechanical, nonrotary method of cutting and removing dental hard tissue." *(TPD4 Reference, p589)*
+
 * **Synonyms:** micro air-abrasion, kinetic cavity preparation *(TPD4 p589)*.
 * **TOP Reference, p297:** fine particles of powder fired at high speed in a controlled manner instead of high and low speed drills.
 * **History (TPD4 p588):** Dr **Robert Black**, Corpus Christi, Texas, 1940s; **1951** Airdent unit (SS White).
@@ -1231,7 +1242,7 @@ A wedge should press the band to healthy tooth through its entire buccolingual l
             },
             {
                 "title": "4. Procedure",
-                "content": """*(TPD4 Reference, p589 flowchart; read from page image)*
+                "content": """*(TPD4 Reference, p589 flowchart)*
 
 1. Preoperative radiograph for interproximal caries.
 2. Isolate, preferably with rubber dam.

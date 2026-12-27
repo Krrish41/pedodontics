@@ -98,7 +98,7 @@ Severe is **5 mm or more** in the workshop system; the "greater than" signs look
             },
             {
                 "title": "6. How the Diseases Are Linked",
-                "content": """*(TPD4 flowchart, p747; read from the page image)*
+                "content": """*(TPD4 flowchart, p747)*
 
 * **Health + plaque** gives **gingivitis**.
 * Gingivitis + **hormones** gives puberty gingivitis; + **drug therapy** gives gingival overgrowth; + **stress, smoking and other factors** gives necrotizing ulcerative gingivitis and periodontitis.
@@ -262,7 +262,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
 * **Heredity:** family aggregation, commoner in females.
 * **Neutrophils** with diminished chemotaxis and phagocytosis.
 
-**Model of destruction** *(TOP Fig. 13.7, p679; read from the page image)*: PMN dysfunction, susceptibility to infection, *A. actinomycetemcomitans*, leukotoxins met by antibody (with serum amplification and neutralization), local PMN and macrophage destruction, accelerated disease.
+**Model of destruction** *(TOP Fig. 13.7, p679)*: PMN dysfunction, susceptibility to infection, *A. actinomycetemcomitans*, leukotoxins met by antibody (with serum amplification and neutralization), local PMN and macrophage destruction, accelerated disease.
 
 **Differential diagnosis** of early bone and tooth loss *(TOP p680)*: hypophosphatasia, Papillon-Lefevre syndrome, histiocytosis X, neutropenia, cyclic neutropenia."""
             },
@@ -376,7 +376,7 @@ TPD4 p745 on the localized form: moderate plaque, little inflammation but **blee
             },
             {
                 "title": "2. Suspected Pathogens in Localized Early-Onset Periodontitis",
-                "content": """*(TPD4 Table 59.3, p748; read from the page image)*
+                "content": """*(TPD4 Table 59.3, p748)*
 
 | Organism | More prevalent in disease | Less in health or gingivitis | More in active sites | Falls with treatment |
 | :--- | :--- | :--- | :--- | :--- |
@@ -695,7 +695,7 @@ They reduce the **host response** and raise susceptibility to bone loss and toot
                 "title": "2. History before the Examination",
                 "content": """Involve **both the child or adolescent and the parents or guardians** of minors *(TPD4 p751)*.
 
-| Step *(TPD4 chart, p751; read from the page image)* | Ask |
+| Step *(TPD4 chart, p751)* | Ask |
 | :--- | :--- |
 | **Reason for attendance** | Routine check, referral, or a problem |
 | **Presenting complaint** | Nature, onset, duration, severity |
@@ -705,7 +705,7 @@ They reduce the **host response** and raise susceptibility to bone loss and toot
             },
             {
                 "title": "3. Basic Periodontal Examination",
-                "content": """**Index teeth: 16, 11, 26 / 46, 31, 36.** Record the **worst finding**. **Codes 0-2 only at 7-11 years** *(TPD4 Fig. 59.2, p751; read from the page image)*.
+                "content": """**Index teeth: 16, 11, 26 / 46, 31, 36.** Record the **worst finding**. **Codes 0-2 only at 7-11 years** *(TPD4 Fig. 59.2, p751)*.
 
 | Code | Finding | Treatment need |
 | :--- | :--- | :--- |

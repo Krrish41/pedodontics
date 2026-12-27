@@ -52,7 +52,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification",
-                "content": """### Diagnostic Aids of Caries Used in Pediatric Dentistry *(TPD4 Reference, p536; read from page image)*
+                "content": """### Diagnostic Aids of Caries Used in Pediatric Dentistry *(TPD4 Reference, p536)*
 | Group | Conventional methods |
 | :--- | :--- |
 | **Visual** | Eyes; magnifying lens |
@@ -71,7 +71,7 @@ CHAPTERS = [
 | **Lasers** | DIAGNOdent; Midwest Caries ID; dye enhanced laser fluorescence; D-Carie mini |
 | **Miscellaneous** | Species specific monoclonal antibodies; intraoral television camera; infrared thermography |
 
-### Table 5.7: Methods of Caries Detection *(TOP Reference, p204; read from page image)*
+### Table 5.7: Methods of Caries Detection *(TOP Reference, p204)*
 | In vivo | In vitro |
 | :--- | :--- |
 | 1. Visual examination | **Single tooth measurements:** chemical analysis |
@@ -91,7 +91,7 @@ CHAPTERS = [
 * Lussi, Whitehead, Wilson and Ricketts: not an ideal means, as most lesions go undetected.
 * Criteria: **white spot, discolouration and frank cavitation** *(TOP Reference, p203)*.
 
-### ICDAS: International Caries Detection and Assessment System *(TPD4 p536; read from page image)*
+### ICDAS: International Caries Detection and Assessment System *(TPD4 p536)*
 Proposed in **2002**; 'continues to remain the leading international system for caries diagnosis even today' (ICDAS, 2013).
 
 | Code | Finding |
@@ -467,7 +467,7 @@ TACT is effective for recurrent caries (printed 'primary stimulated recurrent ca
 * **Working:** a small laser gives **655 nm** red light, carried to one of **two tips** (pits and fissures; smooth surfaces). The tip both **emits** the excitation light and **collects** the fluorescence; the value shows on **two LED displays** *(TPD4 p539-540)*. The figure also shows an acoustic signal *(p540)*.
 * **Scale:** **0 to 99**, higher means more caries *(TPD4 p540)*; TOP gives **-9 to 99**, with -9 the healthiest *(TOP p206)*.
 
-### Diagnostic Interpretation *(TPD4 p540; read from page image)*
+### Diagnostic Interpretation *(TPD4 p540)*
 | Signal | Inference |
 | :--- | :--- |
 | **0-4** | No caries, or histological caries limited to the **outer half of enamel** |
@@ -626,7 +626,7 @@ TACT is effective for recurrent caries (printed 'primary stimulated recurrent ca
 | **Reading** | **0 to 9**, directly proportional to demineralization | **Colored lights** |
 | **Comment** | - | Small, handy, accurate; but limited to the size of the probe, technique sensitive, and does not show arrested or active status |
 
-### Values of the Caries Meter *(TPD4 p540; read from page image)*
+### Values of the Caries Meter *(TPD4 p540)*
 | Light | Electric impedance (K) | Status of tooth | Recommended treatment |
 | :--- | :--- | :--- | :--- |
 | **Green** | Above 600 K | No caries | No treatment |

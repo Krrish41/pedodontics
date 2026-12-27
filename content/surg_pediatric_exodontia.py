@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Contraindications of extraction in children; (b) Pre-extraction radiograph; (c) What are the pediatric considerations in oral surgery? (*TOP p482*).
 * **Brief Answers (2 Marks each):** (1) Define ideal extraction; (2) Two absolute contraindications; (3) Rubber band extraction; (4) Waiting time after irradiation; (5) Diet advice for a diabetic child.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Ideal tooth extraction (TPD4):** "The ideal tooth extraction is the procedure of painless removal of whole tooth, or root with minimum trauma to soft tissue and hard tissue so that the wound heals uneventfully and with no postoperative problem." *(TPD4 Reference, p791)*
 
 > **Ideal extraction (TOP):** "An ideal extraction is the painless removal of the whole tooth or root or the remaining portion of the tooth with minimal trauma to the investing tissues, so that the wound heals uneventfully and no future problems are created." *(TOP Reference, p478)*
@@ -98,7 +98,7 @@ CHAPTERS = [
 
 **Rubber band extraction** can be done in these cases: a rubber band is tied around the tooth and the tooth slowly extrudes out of the socket.
 
-[NOTE] **Tumors, two statements to keep apart.** TPD4 lists teeth involved in tumors or cysts as an *indication* (p792); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated."""
+**Tumors, two statements to keep apart.** TPD4 lists teeth involved in tumors or cysts as an *indication* (p792); TOP lists malignancy as a *contraindication* (p478). Both agree that teeth are extracted *before* the jaw is irradiated."""
             },
             {
                 "title": "4. Preoperative Assessment, Radiographs and Anesthesia",
@@ -430,7 +430,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 
 **Short form in TOP:** all anteriors, labial pressure with mesial rotation and out to the labial; all molars, lingual then greater buccal pressure and out to the buccal *(TOP p481)*.
 
-[NOTE] **Mandibular molars in TOP:** the same paragraph calls any rotary motion contraindicated and then delivers the loosened tooth with a counterclockwise rotation. Read it as: do not rotate to *loosen*; a turn is used only to deliver a tooth that is already loose (this reading is added)."""
+**Mandibular molars in TOP:** the same paragraph calls any rotary motion contraindicated and then delivers the loosened tooth with a counterclockwise rotation. Read it as: do not rotate to *loosen*; a turn is used only to deliver a tooth that is already loose (this reading is added)."""
             },
             {
                 "title": "5. Protecting the Permanent Tooth",
@@ -550,7 +550,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 2. **Mild bleeding:** hold **hot salt water** in the mouth until it cools to body temperature; refill and repeat until **1 pint** has been used.
 3. **Bleeding not controlled by pressure:** suspect the **alveolar vessels**. Pack the socket with (a) adrenaline on gauze, (b) thrombin on gauze, or (c) **gel foam dipped in thrombin**: needs no removal and prevents secondary hemorrhage.
 
-[NOTE] A small child cannot safely hold hot water. Test the temperature first (safety remark added)."""
+A small child cannot safely hold hot water. Test the temperature first (safety remark added)."""
             },
             {
                 "title": "4. Immediate Care of the Socket",
@@ -588,7 +588,7 @@ Cutting the tooth apart: multirooted deciduous or permanent teeth with **diverge
 
 **For the parent:** reinforce the same advice; light meal, no hard food; analgesic if the extraction was traumatic; antibiotic if the area was infected; **blood on the pillow** next day is slight oozing mixed with saliva; call if undue symptoms develop.
 
-[NOTE] **Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD4 says no rinsing on the first day (p799). The 24 hour rule satisfies all three."""
+**Rinsing, as printed:** TOP says no mouthwash for 6 hours (p481) and no rinsing for 24 hours (p482); TPD4 says no rinsing on the first day (p799). The 24 hour rule satisfies all three."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",

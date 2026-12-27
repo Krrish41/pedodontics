@@ -46,12 +46,13 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Bacterial dental plaque** (WHO 1978) | "a specific but highly variable structural entity resulting from colonization and growth of microorganism consisting of various species and strains embedded on an extracellular matrix." | TPD4 p326 |
-| **Dental plaque** | "the nonmineralized microbial accumulation that adheres tenaciously to tooth surfaces, restorations, and prosthetic appliances; shows structural organization with predominance of filamentous forms; and is composed of an organic matrix derived from salivary glycoproteins and extracellular microbial products and cannot be removed by rinsing or water spray." | TPD4 p326 |
-| **Plaque control** | "Plaque control is the removal of plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces." | TPD4 p326 |
-| **Disclosing solution** | "It is a preparation in liquid, tablet, or lozenges that contains a dye or other coloring agent used to identify bacterial plaque deposits for instruction, evaluation, and research." | TPD4 p327 |"""
+                "content": """> **Bacterial dental plaque (WHO, 1978):** "a specific but highly variable structural entity resulting from colonization and growth of microorganism consisting of various species and strains embedded on an extracellular matrix." *(TPD4 p326)*
+>
+> **Dental plaque:** "the nonmineralized microbial accumulation that adheres tenaciously to tooth surfaces, restorations, and prosthetic appliances; shows structural organization with predominance of filamentous forms; and is composed of an organic matrix derived from salivary glycoproteins and extracellular microbial products and cannot be removed by rinsing or water spray." *(TPD4 p326)*
+>
+> **Plaque control:** "Plaque control is the removal of plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces." *(TPD4 p326)*
+>
+> **Disclosing solution:** "It is a preparation in liquid, tablet, or lozenges that contains a dye or other coloring agent used to identify bacterial plaque deposits for instruction, evaluation, and research." *(TPD4 p327)*"""
             },
             {
                 "title": "3. Types of Plaque and Why They Matter",
@@ -86,7 +87,7 @@ Plaque is **supragingival** or **subgingival** by its position on the tooth.
                 "title": "5. Disclosing Agents",
                 "content": """**Indications** *(TPD4 p327)*: patient education; instruction about plaque control; self-assessment by the patient; evaluation of plaque control measures; assessment of the clinician; preparation of plaque indices.
 
-### Formulations *(TPD4 p327; read from page image)*
+### Formulations *(TPD4 p327)*
 | Name | Preparation |
 | :--- | :--- |
 | **Skinner solution** | Diluted tincture of iodine; water 15.0 mL |
@@ -173,14 +174,14 @@ Plaque is **supragingival** or **subgingival** by its position on the tooth.
             },
             {
                 "title": "2. Definition and History",
-                "content": """> "A dentifrice is a substance used with a toothbrush to remove bacterial plaque, material alba, and debris from the gingiva and teeth for cosmetic and sanitary prevention and therapeutic purposes." *(TPD4 Reference, p328)*
+                "content": """> **Dentifrice:** "A dentifrice is a substance used with a toothbrush to remove bacterial plaque, material alba, and debris from the gingiva and teeth for cosmetic and sanitary prevention and therapeutic purposes." *(TPD4 Reference, p328)*
 
 * **Ebers Papyrus**, Egyptian medical manual of about **1500 BC**, mentions dentifrice.
 * **Hippocrates** was the first to recommend dentifrices *(TPD4 p328)*."""
             },
             {
                 "title": "3. Composition",
-                "content": """*(TPD4 Reference, p328; table read from page image)*
+                "content": """*(TPD4 Reference, p328)*
 
 | Component | Percent | Use | Example |
 | :--- | :--- | :--- | :--- |
@@ -323,7 +324,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
 | **Head** | Working part; tufts of bristles or filaments |
 | **Shank** | Connects head and handle |
 
-| ADA specification *(TPD4 p330; read from page image)* | Value |
+| ADA specification *(TPD4 p330)* | Value |
 | :--- | :--- |
 | **Length** | 1 to 1.25 inches |
 | **Width** | 5/16 to 3/8 inch |
@@ -480,7 +481,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
             },
             {
                 "title": "2. The Techniques",
-                "content": """*(TPD4 Reference, p335; table read from page image)*
+                "content": """*(TPD4 Reference, p335)*
 
 | Method | Bristle placement | Motion | Advantages and disadvantages |
 | :--- | :--- | :--- | :--- |
@@ -497,7 +498,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
             },
             {
                 "title": "3. When to Brush: Jenkins Concept",
-                "content": """*(TPD4 Reference, p332, p344; graph read from page image)*
+                "content": """*(TPD4 Reference, p332, p344)*
 
 * Jenkins suggested that brushing **before a meal is optimal**.
 * **Reason:** saliva is a good **remineralizing agent**; it neutralizes and buffers the low pH caused by acidic foods and fermentable carbohydrates. Brushing **after** meals may remove saliva and reduce remineralization.
@@ -628,7 +629,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
             },
             {
                 "title": "3. Technique of Flossing",
-                "content": """### General Application *(TPD4 p337; flowchart read from page image)*
+                "content": """### General Application *(TPD4 p337)*
 1. In healthy, properly contoured tissue the floss can go **2 to 3 mm below the tip of the papilla** without damage.
 2. Hold it firmly in a **diagonal or oblique** position.
 3. Guide it past the contact with a **gentle motion**.
@@ -642,7 +643,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
 3. Use a gentle **zig-zag** motion. Do not snap. Contour around the side of the tooth.
 4. Slide up and down and under the gumline; a clean section for each tooth.
 
-### Circle Method *(TPD4 p337, p338; steps read from page image)*
+### Circle Method *(TPD4 p337, p338)*
 1. Take about **10 to 12 inches**; make a circle, about the size of an **orange**, that fits the fingers without the thumbs.
 2. **Double knot** it so that it does not slip; keep the knot to the left of the working area.
 3. Place the middle, ring and little fingers of both hands inside and keep it taut.
@@ -697,7 +698,8 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
                 "title": "6. Oral Irrigation",
                 "content": """*(TPD4 Reference, p339-340)*
 
-* **Definition:** "Irrigation is the targeted application of a pulsated or steady stream of water or other irrigant for a cleansing and therapeutic purpose which can be done by the patient or the clinician."
+> **Oral irrigation:** "Irrigation is the targeted application of a pulsated or steady stream of water or other irrigant for a cleansing and therapeutic purpose which can be done by the patient or the clinician."
+
 * Cleans adherent bacteria and debris more effectively than brush and rinse; useful around **orthodontic appliances and fixed prostheses**.
 * As an adjunct to brushing it slows plaque and calculus and reduces gingival inflammation.
 * **Target:** loosely attached **subgingival** plaque.
@@ -812,7 +814,7 @@ For current guideline amounts (smear to 3 years, pea size later) see the Fluorid
 * **Spectrum:** gram-positive and gram-negative bacteria, yeasts, dermatophytes, some lipophilic viruses.
 * **Dose effect:** low concentration **bacteriostatic**, high concentration **bactericidal**.
 
-### Antibacterial Action *(flowchart read from page image)*
+### Antibacterial Action
 1. The bacterial cell is **negatively** charged.
 2. Cationic chlorhexidine is rapidly attracted and adsorbs to phosphate-containing compounds.
 3. The integrity of the cell membrane is altered.
@@ -828,7 +830,7 @@ Binds to teeth, mucosa, pellicle and saliva. After one rinse **saliva is antibac
 2. **Adsorption of plaque:** binds the bacterial surface in sublethal amounts.
 3. **Formation of plaque:** precipitates agglutination factors in saliva and displaces calcium from the matrix.
 
-> "Substantivity is the ability of an agent to be retained in the oral cavity and slowly released in its active form over an extended period of time." *(TPD4 p341)*
+> **Substantivity:** "Substantivity is the ability of an agent to be retained in the oral cavity and slowly released in its active form over an extended period of time." *(TPD4 p341)*
 
 **Disadvantages:** yellowish staining of teeth; alteration in taste."""
             },

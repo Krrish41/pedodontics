@@ -50,24 +50,24 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Nowak's classification (*TOP p544*); (b) Parental attitudes to handicap (*TOP p553*); (c) Reasons for inadequate dental care.
 * **Brief Answers (2 Marks each):** (1) Dental handicap; (2) Intrinsic handicap (*TOP p544*); (3) Disability versus handicap; (4) WHO definition; (5) Overprotection and underprotection.
 
-[NOTE] The 4th edition replaces "handicapped" with **"differently-abled"** in the chapter title, the definitions and the classifications *(TPD4 p889-893)*. The 3rd edition and TOP print "handicapped"; know both words for the viva.
-
-### Formal Verbatim Definitions
+### Definitions
 > **Disability (TPD4):** "Disability represents a departure from the norm in terms of individual performance." *(TPD4 Reference, p890)*
 
 > **Handicap (TPD4):** "Handicap is a social phenomenon, representing the social and environmental consequences for the individual stemming from the presence of impairment and disability." *(TPD4 Reference, p890)*
 
-> **Special health care needs, AAPD 2013 (TPD4):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, healthcare intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Healthcare for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." *(TPD4 Reference, p890)*
+> **Special health care needs (AAPD, 2013):** "any physical, developmental, mental, sensory, behavioral, cognitive, or emotional impairment or limiting condition that requires medical management, healthcare intervention, and/or use of specialized services or programs. The condition may be congenital, developmental, or acquired through disease, trauma, or environmental cause and may impose limitations in performing daily self-maintenance activities or substantial limitations in a major life activity. Healthcare for individuals with special needs requires specialized knowledge acquired by additional training, as well as increased awareness and attention, adaptation, and accommodative measures beyond what are considered routine." *(TPD4 Reference, p890)*
 
-> **Differently-abled child, American Public Health Association (TPD4):** "A child who cannot within limits play, learn, work, or do things other children of his age can do; he is hindered in achieving his full physical, mental, and social potentialities." *(TPD4 Reference, p890)*
+> **Differently-abled child (American Public Health Association):** "A child who cannot within limits play, learn, work, or do things other children of his age can do; he is hindered in achieving his full physical, mental, and social potentialities." *(TPD4 Reference, p890)*
 
-> **Differently-abled child, WHO (TPD4):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational, and vocational nature." *(TPD4 Reference, p890)*
+> **Differently-abled child (WHO):** "One who over an appreciable period of time is prevented by physical or mental conditions from full participation in the normal activities of their age group including those of social, recreational, educational, and vocational nature." *(TPD4 Reference, p890)*
 
-> **Handicapped person, WHO (TOP):** "one who over an appreciable period is prevented by physical or mental conditions from full participation in the normal activities of their age groups including those of a social, recreational, educational, and vocational nature." *(TOP Reference, p542)*
+> **Handicapped person (WHO):** "one who over an appreciable period is prevented by physical or mental conditions from full participation in the normal activities of their age groups including those of a social, recreational, educational, and vocational nature." *(TOP Reference, p542)*
 
-> **Dental handicap, AAPD 1996 (TPD4):** "A person should be considered dentally differently-abled if pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p890)*. *TOP (p542)* words the first item as "growth and energy needs".
+> **Dental handicap (AAPD, 1996):** "A person should be considered dentally differently-abled if pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p890)*
 
-> **Disabled person, Americans Disabilities Act of 1990 (TPD4):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." *(TPD4 Reference, p890)*"""
+> **Disabled person (Americans Disabilities Act of 1990):** "An individual is disabled if the person has a physical or mental impairment that substantially limits one or more major life activities; has a record of such an impairment; is regarded as having such as impairment." *(TPD4 Reference, p890)*
+
+The 4th edition replaces "handicapped" with **"differently-abled"** in the chapter title, the definitions and the classifications *(TPD4 p889-893)*. The 3rd edition and TOP print "handicapped"; know both words for the viva. In the AAPD definition of a dental handicap TOP writes "growth and energy needs" *(TOP Reference, p542)*."""
             },
             {
                 "title": "2. Why Dental Care Is Inadequate",
@@ -112,7 +112,7 @@ Many dentists are reluctant because of lack of knowledge about the disabilities,
 | **9. Malignant disorders** | Leukemia | Leukemia |
 
 ### Agerholm (1975) *(TPD4 p893; TOP p542)*
-> "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." *(TPD4 Reference, p893)*
+> **Intrinsic and extrinsic handicap:** "An intrinsic handicap is one from which the person cannot be separated, while an extrinsic handicap is one from which the person can be removed, for example, social deprivation." *(TPD4 Reference, p893)*
 
 ### New Classification, for Convenience of Management *(TPD4 p893; TOP p543)*
 1. **Developmentally disabled** child.
@@ -170,7 +170,7 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
 1. **Understand the condition.** Assess the dental needs, and the ability and willingness to cooperate, by history and clinical examination. Elicit the level of communication and intelligence, and the past medical and dental history. Judge the ease of operating.
 2. **Relationship.** Usually three-way (dentist, child, parent). In the handicapped child a fourth or fifth party may join, e.g. the headmaster or headmistress of a residential special school.
 3. **Modify the plan** to the nature of the handicap. In mental retardation the accompanying relative helps decide the care.
-4. **Attitudes** of parents, society, patient and dentist (section 5)."""
+4. **Attitudes** of parents, society, patient and dentist (see "Attitudes")."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -273,7 +273,7 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
             },
             {
                 "title": "3. Disabled Accessibility Guidelines",
-                "content": """*(Table on TPD4 Reference, p892; read from the page image)*
+                "content": """*(Table on TPD4 Reference, p892)*
 
 | Building feature | Gradient | Length | Width | Surface, other specifics |
 | :--- | :--- | :--- | :--- | :--- |
@@ -291,7 +291,7 @@ It must always be positive. Reasons for a negative attitude: (a) lack of educati
 | **Elevator** | Flat | Not given | 54 x 68 inches | Nonskid; call and control box 48 inches high, includes incised letters |
 | **Operatory** | Flat, 8 x 10 feet | Standard | 32 to 36 inch door | Nonskid; rotating or movable chair; drill and suction |
 
-[NOTE] TPD4 prints "Neat latch" for signs; "near" is the probable reading."""
+TPD4 prints "Neat latch" for signs; "near" is the probable reading."""
             },
             {
                 "title": "4. Dental Assistant and Wheelchair Transfer",
@@ -314,7 +314,7 @@ The result is **"fourhanded and single minded dentistry"**.
 | **Partially assisted** | Patient, with help to move part of the body, generally the lower half |
 | **Fully assisted** | Others; patient is relatively passive |
 
-### Lifting the Patient, Step by Step *(Flowchart on TPD4 Reference, p892; read from the page image)*
+### Lifting the Patient, Step by Step *(Flowchart on TPD4 Reference, p892)*
 1. Place the wheelchair **beside the dental chair** with its **wheel locked**.
 2. The person who does the **major part of the lifting stands behind** the patient.
 3. He puts his arms underneath the patient's arms and grasps the patient's **left forearm with his right hand** and the **right forearm with his left hand**.
@@ -429,14 +429,14 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
 * **Short Notes (5 Marks each):** (a) Clinical features of Down's syndrome (*TOP p553*); (b) Oral manifestations of Down's syndrome (*TOP p553*); (c) Classification of mental retardation (*TOP p553*); (d) Learning disability; (e) IQ tests.
 * **Brief Answers (2 Marks each):** (1) What is IQ? (*TOP p553*); (2) Causes of mental retardation (*TOP p553*); (3) Brushfield's spots; (4) Omega palate; (5) Idiot, imbecile and moron.
 
-### Formal Verbatim Definitions
-> **Mental retardation, AAMD (TPD4):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p894)*
+### Definitions
+> **Mental retardation (AAMD):** "Subaverage general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p894)*
 
 > **Mental retardation (TPD4):** "an overall intelligence quotient lower than 70, associated with functional deficit in adaptive behavior, such as daily-living skills, social skills and communication." *(TPD4 Reference, p894)*
 
-> **Mental retardation, American Academy on mental deficiency (TOP):** "significantly subaverage intellectual functioning, existing concurrently with deficit in adaptive behavior and manifested during the developmental period." *(TOP Reference, p545)*
+> **Mental retardation (American Academy on Mental Deficiency):** "significantly subaverage intellectual functioning, existing concurrently with deficit in adaptive behavior and manifested during the developmental period." *(TOP Reference, p545)*
 
-> **Mental retardation, McDonald 1983 (TOP):** "applied to persons whose intellectual development is significantly lower than that of normal persons and whose ability to adapt to their environment is consequently limited." *(TOP Reference, p545)*
+> **Mental retardation (McDonald, 1983):** "applied to persons whose intellectual development is significantly lower than that of normal persons and whose ability to adapt to their environment is consequently limited." *(TOP Reference, p545)*
 
 > **Learning disability (TOP):** "The term is applied to children who exhibit a disorder in one or more of the basic psychological processes, involved in understanding or using spoken or written language." *(TOP Reference, p548)*
 
@@ -466,7 +466,7 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
 | **Imbecile** | 2 to 7 years at maturity |
 | **Moron** | 7 to 12 years at maturity |
 
-[NOTE] These three words are obsolete and offensive today (extra). Know them for the viva, never use them for a patient.
+These three words are obsolete and offensive today (extra). Know them for the viva, never use them for a patient.
 
 ### Levels in the Two Books
 
@@ -492,7 +492,7 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
             },
             {
                 "title": "3. Level and Clinical Features by Age",
-                "content": """*(Table on TPD4 Reference, p896; read from the page image)*
+                "content": """*(Table on TPD4 Reference, p896)*
 
 | Level (IQ) | 0-6 years | 6-21 years | 21 years and over |
 | :--- | :--- | :--- | :--- |
@@ -502,7 +502,7 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
 | **Mild (55-70)** | Often not noticed as retarded; slow walking | Educable class; arithmetic and reading till 6th grade level; can be guided towards social conformity | Social and vocational skills; may need support under stress |
 | **Borderline (70-80)** | Not detected as slow until 1st grade; physical stages slightly below average | Slow learners; academic skills till 8th grade level; can conform socially | Social and vocational skills; less guidance |
 
-[NOTE] TPD4 prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added."""
+TPD4 prints "confirm to daily" and "confirm socially"; "conform" is the probable reading, and "routine" is added."""
             },
             {
                 "title": "4. Etiology and Clinical Manifestations",
@@ -527,7 +527,7 @@ Pit and fissure sealants, preventive resin restorations, and **stainless steel c
 5. A typical picture of abnormal body movement develops as the child grows.
 6. Infants are first hypotonic; those whose tone increases develop **spasticity**, seen in at least 70 to 80 percent of CP children.
 
-[NOTE] These six points describe cerebral palsy, although TPD4 prints them under mental retardation. Quote them in a cerebral palsy answer."""
+These six points describe cerebral palsy, although TPD4 prints them under mental retardation. Quote them in a cerebral palsy answer."""
             },
             {
                 "title": "5. Oral Manifestations",
@@ -698,10 +698,10 @@ Excludes learning problems from visual, hearing or motor handicap, mental retard
 * **Short Notes (5 Marks each):** (a) Types of cerebral palsy (*TOP p553*); (b) Oral manifestations of cerebral palsy (*TOP p553*); (c) Home dental care; (d) Persistent neonatal reflexes.
 * **Brief Answers (2 Marks each):** (1) Four P's; (2) Athetosis; (3) Rumination, pouching and pica; (4) Radiographic techniques; (5) Monoplegia and paraplegia.
 
-### Formal Verbatim Definitions
-> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p896)*
+### Definitions
+> **Cerebral palsy (Nelson):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p896)*
 
-> **Cerebral palsy, American Academy for Cerebral Palsy and Developmental Medicine (TPD4):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to nonprogressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of CP are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." *(TPD4 Reference, p896)*
+> **Cerebral palsy (American Academy for Cerebral Palsy and Developmental Medicine):** "a group of disorders of the development of movement and posture, causing activity limitations that are attributed to nonprogressive disturbances that occurred in the developing fetal or infant brain. The motor disorders of CP are often accompanied by disturbances of sensation, cognition, and communication perception and/or by a seizure disorder." *(TPD4 Reference, p896)*
 
 > **Cerebral palsy (TOP):** "a non-progressive lesion which occurs in the developing brain before, during or after birth, leaving the child with a variety of neurological problems." *(TOP Reference, p548)*
 
@@ -741,7 +741,7 @@ Excludes learning problems from visual, hearing or motor handicap, mental retard
 | **Tremors** | About 5% (TPD4 p898) | **Cerebellum (TPD4 p898); basal ganglia (TOP p549)** | Repetitive, rhythmic involuntary contractions |
 | **Mixed** | About 10% (both) | More than one | E.g. mixed spastic-athetoid quadriplegia |
 
-[NOTE] The books differ on the frequency of athetosis and ataxia and on the site of tremors. Quote the source you use."""
+The books differ on the frequency of athetosis and ataxia and on the site of tremors. Quote the source you use."""
             },
             {
                 "title": "4. Features of Each Type",
@@ -932,7 +932,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 
 *TPD4 Reference* lists epilepsy only in its classifications (p892-894). This topic is from *TOP Reference, p550-552*.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Epilepsy (TOP):** "The epilepsies are a group of disorders characterized by chronic, recurrent, paroxysmal changes in neurolgic function caused by abnormalities in the electrical activity of the brain." *(TOP Reference, p550)*
 
 > **Seizure (TOP):** "Each episode of neurologic dysfunction is called a seizure and the seizure may be convulsive when accompanied by motor manifestations or may be manifest by other changes in neurologic function." *(TOP Reference, p550-551)*"""
@@ -948,7 +948,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 
 **Earlier classification:** petit mal, grand mal, psychomotor or temporal lobe epilepsy.
 
-### International League Against Epilepsy *(TOP Reference, p551; read from the page image)*
+### International League Against Epilepsy *(TOP Reference, p551)*
 
 | Group | Types |
 | :--- | :--- |
@@ -1004,7 +1004,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 6. Give **oxygen**.
 7. If there is no improvement, admit to hospital.
 
-[WARNING] The printed 1 mg/kg is a probable misprint. The usual IV dose is a fraction of this, about 0.1 to 0.3 mg/kg, up to 10 mg (extra). Current first aid also says: put **nothing** between the teeth during a seizure (extra).
+The printed 1 mg/kg is a probable misprint. The usual IV dose is a fraction of this, about 0.1 to 0.3 mg/kg, up to 10 mg (extra). Current first aid also says: put **nothing** between the teeth during a seizure (extra).
 
 ### Dental Treatment *(TOP Reference, p552)*
 * Short appointments. Stress tooth brushing and regular review.
@@ -1082,7 +1082,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 * **Short Notes (5 Marks each):** (a) Write a note on autism (questionnaire item 6, *TPD4 Reference, p910*); (b) Theories of autism; (c) Dental findings of an autistic child.
 * **Brief Answers (2 Marks each):** (1) Refrigerator mother theory; (2) Early signs of autism; (3) Rewards in behavior modification; (4) Papoose board; (5) Subtypes of ASD.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Autistic disorder (TPD4):** "a pervasive developmental disorder defined behaviorally as a syndrome consisting of abnormal development of social skills (withdrawal, lack of interest in peers), limitations in the use of interactive language (speech as well as nonverbal communication), and sensorimotor deficits (inconsistent responses to environmental stimuli)." *(TPD4 Reference, p899)*
 
 > **Autism (TOP):** "Autism is a severely incapacitating disturbance of mental and emotional development that causes problems in learning, communication and relating to others." *(TOP Reference, p561)*
@@ -1099,7 +1099,7 @@ Support growth and nutrition; ophthalmologic therapy by glasses and surgery; den
 | **1911** | Bleuler first used the word "autism" |
 | **1944** | Leo Kanner described early infantile autism |
 
-[NOTE] The 3rd edition printed "Kanmer" *(TPD p837)*; the 4th corrects it. The usual year is 1943 (extra).
+The 3rd edition printed "Kanmer" *(TPD p837)*; the 4th corrects it. The usual year is 1943 (extra).
 
 **Incidence** *(TOP p561)*: about five in 10,000 births, four times more common in boys; manifests in the first **three years** of life; no known cure. Current figures are far higher (extra)."""
             },
@@ -1247,8 +1247,8 @@ Only **two-thirds** achieve some functional speech; they speak infrequently *(TP
 * **Short Notes (5 Marks each):** (a) Classification of hearing loss; (b) Etiology of deafness; (c) Do's and don'ts of conversing with a deaf patient; (d) Communication with a blind child.
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Prelingual deafness; (3) Cocktail party effect; (4) Hearing aid and handpiece; (5) Ototoxic drugs.
 
-### Formal Verbatim Definitions
-> **Blindness (TPD4):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20°." *(TPD4 Reference, p901)*. *TOP (p553)* gives the same limits.
+### Definitions
+> **Blindness (TPD4):** "a person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses or if the acuity is greater than 20/200 but accompanied by a visual field of no greater than 20°." *(TPD4 Reference, p901; the same limits in TOP p553)*
 
 > **Hearing impairment (TPD4):** "Hearing impairment or hard of hearing or deafness refers to conditions in which individuals are fully or partially unable to detect or perceive at least some frequencies of sound which are generally heard by normal people." *(TPD4 Reference, p903)*
 
@@ -1461,7 +1461,7 @@ CHAPTERS += [
 * **Short Notes (5 Marks each):** (a) Explain prophylactic antibiotic regimen (questionnaire item 7, *TPD4 Reference, p910*); (b) Infective endocarditis; (c) Rheumatic fever; (d) Procedures that need prophylaxis.
 * **Brief Answers (2 Marks each):** (1) Tetralogy of Fallot; (2) Jones criteria; (3) Dose of amoxicillin for a child; (4) Drug in penicillin allergy; (5) Distal shoe in heart disease.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Medically compromised condition (TOP):** "where the patient suffers from a certain systemic condition which puts him at a risk when regular dental treatment is required." *(TOP Reference, p554)*
 
 > **Infective bacterial endocarditis (TOP):** "A very serious infection characterized by microbial infection of the heart valves or endocardium." *(TOP Reference, p554)*
@@ -1534,11 +1534,11 @@ CHAPTERS += [
 | **Intraligamentary** local anesthetic injections | Orthodontic appliance adjustment |
 | Prophylactic cleaning where bleeding is anticipated | Shedding of primary teeth |
 
-[NOTE] "Bonds but not brackets" is a probable misprint for orthodontic **bands** but not brackets (extra). *TOP (p555)* also lists incision and drainage and minor surgery as needing cover, and simple orthodontic appliances and fillings above the gum line as not needing it."""
+"Bonds but not brackets" is a probable misprint for orthodontic **bands** but not brackets (extra). *TOP (p555)* also lists incision and drainage and minor surgery as needing cover, and simple orthodontic appliances and fillings above the gum line as not needing it."""
             },
             {
                 "title": "6. Antibiotic Prophylaxis: Regimen",
-                "content": """**Single dose, 30 to 60 minutes before the procedure** *(Table on TPD4 Reference, p906; read from the page image)*
+                "content": """**Single dose, 30 to 60 minutes before the procedure** *(Table on TPD4 Reference, p906)*
 
 | Situation | Agent | Adults | Children |
 | :--- | :--- | :--- | :--- |
@@ -1554,7 +1554,7 @@ CHAPTERS += [
 * Another first or second generation oral cephalosporin may be used in equivalent dosage.
 * **No cephalosporin** in a patient with a history of anaphylaxis, angioedema or urticaria with penicillins.
 
-[NOTE] The American Heart Association statement of 2021 no longer recommends clindamycin for prophylaxis (extra). For the examination, give the textbook table. *TOP Reference* gives an older two-dose schedule (p537), covered in the Chapter 69 topic on antibiotics."""
+The American Heart Association statement of 2021 no longer recommends clindamycin for prophylaxis (extra). For the examination, give the textbook table. *TOP Reference* gives an older two-dose schedule (p537), covered in the Chapter 69 topic on antibiotics."""
             },
             {
                 "title": "7. Dental Management",
@@ -1648,7 +1648,7 @@ CHAPTERS += [
 * **Short Notes (5 Marks each):** (a) Hypoglycemic attack in the dental chair; (b) Oral manifestations of diabetes; (c) Type I versus type II diabetes.
 * **Brief Answers (2 Marks each):** (1) Diabetic sialadenosis; (2) Kussmaul's respiration; (3) Appointment timing; (4) Adrenaline in a diabetic.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Diabetes mellitus (TPD4):** "a condition in which a person has high blood sugar levels because either the body does not produce sufficient amount of insulin or the patient does not respond to the insulin that is produced." *(TPD4 Reference, p906)*
 
 > **IDDM, type 1 (TPD4):** "Results from the body's failure to produce insulin due to deficient insulin production caused by the destruction of the beta cells of the islets of Langerhans (pancreas) and require the person to inject insulin." *(TPD4 Reference, p906)*
@@ -1708,7 +1708,7 @@ CHAPTERS += [
 9. **Prophylactic antibiotic** may be recommended for surgery *(both)*.
 10. LA **with vasoconstrictor** for profound anesthesia; **excess adrenaline is contraindicated** as it raises blood glucose. For the same reason avoid **glucocorticosteroids** *(both)*.
 
-[NOTE] In TPD4 this list is in a box on p907, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
+In TPD4 this list is in a box on p907, printed beside idiopathic thrombocytopenic purpura; it belongs to diabetes.
 
 ### Medical Treatment *(TOP Reference, p558)*
 * **Insulin:** short-acting; intermediate-acting (up to 24 hours); long-acting (up to 36 hours). Given at meal times; glucose measured at least twice a day.
@@ -1727,7 +1727,7 @@ CHAPTERS += [
 3. Recovery takes 5 to 10 minutes; observe until stable; oral glucose when conscious.
 4. No response after five minutes: emergency procedures.
 
-[NOTE] The usual strength is 50 ml of **50%** dextrose in an adult, and less concentrated, weight-based doses in a child; "5%" is a probable misprint (extra)."""
+The usual strength is 50 ml of **50%** dextrose in an adult, and less concentrated, weight-based doses in a child; "5%" is a probable misprint (extra)."""
             },
             {
                 "title": "6. Hyperglycemia (Diabetic Crisis)",
@@ -1828,9 +1828,9 @@ CHAPTERS += [
 * **Short Notes (5 Marks each):** (a) Asthma in the dental office; (b) Cystic fibrosis; (c) Radiographic findings in renal disease.
 * **Brief Answers (2 Marks each):** (1) Why is caries low in cystic fibrosis? (2) Drugs avoided in asthma; (3) Brown tumor; (4) Timing of treatment and dialysis; (5) Steroid cover.
 
-These diseases are described only in *TOP Reference (p559-560, p571-573)*; TPD4 Chapter 70 does not cover them.
+This topic is from TOP (p559-560, p571-573). TPD4 Chapter 70 does not cover these diseases.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Asthma (TOP):** "Asthma is a disease of airways that is characterized by an increased responsiveness of the tracheobronchial tree to a multiplicity of stimuli. It is manifested by a widespread narrowing of the air passages, and clinically by paroxysms of dyspnea, cough, and wheezing." *(TOP Reference, p560)*
 
 > **Chronic renal failure (TOP):** "a progressive and irreversible decline in the total number of functioning nephrons, with a concomitant decline in the glomerular filtration rate." *(TOP Reference, p571)*"""
@@ -1876,7 +1876,7 @@ These diseases are described only in *TOP Reference (p559-560, p571-573)*; TPD4 
 ### Acute Attack *(TOP Reference, p560)*
 100% **oxygen**, patient **sitting and leaning forward**, and subcutaneous **epinephrine 0.3 ml of 1:1000**.
 
-[NOTE] An inhaled bronchodilator such as salbutamol is the first drug in current practice (extra); see the medical emergencies topic of Chapter 66. Penicillin is a problem only in the allergic patient (extra)."""
+An inhaled bronchodilator such as salbutamol is the first drug in current practice (extra); see the medical emergencies topic of Chapter 66. Penicillin is a problem only in the allergic patient (extra)."""
             },
             {
                 "title": "4. Chronic Renal Failure: Causes and Features",
@@ -2007,7 +2007,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 * **Short Notes (5 Marks each):** (a) Classification of leukemia; (b) Sickle cell anemia; (c) Thalassemia major; (d) Aplastic anemia; (e) Oral features of deficiency anemias.
 * **Brief Answers (2 Marks each):** (1) Numb chin syndrome; (2) Platelet levels for dental care; (3) Hunter glossitis; (4) Chipmunk facies; (5) Diffusion hypoxia.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Leukemia (TPD4):** "a hematopoietic malignancy in which there is a proliferation of abnormal leukocytes in the bone marrow and dissemination of these cells into the peripheral blood." *(TPD4 Reference, p907)*
 
 > **Leukemias (TOP):** "neoplasms derived from hematopoietic cells that proliferate initially in the bone marrow before disseminating to the peripheral blood, spleen, lymph nodes, and ultimately other tissues." *(TOP Reference, p555)*
@@ -2071,7 +2071,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 8. Low platelets: no brushing; moist gauze wipes with **chlorhexidine**. TPD4 (p908) recommends a **soft nylon toothbrush** for plaque removal.
 9. **Xerostomia:** sugarless sweets, sorbitol gum, artificial saliva, topical fluoride.
 
-[NOTE] TPD4 prints the platelet box on p908 above the heading "Hemophilia"; it belongs to leukemia."""
+TPD4 prints the platelet box on p908 above the heading "Hemophilia"; it belongs to leukemia."""
             },
             {
                 "title": "5. Deficiency, Pernicious and Hemolytic Anemias",
@@ -2087,7 +2087,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 
 *(TOP Reference, p562-563)*
 
-[WARNING] Hydroxocobalamin is given in **micrograms**, not milligrams; "mg" is a probable misprint (extra)."""
+Hydroxocobalamin is given in **micrograms**, not milligrams; "mg" is a probable misprint (extra)."""
             },
             {
                 "title": "6. Aplastic Anemia",
@@ -2214,7 +2214,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 * **Short Notes (5 Marks each):** (a) Types of hemophilia (*TOP p579*); (b) Oral manifestations of platelet disorders (*TOP p580*); (c) Von Willebrand's disease; (d) Idiopathic thrombocytopenic purpura; (e) Replacement therapy (*TOP p579*).
 * **Brief Answers (2 Marks each):** (1) Antifibrinolytics (*TOP p579*); (2) Christmas disease; (3) DDAVP; (4) Local anesthesia in hemophilia; (5) Factor level for extraction.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Hemophilia (TPD4):** "a group of hereditary genetic disorders that impair the body's ability to control blood clotting or coagulation." *(TPD4 Reference, p908)*
 
 > **Hemophilia (TOP):** "a heredity blood disorder characterized by a deficiency of the plasma proteins needed for normal clotting." *(TOP Reference, p566)*
@@ -2250,7 +2250,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
             },
             {
                 "title": "3. Characteristics (Table 11.12)",
-                "content": """*(TOP Reference, p567-568; read from the page images)*
+                "content": """*(TOP Reference, p567-568)*
 
 | Feature | Hemophilia A | Hemophilia B | Hemophilia C | Von Willebrand's disease |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2308,7 +2308,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 | **Orthodontic** | Fixed rather than removable; preformed bands and brackets; arch wires held with elastic bands *(TOP)* |
 | **Electrosurgery** | "Is done because of the possibility of continued bleeding" *(TOP p569, as printed)* |
 
-[NOTE] TOP prints "8A or 14A retainers are avoided **but** high speed vacuum and saliva ejectors are used". Use them with care, since suction can cause a sublingual hematoma (extra).
+TOP prints "8A or 14A retainers are avoided **but** high speed vacuum and saliva ejectors are used". Use them with care, since suction can cause a sublingual hematoma (extra).
 
 ### Extraction *(TPD4 Reference, p908)*
 1. **30 to 40 percent** factor within **1 hour before**.
@@ -2328,7 +2328,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 
 *(Table 11.13, TOP p570)*
 
-### Laboratory Findings *(Table 11.14, TOP p571; read from the page image)*
+### Laboratory Findings *(Table 11.14, TOP p571)*
 
 | Test | Quantitative | Qualitative |
 | :--- | :--- | :--- |
@@ -2361,7 +2361,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 6. No NSAIDs or aspirin for **7 days** before surgery.
 7. Avoid blocks and extraction in the acute phase (TOP).
 
-[NOTE] Both immune globulin figures look like misprints. The usual dose is about 1 g/kg/day for 1 to 2 days (extra); the hematologist decides."""
+Both immune globulin figures look like misprints. The usual dose is about 1 g/kg/day for 1 to 2 days (extra); the hematologist decides."""
             },
             {
                 "title": "9. High-Yield Viva Pearls & Rapid Review",
@@ -2446,7 +2446,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 * **Short Notes (5 Marks each):** (a) Modes of transmission; (b) Candidiasis in HIV and its treatment; (c) HIV associated gingivitis and periodontitis; (d) Disinfection against HIV.
 * **Brief Answers (2 Marks each):** (1) Causative factor of herpes zoster (*TOP Reference, p580*); (2) First seropositive infant in India (*TOP p580*); (3) Window period; (4) Hairy leukoplakia; (5) Zidovudine.
 
-### Formal Verbatim Definitions
+### Definitions
 > **AIDS (TPD4):** "Acquired immunodeficiency syndrome is the condition diagnosed when there are a group of related symptoms that are caused by severe HIV infection." *(TPD4 Reference, p909)*
 
 > **AIDS (TOP):** "AIDS can be defined as presence of antibodies to HIV and presence of opportunistic infections." *(TOP Reference, p573)*
@@ -2472,7 +2472,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 | **Body fluids** | Blood, semen, breast milk, tears, sweat, urine, vaginal or cervical secretions (as printed). Transmission by **saliva** has not been proved |
 | **Dental** | Michael Glick et al. (1989) found HIV proviral DNA in the **dental pulp** *(TPD4 p909)*. Risk if skin is broken by a needle, blade, pulp tissue or blood contact |
 
-[NOTE] Tears, sweat and urine are not accepted routes of transmission today (extra)."""
+Tears, sweat and urine are not accepted routes of transmission today (extra)."""
             },
             {
                 "title": "4. Pathogenesis and How Children Differ",
@@ -2504,7 +2504,7 @@ Anemia is printed as "monocytic normochromic"; **normocytic** is the probable re
 | Prolonged fever for more than one month | Repeated cough for more than one month |
 | Weight loss | Generalized lymphadenopathy; generalized dermatitis; maternal HIV infection |
 
-[NOTE] The usual WHO wording is at least **two** major with two minor signs (extra).
+The usual WHO wording is at least **two** major with two minor signs (extra).
 
 **Typical pediatric findings, Rubenstein 1986** *(TOP p575)*: pulmonary lymphoid hyperplasia, salivary gland enlargement, pyogenic infection such as otitis media, craniofacial features, chronic recurrent diarrhoea, hepatosplenomegaly, chronic pneumonitis, failure to thrive, progressive encephalopathy."""
             },
@@ -2524,7 +2524,7 @@ Candidiasis (angular cheilitis, hyperplastic); bacterial infection; herpes zoste
                 "title": "7. Candidiasis and Antifungal Drugs",
                 "content": """Recurrent, persistent, often resistant; forms are pseudomembranous plaques, erythematous patches, **angular cheilitis** (fissures at the commissures) and hyperplastic plaques. Relapse is common *(TOP Reference, p576)*.
 
-| Drug *(Table 11.17, TOP p576; read from the page image)* | Dose |
+| Drug *(Table 11.17, TOP p576)* | Dose |
 | :--- | :--- |
 | **Topical** | |
 | Nystatin suspension 100000 units/ml | 1-2 ml to the affected area, three or four times a day (printed "1-2 mol" and "v/ml") |

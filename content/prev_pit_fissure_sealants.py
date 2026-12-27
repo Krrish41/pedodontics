@@ -44,15 +44,19 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Pit** (Ash, 1993) | "It is defined as a small pinpoint depression located at the junction of developmental grooves or at terminals of those grooves." | TPD4 p311; TOP p241 |
-| **Central pit** | "The central pit describes a landmark in the central fossae of the molars where developmental grooves join" | TOP p241 |
-| **Fissure** (Orbans, 1954) | "Fissure is defined as deep clefts between adjoining cusps." | TPD4 p311 |
-| **Fissure** (Orbans, 1990) | "It is defined as deep clefts between adjoining cusps. They provide areas for retention of caries producing agents. These defects occur on occlusal surfaces of the molars and premolars, with tortuous configurations that are difficult to assess from the surfaces. These areas are impossible to keep clean and highly susceptible to advancement of the carious lesion." | TOP p241 |
-| **Pit and fissure sealant** (Simonsen RJ, 1978) | "This term is used to describe a material that is introduced into the occlusal pits and fissures of caries-susceptible teeth, thus forming a micromechanically bonded, protective layer cutting access of caries-producing bacteria from their source of nutrients." | TPD4 p311 (Simonsen is its reference 1; named in the text of TPD p280) |
-| **Fissure sealant** (Welbury, Raadal, Lygidakis; EAPD, 2004, as cited in TPD4; the 3rd edition gives the EAPD Policy Document, 2003, TPD p280) | "It is a material that is placed in the pits and fissures of teeth in order to prevent or arrest the development of dental caries." | TPD4 p311 |
-| **Fissure sealants** | "Fissure sealants are defined whereby pits and fissures that occur principally on the occlusal surfaces of the molar and premolar teeth are occluded by application of fluid materials, which are then polymerized." | TOP p241 |
+                "content": """> **Pit (Ash, 1993):** "It is defined as a small pinpoint depression located at the junction of developmental grooves or at terminals of those grooves." *(TPD4 p311; TOP p241)*
+>
+> **Central pit:** "The central pit describes a landmark in the central fossae of the molars where developmental grooves join" *(TOP p241)*
+>
+> **Fissure (Orbans, 1954):** "Fissure is defined as deep clefts between adjoining cusps." *(TPD4 p311)*
+>
+> **Fissure (Orbans, 1990):** "It is defined as deep clefts between adjoining cusps. They provide areas for retention of caries producing agents. These defects occur on occlusal surfaces of the molars and premolars, with tortuous configurations that are difficult to assess from the surfaces. These areas are impossible to keep clean and highly susceptible to advancement of the carious lesion." *(TOP p241)*
+>
+> **Pit and fissure sealant (Simonsen RJ, 1978):** "This term is used to describe a material that is introduced into the occlusal pits and fissures of caries-susceptible teeth, thus forming a micromechanically bonded, protective layer cutting access of caries-producing bacteria from their source of nutrients." (Simonsen is reference 1 of TPD4; named in the text of TPD p280) *(TPD4 p311)*
+>
+> **Fissure sealant (Welbury, Raadal and Lygidakis; EAPD, 2004):** "It is a material that is placed in the pits and fissures of teeth in order to prevent or arrest the development of dental caries." (as cited in TPD4; the 3rd edition gives the EAPD Policy Document, 2003, TPD p280) *(TPD4 p311)*
+>
+> **Fissure sealants:** "Fissure sealants are defined whereby pits and fissures that occur principally on the occlusal surfaces of the molar and premolar teeth are occluded by application of fluid materials, which are then polymerized." *(TOP p241)*
 
 **Fissure versus groove:** pits and fissures are **enamel faults**, narrow shafts or cracks whose blind ends point more or less towards the dentino-enamel junction. **Grooves** are shallow linear depressions formed by the perfect joining of the different lobes *(TOP p241)*."""
             },
@@ -79,7 +83,7 @@ CHAPTERS = [
 
 **Answer: Nagano, 1961: V, U, I, IK and others**; the bottleneck shape is the **I type**. The books: five types, 1961 (TPD4) against four types, 1960 (TOP). The bottleneck shape is given to IK by TPD4 and to I by TOP.
 
-### Penetration of a Sealant: Bikerman's Equation *(TPD4 p312; read from page image)*
+### Penetration of a Sealant: Bikerman's Equation *(TPD4 p312)*
 **1.50 z² = (S · γ · cos θ ÷ 6 η) × t**
 
 | Symbol | Meaning | Effect on depth *(extra: read off the equation)* |
@@ -95,7 +99,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Histopathology of Fissure Caries",
-                "content": """*(TPD4 Reference, p313; flowchart read from page image)*
+                "content": """*(TPD4 Reference, p313)*
 1. First evidence is at the **orifice** of the fissure: **two bilateral lesions** in enamel on opposing cuspal inclines.
 2. The lesion progresses and the **depth of the fissure wall** becomes involved.
 3. The two lesions **coalesce into one at the base** of the fissure.
@@ -223,7 +227,7 @@ CHAPTERS = [
 | **Third** | Visible blue light | 430-490 µm as printed (**probable misprint for nm**) | Helioseal |
 | **Fourth** | Fluoride releasing | - | Seal right (Pulpdent) |
 
-### TOP Reference: Mitchell and Gordon (1990) *(p241-242; read from page image)*
+### TOP Reference: Mitchell and Gordon (1990) *(p241-242)*
 1. **Polymerization methods:** (a) self activation, mixing two components; (b) light activation. The four generations are listed under (b): ultraviolet light, self cure, visible light, fluoride releasing.
 2. **Resin systems:** BIS-GMA; urethane acrylate.
 3. **Filled and unfilled.**
@@ -251,7 +255,7 @@ BIS-GMA is the base resin of most commercial sealants; urethane dimethacrylate a
 7. Minimum irritation to tissues.
 8. Cariostatic action.
 
-### Table 26.1: Properties of an Ideal Sealant *(TPD4 p315; read from page image)*
+### Table 26.1: Properties of an Ideal Sealant *(TPD4 p315)*
 | Property | Ideal | Self cured | Light cured, unfilled | Light cured, filled |
 | :--- | :--- | :--- | :--- | :--- |
 | Penetration | High | Medium | Low-high | Low-medium |
@@ -412,7 +416,7 @@ A traditional sealant does not spread on a moist tooth because it is **hydrophob
 
 **Clinical judgement is based on:** age; oral hygiene; familial and individual caries history; fluoride environment and history; dietary habits; tooth type and morphology *(TOP p242)*.
 
-### Clinical Guidelines, Fig. 6.5 *(TOP p243; read from page image)*
+### Clinical Guidelines, Fig. 6.5 *(TOP p243)*
 1. **Patient:** extensive caries in primary teeth: seal **all first permanent molars**. Special needs: medically compromised, mentally or physically handicapped, disadvantaged social background.
 2. **Tooth:** occlusal caries on one first permanent molar: seal the remaining sound ones. One or more first molars affected: seal **second permanent molars** as soon as sufficiently erupted. Seal **within 2 years of eruption**.
 3. **Do not seal if:** fissure caries-free for 4 years or longer; tooth cannot be isolated; proximal caries.
@@ -435,7 +439,7 @@ A traditional sealant does not spread on a moist tooth because it is **hydrophob
             },
             {
                 "title": "5. Pit and Fissure Treatment Alternatives",
-                "content": """*(TPD4 Reference, p315; read from page image)*
+                "content": """*(TPD4 Reference, p315)*
 
 | Diagnosis | Findings | Treatment |
 | :--- | :--- | :--- |
@@ -450,7 +454,7 @@ A traditional sealant does not spread on a moist tooth because it is **hydrophob
                 "content": """### Principle *(TPD4 Reference, p316)*
 Sealants for high-risk individuals or groups are part of an overall program: **twice-daily brushing** with toothpaste of at least **1,000 ppm fluoride**, and dietary advice. Maintenance matters; recall for high-risk children should **not exceed 12 months**.
 
-### The Cycle *(TPD4 p323; flowchart read from page image)*
+### The Cycle *(TPD4 p323)*
 1. **Caries risk assessment.** Not high risk: recall at an interval based on risk.
 2. **High risk:** assess the tooth.
 
@@ -460,7 +464,7 @@ Sealants for high-risk individuals or groups are part of an overall program: **t
 | **Sound, or demineralization confined to enamel** | Check moisture control. **Adequate:** resin-based sealant, check retention, recall within **12 months**. **Not adequate:** fluoride varnish, resin-based sealant or GIC; check retention of sealants; review within **6 months** |
 | **Suspicious** | Consider an additional test (radiograph; printed 'Radiographer'). **Caries into dentin:** restore. **No caries:** go to moisture control. **Not sure:** fluoride varnish, resin-based sealant (check retention) or open the suspicious fissure; review within **6 months**, then reassess |
 
-**Box note** *(TPD p293; the 4th edition prints only the flowchart, titled "A nonoperative approach to the management of suspicions lesions")*: a nonoperative approach to suspicious lesions is advocated. Intact sealants can slow or arrest them. Varnish can prevent caries, but specific evidence for suspicious lesions is lacking. Follow-up is essential for both."""
+**Box note** *(TPD p293; TPD4 p323 prints only the flowchart, titled "A nonoperative approach to the management of suspicions lesions")*: a nonoperative approach to suspicious lesions is advocated. Intact sealants can slow or arrest them. Varnish can prevent caries, but specific evidence for suspicious lesions is lacking. Follow-up is essential for both."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -852,7 +856,8 @@ Table 2 of the guideline names permanent molars only for the first two; its text
 Difficult isolation, partly erupted tooth: **hydrophilic** material such as GI. Dry site and long retention wanted: **resin-based** sealant. Follow the manufacturer's instructions; monitor materials with higher retention loss more often.
 
 ### Background Figures *(p2)*
-* **Noncavitated lesion:** "initial caries lesion development, before cavitation occurs. Noncavitated lesions are characterized by a change in color, glossiness, or surface structure as a result of demineralization before there is macroscopic breakdown in surface tooth structure."
+> **Noncavitated lesion:** "initial caries lesion development, before cavitation occurs. Noncavitated lesions are characterized by a change in color, glossiness, or surface structure as a result of demineralization before there is macroscopic breakdown in surface tooth structure."
+
 * NHANES 2011-2012: caries experience in permanent teeth **21 percent** at 6-11 years, **58 percent** at 12-19. At least one sealant: **41 percent** at 9-11, **43 percent** at 12-19 years.
 * **Primary prevention:** sealing sound fissures. **Secondary prevention:** arresting noncavitated lesions."""
             },

@@ -343,7 +343,7 @@ HIV disease in the child as a whole is covered in the Special Child section."""
                 "title": "2. Definition and Synonyms",
                 "content": """> **ANUG:** "an acute recurring gingival infection of complex etiology, characterized by necrosis of the tips of the gingival papillae, spontaneous bleeding, and pain." *(TOP p670)*
 
-> **TPD4 p741:** "This is an acute multiple bacterial infection of the gingivae."
+> **ANUG (TPD4 p741):** "This is an acute multiple bacterial infection of the gingivae."
 
 **Names**
 
@@ -547,7 +547,7 @@ Chronic inflammatory enlargement is by far the commonest; it is described in the
 
 **Conditioned** *(TOP p675)*: the systemic state exaggerates or distorts the usual response to plaque. **Local irritation is necessary** to start it.
 
-| Type *(TOP Table 13.1, p675-676; read from page images)* | Clinical features | Treatment |
+| Type *(TOP Table 13.1, p675-676)* | Clinical features | Treatment |
 | :--- | :--- | :--- |
 | **Hormonal: pubertal gingivitis** | Circumpubertal, both sexes, at areas of local irritation. Hormones raise vascular permeability; the microbiota may react to hormones in oral fluid. Size far exceeds the local factors. Shrinks after puberty but does not go until irritants are removed | Remove irritants, control plaque by scaling and curettage; surgery in severe cases; recurs with poor hygiene |
 | **Nutritional: scurvy** | Bluish red, soft, friable, smooth, shiny; bleeds spontaneously or on slight provocation; surface necrosis with pseudomembrane. In infants it may cover the crowns. Foul breath; swollen periodontal membranes, bone loss, loose teeth that exfoliate. Small cysts and minute hemorrhages in tooth germs | Vitamin C tablets and citrus fruits; oral prophylaxis and hygiene |

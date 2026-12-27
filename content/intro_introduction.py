@@ -41,23 +41,23 @@ CHAPTERS = [
                 "title": "2. Definitions",
                 "content": """**Derivation:** pedo is from the Greek word **"pais", child**; **"dontics"** is the study of teeth *(TPD4 p39; TOP p8)*.
 
-> **TPD4 opening definition:** "Pedodontics is the art and science and that branch of dental science, which deals with comprehensive, interceptive oral health in children from childhood to adolescent age particularly and complete health in general." *(TPD4 p39)*
+> **Pedodontics:** "Pedodontics is the art and science and that branch of dental science, which deals with comprehensive, interceptive oral health in children from childhood to adolescent age particularly and complete health in general." *(TPD4 p39)*
 
 In other words, it includes **training the child to accept dentistry**, restoring and maintaining the primary, mixed and permanent dentition, and applying preventive methods *(TPD4 p39)*.
 
-> **Stewart 1982 (TPD4 wording):** "the practice and teaching of comprehensive, preventive and therapeutic oral health care of child from birth to adolescence. It is construed to include care for special patients who demonstrate physical, mental or emotional problems." *(TPD4 p39)*
+> **Pediatric dentistry (Stewart, 1982):** "the practice and teaching of comprehensive, preventive and therapeutic oral health care of child from birth to adolescence. It is construed to include care for special patients who demonstrate physical, mental or emotional problems." *(TPD4 p39)*
 
-> **Stewart, Barber, Troutman, Wei 1982 (TOP wording):** "Pediatric dentistry is the practice and teaching of comprehensive preventive and therapeutic oral health care of child from birth through adolescence. It is construed to include care for special patients who demonstrate mental, physical or emotional problems." *(TOP p8)*
+> **Pediatric dentistry (Stewart, Barber, Troutman and Wei, 1982):** "Pediatric dentistry is the practice and teaching of comprehensive preventive and therapeutic oral health care of child from birth through adolescence. It is construed to include care for special patients who demonstrate mental, physical or emotional problems." *(TOP p8)*
 
-> **Pinkham:** "Pediatric dentistry is synonymous with dentistry for children. Pediatric dentistry exists because children have dental and orofacial problems. The genesis of dentistry for children unquestionably is allied to dental decay, pulpitis, and the inflammation and pain associated with infected pulpal tissue and suppuration in alveolar bone." *(TPD4 p39)*
+> **Pediatric dentistry (Pinkham):** "Pediatric dentistry is synonymous with dentistry for children. Pediatric dentistry exists because children have dental and orofacial problems. The genesis of dentistry for children unquestionably is allied to dental decay, pulpitis, and the inflammation and pain associated with infected pulpal tissue and suppuration in alveolar bone." *(TPD4 p39)*
 
-> **AAPD 1985:** "Pediatric dentistry, also known as Pedodontics and as Dentistry for adolescents and children, is the area of dentistry concerned with preventive and therapeutic oral health care for children from birth through adolescence. It also includes special care for special patients beyond the age of adolescence who demonstrate mental, physical or emotional problems." *(TOP p8)*
+> **Pediatric dentistry (AAPD, 1985):** "Pediatric dentistry, also known as Pedodontics and as Dentistry for adolescents and children, is the area of dentistry concerned with preventive and therapeutic oral health care for children from birth through adolescence. It also includes special care for special patients beyond the age of adolescence who demonstrate mental, physical or emotional problems." *(TOP p8)*
 
-> **Boucher's Dental Terminology 1993:** "Pedodontics is the branch of dentistry, that includes having a child to accept dentistry, prevention, detection, restoration of primary and permanent dentition; applying preventive measures for periodontal therapy, dental caries prevalence, intercepting and correcting various areas of malocclusion." *(TOP p8)*
+> **Pedodontics (Boucher's Dental Terminology, 1993):** "Pedodontics is the branch of dentistry, that includes having a child to accept dentistry, prevention, detection, restoration of primary and permanent dentition; applying preventive measures for periodontal therapy, dental caries prevalence, intercepting and correcting various areas of malocclusion." *(TOP p8)*
 
-> **AAPD 1999:** "Pediatric dentistry as an age defined specialty that provides both primary and comprehensive preventive and therapeutic oral health care for infants and children through adolescence, including those with special health care needs." *(TPD4 p40; TOP p8 prints "is an age-defined specialty")*
+> **Pediatric dentistry (AAPD, 1999):** "Pediatric dentistry as an age defined specialty that provides both primary and comprehensive preventive and therapeutic oral health care for infants and children through adolescence, including those with special health care needs." *(TPD4 p40; TOP p8 prints "is an age-defined specialty")*
 
-> **TOP author's definition:** "Pedodontics can be defined as a science which deals with laying down the foundation of healthy dentition and oro-facial complex from the prenatal period through adolescence" *(TOP p9)*"""
+> **Pedodontics (TOP's own):** "Pedodontics can be defined as a science which deals with laying down the foundation of healthy dentition and oro-facial complex from the prenatal period through adolescence" *(TOP p9)*"""
             },
             {
                 "title": "3. How the Specialty Changed",
@@ -76,7 +76,7 @@ In other words, it includes **training the child to accept dentistry**, restorin
 
 ### The Child as a Patient *(TOP p8)*
 
-The child "is not just a miniature adult but a dynamic organism undergoing constant mental, physical and emotional changes". The value of the pedodontist depends on how carefully the child is managed at a young age *(TPD4 p39)*."""
+The child "is not just a miniature adult but a dynamic organism undergoing constant mental, physical and emotional changes" *(TOP p8)*. The value of the pedodontist depends on how carefully the child is managed at a young age *(TPD4 p39)*."""
             },
             {
                 "title": "4. Importance of Primary Teeth",
@@ -220,7 +220,7 @@ Childhood is a **transitional stage**. Its rapid changes affect every aspect of 
             },
             {
                 "title": "5. Pediatric Dentistry Treatment Model",
-                "content": """*(TPD4 p41-42, Fig. 1.5; read from page image)*
+                "content": """*(TPD4 p41-42, Fig. 1.5)*
 
 Proposed by **Padmanabhan et al.** (2012, reference list p46). The former triangle becomes a **square**, with the **child in the center**.
 
@@ -335,7 +335,7 @@ TOP adds that pediatric dentistry was recognized as a specialty in **1942** *(TO
             },
             {
                 "title": "3. Foundation of Pedodontic Societies Worldwide",
-                "content": """*(TOP p10, Fig. 1.1; read from page image)*
+                "content": """*(TOP p10, Fig. 1.1)*
 
 | Country | Year | Country | Year |
 | :--- | :--- | :--- | :--- |

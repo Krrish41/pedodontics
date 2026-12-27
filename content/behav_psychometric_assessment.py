@@ -63,7 +63,7 @@ Anxiety toward dentistry has stayed relatively constant over the past **50 years
 | Fear of dental pain (FDP) questionnaire | - | - |
 | Single-item measures | - | - |
 
-[NOTE] Column placement checked on the page image *(TPD4 p239)*. In this book "VAS" stands for **Venham** anxiety scale, not visual analog scale."""
+In this book "VAS" stands for **Venham** anxiety scale, not visual analog scale *(TPD4 p239)*."""
             },
             {
                 "title": "2. Corah's Dental Anxiety Scale (DAS) and Modified DAS (MDAS)",
@@ -75,7 +75,7 @@ Anxiety toward dentistry has stayed relatively constant over the past **50 years
 * **Advantages:** helps the dentist know what to expect and take measures; **self administered in the waiting room in 2 minutes**.
 * **Criticism:** range of scores **too narrow** for effective use in clinical studies.
 
-### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) *(TPD4 Reference, p240; checked on page image)*
+### Table 20.1: Corah's Dental Anxiety Scale, Revised (DAS-R) *(TPD4 Reference, p240)*
 1. If you had to go to the dentist tomorrow for a check-up, how would you feel about it? (a) look forward to it as a reasonably enjoyable experience; (b) would not care one way or the other; (c) a little uneasy; (d) afraid it would be unpleasant and painful; (e) very frightened of what the dentist would do.
 2. When you are waiting in the dentist's office for your turn in the chair, how do you feel?
 3. When you are in the dentist's chair waiting while the dentist gets the drill ready to begin working on your teeth, how do you feel?
@@ -90,7 +90,7 @@ Options for 2-4: (a) relaxed; (b) a little uneasy; (c) tense; (d) anxious; (e) s
 | **13-14** | High anxiety |
 | **15-20** | Severe anxiety (or phobia); may be manageable with the dental concerns assessment but might require the help of a mental health therapist |
 
-[NOTE] The book prints no band for scores below 9 *(TPD4 p240, checked on the page image)*. The scoring is not printed on the form patients see.
+The book prints no band for scores below 9 *(TPD4 p240)*. The scoring is not printed on the form patients see.
 
 ### Modified Dental Anxiety Scale (MDAS) *(TPD4 Reference, p241-242)*
 * In **1995** Corah's DAS was modified by **Humphris et al** to overcome its shortcomings.
@@ -163,7 +163,7 @@ Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD4 p241)*.
 | **State (1-20)** | How do you feel right now, at this moment? | 1 not at all; 2 somewhat; 3 moderate; 4 very much | Calm, secure, tense, strained, at ease, upset, presently worrying over misfortunes, satisfied, frightened, comfortable, self-confident, nervous, jittery, indecisive, relaxed, content, worried, confused, steady, pleasant |
 | **Trait (21-40)** | How do you generally feel? | Same 1-4 | Pleasant; nervous and restless; satisfied with myself; wish I could be as happy as others; feel like a failure; rested; calm, cool and collected; difficulties piling up; worry too much over something that does not matter; happy; disturbing thoughts; lack self-confidence; secure; make decisions easily; inadequate; content; unimportant thought bothers me; take disappointments so keenly I cannot put them out of mind; steady person; state of tension or turmoil over recent concerns |
 
-[NOTE] TOP describes trait and state anxiety as types of anxiety (lifelong temperament versus situation-bound episodes) - see the Chapter 19 module *(TOP p141)*."""
+TOP describes trait and state anxiety as types of anxiety (lifelong temperament versus situation-bound episodes) - see the Chapter 19 module *(TOP p141)*."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
@@ -246,7 +246,7 @@ Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD4 p241)*.
 * For each pair the child indicates which picture more accurately reflects his or her feelings at the time.
 * Score = **number of instances the child selects the high-fear stimulus**.
 
-### Venham's Anxiety Scale (Table 20.4) *(TPD4 Reference, p243-244; checked on page image)*
+### Venham's Anxiety Scale (Table 20.4) *(TPD4 Reference, p243-244)*
 * **Venham et al (1980)** developed two scales: an **anxiety rating scale** and an **uncooperative behavior rating scale**.
 * Each is a **six-point scale** anchored in objective, specific, readily-observable behavior; one of the most reliable indicators of **observed anxiety**.
 
@@ -273,12 +273,12 @@ Form dated 1978, Kleinknecht, Klepac, Alexander *(TPD4 p241)*.
 * Faces describe responses to stimuli from going to the dentist to having an injection; each question appears for a matter of seconds, then the child replaces a neutral face with one of seven faces.
 * Has the psychometric properties and engages anxious children in a novel, innovative way.
 
-[NOTE] The chapter states both "five questions" and "a four-item" scale for the SFP *(TPD4 p244)*; both are recorded as printed.
+The chapter states both "five questions" and "a four-item" scale for the SFP *(TPD4 p244)*; both are kept as printed.
 
 ### Anxiety Thermometer (Fig. 20.3, "My fear thermometer") *(TPD4 Reference, p244-245)*
 * Image of a thermometer; the respondent selects a point to rate anxiety, where **10 = extreme anxiety**. The figure is numbered **1 to 10** with five faces beside it, from smiling at the bottom to terrified at the top *(TPD4 p245)*.
 
-[NOTE] The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book *(TPD4 p244, checked on the page image)*. Not filled in here.
+The printed sentence reads "where no anxiety, and 10 = extreme anxiety"; the value for no anxiety is missing in the book *(TPD4 p244)*. Not filled in here.
 
 ### Points to Remember *(TPD4 Reference, p245)*
 * Venham anxiety scale is most effective in **observational** anxiety assessment.
@@ -315,7 +315,7 @@ Three subtests:
 
 **Pointing picture situations:** just before going to the dentist; dentist examining the mouth; dentist giving an injection; dentist drilling; lying in bed about to fall asleep / dreaming about dentists. Rings: very happy and not the least afraid; feeling very much afraid; feeling somewhat afraid; feeling very very much afraid (as printed). Each set in **two versions, for boys and for girls**. Can also be used with computer-aided head mounted display of virtual reality.
 
-[NOTE] TOP p145 prints "hand mounted display"; recorded under unsure as a probable misprint for head mounted."""
+TOP p145 prints "hand mounted display", a probable misprint for head mounted."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",

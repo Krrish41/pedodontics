@@ -41,11 +41,15 @@ CHAPTERS = [
 
 ### Definitions (TPD4 Reference, p664)
 
-* **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
-* **Pulp vitality testing:** "Assessment of the pulp's blood supply."
-* **Pulp sensibility testing:** "Assessment of the pulp's sensory response."
-* **Sensibility:** "Sensibility is defined as the ability to respond to a stimulus"
-* **Pulp sensitivity:** "Condition of the pulp being very responsive to a stimulus.\""""
+> **Dental pulp tests:** "Dental pulp tests are investigations that provide valuable diagnostic and treatment planning information to the dental clinician."
+
+> **Pulp vitality testing:** "Assessment of the pulp's blood supply."
+
+> **Pulp sensibility testing:** "Assessment of the pulp's sensory response."
+
+> **Sensibility:** "Sensibility is defined as the ability to respond to a stimulus"
+
+> **Pulp sensitivity:** "Condition of the pulp being very responsive to a stimulus.\""""
             },
             {
                 "title": "2. Classification of Pulp Tests",
@@ -66,7 +70,7 @@ CHAPTERS = [
 5. **Experimental invasive:** test cavity, anesthetic testing, pulp hemogram.
 6. **Recent developments (p672-673):** interleukins, gas desaturation, thermographic imaging, optical reflection vitalometry, cholesteric liquid crystals, color power Doppler, radiolabeled microspheres, xenon 133.
 
-### Conventional Methods, Table 8.2 (TOP Reference, p340, read from page image)
+### Conventional Methods, Table 8.2 (TOP Reference, p340)
 
 | Method | Technique or material | Interpretation |
 | :--- | :--- | :--- |
@@ -565,10 +569,13 @@ For vague, diffuse, strong pain that is poorly localized or referred.
 
 ### Definitions (TPD4 Reference, p671)
 
-* **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
-* **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
-* **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
-* **Specificity:** "describes the ability of a test to detect the absence of disease.\""""
+> **False positive:** "A false-positive response is where a nonvital tooth appears to respond positively to testing."
+
+> **False negative:** "A false-negative result means that a vital tooth has not responded positively to testing."
+
+> **Sensitivity:** "Sensitivity denotes the ability of a test to detect disease in patients who actually have the disease."
+
+> **Specificity:** "describes the ability of a test to detect the absence of disease.\""""
             },
             {
                 "title": "2. False Results",

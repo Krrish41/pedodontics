@@ -55,7 +55,8 @@ CHAPTERS = [
             },
             {
                 "title": "3. Concept",
-                "content": """* **Meaning (TPD4 Reference, p609):** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible."
+                "content": """> **Minimal intervention dentistry:** "The philosophy of minimal intervention dentistry has now arisen in an attempt to combine all the present knowledge of prevention, remineralization, ion exchange, healing, and adhesion with the object of reducing carious damage in the simplest and least invasive manner possible." *(TPD4 Reference, p609)*
+
 * The surgical approach is "inefficient and destructive" and "maximally interventionist".
 * **Started by** Knight and Hunt, **1984**; classification by Mount and Hume, **1997** *(TPD4 p610, p613)*.
 * **Closing message (p613):** natural tooth cannot really be imitated on a long-term basis, so retain it. Therapy for the disease is the **first line of defence**. An early lesion does not justify cutting tooth for theoretic resistance or mechanical retention."""
@@ -304,7 +305,7 @@ The table on p611 does not print entries for Site 2 Size 1 and 2 or for Site 3; 
                 "title": "3. Tunnel Cavity",
                 "content": """**Aim:** reach the lesion through the occlusal surface so as to keep the marginal ridge strong *(TPD4 Reference, p612)*.
 
-### TPD4 Flowchart (p612, read from page image)
+### TPD4 Flowchart (p612)
 
 1. Start the cavity in the direction of the lesion.
 2. After the lesion is spotted, use a **slow speed round bur** to remove remaining caries.

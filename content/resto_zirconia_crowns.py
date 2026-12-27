@@ -41,8 +41,9 @@ CHAPTERS = [
                 "title": "2. Definition and Need",
                 "content": """*(TPD4 Reference, p1035-1036)*
 
-* **Zirconia:** "Zirconia (zirconium dioxide, ZrO2), also named as "ceramic steel", has optimum properties for dental use - superior toughness, strength, and fatigue resistance, in addition to excellent wear properties and biocompatibility." *(p1036)*
-* **The crowns:** "Prefabricated monolith zirconia crowns are made of yttrium-stabilized zirconium and are either milled or injection molded." *(p1035)*
+> **Zirconia:** "Zirconia (zirconium dioxide, ZrO2), also named as "ceramic steel", has optimum properties for dental use - superior toughness, strength, and fatigue resistance, in addition to excellent wear properties and biocompatibility." *(p1036)*
+
+> **Prefabricated zirconia crowns:** "Prefabricated monolith zirconia crowns are made of yttrium-stabilized zirconium and are either milled or injection molded." *(p1035)*
 
 ### Why They Were Needed (p1035)
 
@@ -228,7 +229,7 @@ CHAPTERS = [
 | **3. Supragingival reduction** | **Chamfer** finish line of **0.5 to 1 mm** on all four sides, equigingival. If the contact is tight, break it | **Chamfer** bur; **taper** bur for the contact |
 | **4. Subgingival reduction** | Remove the chamfer line going **1 to 2 mm subgingival**, to a **feather edge or no finish line** | **Taper** bur |
 | **5. Check fit, control bleeding** | Check for **passive fit**. Control bleeding with pressure or hemostat | - |
-| **6. Cementation** | Clean, dry, fill, seat, clear the excess, take a radiograph | See section 4 |
+| **6. Cementation** | Clean, dry, fill, seat, clear the excess, take a radiograph | See "Cementation in Detail" |
 
 * **Company variation in Step 2:** **NuSmile** advocates a **sloped** occlusal pattern following the cuspal inclines; **Kinder Krown, Sprig and Kids-e** advocate a **flat** preparation.
 * **Print point:** Step 4 is headed "Supragingival reduction" in the text, but it goes 1 to 2 mm subgingival, and Figs 82.1A and B label it **subgingival preparation**."""

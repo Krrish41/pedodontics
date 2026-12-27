@@ -89,7 +89,7 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
 * Restorative options may be **biological** or **resin composite** (direct or indirect), or a **prefabricated crown** *(TPD4 p638)*.
 * **Print point:** p638 lists "Zirconia crowns (Cheng crowns, Kinder krowns)", but p641 describes both under composite faced steel crowns. Both names are also sold as zirconia crowns: see the zirconia topics of Chapter 82.
 
-### Treatment Flowchart for Restoring Primary Anterior Teeth (TPD4 p639, Read from Page Image)
+### Treatment Flowchart for Restoring Primary Anterior Teeth (TPD4 p639)
 
 | Branch | Type | Members |
 | :--- | :--- | :--- |
@@ -114,8 +114,9 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
             },
             {
                 "title": "5. Facial Cut Out (Open Face) Crown",
-                "content": """* **What:** the labial part of the anterior steel crown is removed and **composite** is placed in the labial fenestration as a facing *(TPD4 Reference, p639)*.
-* **TOP Reference (p332):** "simply a stainless steel crown with the labial surface trimmed away to leave a crown perimeter which is then restored with a resin veneering."
+                "content": """> **Facial cut out crown:** "simply a stainless steel crown with the labial surface trimmed away to leave a crown perimeter which is then restored with a resin veneering." *(TOP Reference, p332)*
+
+* **What:** the labial part of the anterior steel crown is removed and **composite** is placed in the labial fenestration as a facing *(TPD4 Reference, p639)*.
 * **Indication:** **maxillary canines**, where strength is a major requirement as compared to esthetics *(TPD4 p639)*.
 
 | Advantages | Disadvantages |
@@ -138,8 +139,9 @@ Small teeth, pulp close to the surface, thin enamel, little surface for bonding,
             },
             {
                 "title": "6. Preveneered Stainless Steel Crowns",
-                "content": """* **Definition (TPD4 Reference, p640):** "In these crowns, the composite resins and thermoplastics are bonded to the metal."
-* **Purpose (p640):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
+                "content": """> **Preveneered stainless steel crowns:** "In these crowns, the composite resins and thermoplastics are bonded to the metal." *(TPD4 Reference, p640)*
+
+**Purpose (p640):** a convenient, durable, reliable and esthetic solution to severely carious primary incisors.
 
 | Advantages (TPD4 p640) | Drawbacks (TPD4 p640) |
 | :--- | :--- |
@@ -247,8 +249,10 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
             },
             {
                 "title": "2. Polycarbonate Crowns: Definition and Properties",
-                "content": """* **Material (TPD4 Reference, p642):** "Polycarbonates are aromatic linear polyesters of carbonic acid."
-* **Clinical definition (TOP Reference, p321):** "Polycarbonate crowns are temporary crowns which can be given as fixed prosthesis to deciduous anterior teeth which will get exfoliated in future." (printed "anteerior")
+                "content": """> **Material:** "Polycarbonates are aromatic linear polyesters of carbonic acid." *(TPD4 Reference, p642)*
+
+> **Polycarbonate crowns:** "Polycarbonate crowns are temporary crowns which can be given as fixed prosthesis to deciduous anterior teeth which will get exfoliated in future." (printed "anteerior") *(TOP Reference, p321)*
+
 * **Thermoplastic:** molded as solids by heat and pressure. High **impact strength** and rigidity *(TPD4 p642)*.
 
 | Advantages | Disadvantages |
@@ -274,7 +278,7 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
             },
             {
                 "title": "4. Polycarbonate Crowns: Technique",
-                "content": """### TOP Reference, p321 (Eight Steps, Read from Page Image)
+                "content": """### TOP Reference, p321 (Eight Steps)
 
 1. **Select** by mesiodistal width and length (printed "cervico-mesial"), and by shade.
 2. Reduce labiolingually by about **0.5 mm**.
@@ -309,7 +313,8 @@ Select the crown, prepare the tooth, refine the preparation, trim, crimp, cement
             },
             {
                 "title": "6. Strip Crowns: Definition and Advantages",
-                "content": """* **Definition (TPD4 Reference, p644):** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth."
+                "content": """> **Strip crowns:** "These are celluloid crown forms that are the most effective for use in pediatric patients with extensive caries in anterior teeth." *(TPD4 Reference, p644)*
+
 * Forms are filled with **composite** and **bonded** on the tooth.
 
 ### Advantages (TPD4 p644)

@@ -47,13 +47,13 @@ CHAPTERS = [
 * The children's area should reflect the **percentage of children** in the practice.
 * Children are about **40%** of the nation's population and we live in a "child-centered" society: treat children as important visitors.
 
-> **Braham and Morris (as printed):** "The environment should encourage children to have the parents' side and well facilitate separation when child is transferred to the dental operation". *(TPD4 p57)* "Have" and "well" are probably "leave" and "will" *(extra)*.
+> **Environment (Braham and Morris):** "The environment should encourage children to have the parents' side and well facilitate separation when child is transferred to the dental operation". *(TPD4 p57; "have" and "well" are probably misprints for "leave" and "will")*
 
 **TOP p36:** the ideal clinic is easy to approach for self, staff and patients, with ample **car parking**. Consider the **age range**, from preschool to the late teens, and the parents."""
             },
             {
                 "title": "3. Layout",
-                "content": """*(TPD4 p57-58, Fig. 4.1; read from page image)* **Four to five compartments:**
+                "content": """*(TPD4 p57-58, Fig. 4.1)* **Four to five compartments:**
 
 | Compartment | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -206,7 +206,7 @@ Both are correct in their own book: quote the source. TPD4 also says bright colo
             },
             {
                 "title": "2. Impact on Child Behavior (TPD4 Table 4.1)",
-                "content": """*(TPD4 p58; read from page image)*
+                "content": """*(TPD4 p58)*
 
 | Children like | Children may not like |
 | :--- | :--- |
@@ -233,7 +233,7 @@ Both are correct in their own book: quote the source. TPD4 also says bright colo
             },
             {
                 "title": "3. Attitudes towards Dentistry (TOP Table 1.3)",
-                "content": """*(TOP p41; read from page image)*
+                "content": """*(TOP p41)*
 
 | Likes | Dislikes |
 | :--- | :--- |

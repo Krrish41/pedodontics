@@ -43,7 +43,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Primary palate; (b) Elevation of the palatal shelves; (c) Historical perspective of cleft surgery.
 * **Brief Answers (2 Marks each):** (1) Submucous cleft palate; (2) Velopharyngeal insufficiency; (3) Obturator; (4) Intermaxillary segment; (5) Cheiloplasty.
 
-### Formal Verbatim Definitions *(TPD4 Reference, p912)*
+### Definitions *(TPD4 Reference, p912)*
 > **Cleft:** "Split or divided; refers to muscle, skin, and bone."
 
 > **Cleft lip:** "Congenital deformity of the upper lip that varies from a notching to a complete division of the lip; any degree of clefting can exist."
@@ -117,7 +117,7 @@ CHAPTERS = [
 5. Muscular and jaw movements; forces from the tongue.
 6. Intrinsic factors: glycosaminoglycans, matrix components, collagen, mesenchymal cells.
 
-### Factors Behind a Cleft *(Flowchart on TPD4 Reference, p915; read from the page image)*
+### Factors Behind a Cleft *(Flowchart on TPD4 Reference, p915)*
 
 | Group | Factors |
 | :--- | :--- |
@@ -240,7 +240,7 @@ Given by **Victor Veau**, developed by **Stark in 1954**. The upper lip and jaw 
 
 About **25 percent** have an associated birth defect, chromosomal abnormality or genetic syndrome; more than **400 syndromes** are reported *(TPD4 p913)*.
 
-### India *(TOP Reference, p582, Table 11.18c; read from the page image)*
+### India *(TOP Reference, p582, Table 11.18c)*
 
 | Place | Lip and palate % | Palate % | Lip % |
 | :--- | :--- | :--- | :--- |
@@ -257,7 +257,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 | **One sibling, one parent** | 3.2 (as printed) |
 | **Two siblings, one parent** | 15.8 |
 
-[NOTE] "3.2" for a sibling and a parent is lower than for one sibling alone, so it is a probable misprint (extra)."""
+"3.2" for a sibling and a parent is lower than for one sibling alone, so it is a probable misprint (extra)."""
             },
             {
                 "title": "4. Etiology",
@@ -282,7 +282,7 @@ About **25 percent** have an associated birth defect, chromosomal abnormality or
 | **Maternal** | Alcohol, smoking, hypoxia |
 | **Gene-environment (polygenic)** | Multiple genes with small defects plus environment; most human clefts |
 
-[NOTE] The books differ on Van der Woude syndrome: autosomal **dominant** in TPD4 (p917), recessive in TOP (p583). Dominant is the accepted pattern (extra)."""
+The books differ on Van der Woude syndrome: autosomal **dominant** in TPD4 (p917), recessive in TOP (p583). Dominant is the accepted pattern (extra)."""
             },
             {
                 "title": "5. Associated Syndromes",
@@ -445,7 +445,7 @@ Veau leaves out an isolated cleft lip (extra)."""
                 "title": "5. Symbolic Classifications",
                 "content": """**Schuchardt and Pfeiffer** *(TPD4 Reference, p916)*: a chart with right and left boxes for lip, alveolus and hard palate and a triangle for the soft palate; shaded for **total** or **partial** cleft.
 
-### Striped Y *(TPD4 p916; TOP p586; numbers read from the page images)*
+### Striped Y *(TPD4 p916; TOP p586)*
 Kernahan proposed it in **1971** for rapid graphic presentation. The shaded area shows the cleft; the **incisive foramen** is where the limbs meet.
 
 | Area | Kernahan, 9 areas (TPD4 p916) | Millard, 11 areas (TPD4 p916; TOP p586) |
@@ -691,7 +691,7 @@ A **functionally normal** facial skeleton develops, except for the bony defect a
 * **Short Notes (5 Marks each):** (a) Prenatal genetic counseling of clefts (item 9, *TPD4 p928*); (b) Parental attitudes to a cleft child; (c) Fundamentals of the cleft palate team.
 * **Brief Answers (2 Marks each):** (1) Weachter's attitudes; (2) Recurrence risk; (3) Role of the audiologist; (4) Prenatal ultrasound; (5) Role of the nurse.
 
-### Formal Verbatim Definition
+### Definition
 > **Cleft palate-Craniofacial team (TPD4):** "Group of professionals involved in the care and treatment of patients having cleft lip/palate and other craniofacial malformations; consists of representatives from some of the following specialties: pediatrics, plastic surgery, otolaryngology, audiology, speech-language pathology, pedodontics, psychiatry, orthodontics, prosthodontics, psychology, social service, nursing, radiology, genetics, and oral surgery." *(TPD4 Reference, p912)*"""
             },
             {
@@ -863,7 +863,7 @@ Normally the soft palate moves up and closes the nose, so that sucking makes **n
 | **Cleft lip only** | Standard techniques, even breastfeeding; get a tight seal around breast or nipple; refer early to infant-feeding specialists *(TPD4 p921)* |
 | **Cleft palate, with or without lip** | Special bottle and technique; breast and regular bottle are rarely possible *(TPD4 p921)* |
 
-[NOTE] TPD4 also says "Breastfeeding should be encouraged" for oral clefts in general (p920), and later that direct breastfeeding is not an option in cleft palate (p921). Expressed breast milk satisfies both."""
+TPD4 also says "Breastfeeding should be encouraged" for oral clefts in general (p920), and later that direct breastfeeding is not an option in cleft palate (p921). Expressed breast milk satisfies both."""
             },
             {
                 "title": "4. Bottles and Teats",
@@ -1067,7 +1067,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 
 **Warn the family:** arch expansion can open an **oronasal fistula**, with more hypernasality and nasal regurgitation.
 
-[NOTE] The graft is usually timed at half to **two-thirds** of canine root formation (extra)."""
+The graft is usually timed at half to **two-thirds** of canine root formation (extra)."""
             },
             {
                 "title": "6. Speech, Hearing and Abandoned Procedures",
@@ -1082,7 +1082,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 4. Overdenture.
 5. Obturators in asymptomatic fistulae.
 
-[NOTE] TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588)."""
+TPD4 still lists obturators, presurgical orthopedics and retraction tape in Stage I (p922-923). **Answer:** they are still used in many centers, but not in every protocol. TOP itself includes presurgical orthopedics in its birth protocol (p588)."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -1196,11 +1196,11 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 | **10-12 years** | Plan future treatment; monitor dentition and growth; prevention | Orthodontic consultation |
 | **12-15 years** | **Orthodontic treatment**; yearly review | Oral and plastic surgeon; speech pathologist, as expansion may open a fistula and the voice changes in boys |
 
-[NOTE] Expansion appliances at 3 to 5 months cannot be fitted before teeth erupt; the line probably belongs to the primary dentition (extra)."""
+Expansion appliances at 3 to 5 months cannot be fitted before teeth erupt; the line probably belongs to the primary dentition (extra)."""
             },
             {
                 "title": "4. Surgical, Dental and Speech Branches (TPD4)",
-                "content": """*(TPD4 Reference, p925-926; tables read from the page image)*
+                "content": """*(TPD4 Reference, p925-926)*
 
 | Age | Plastic surgery | Orthodontic |
 | :--- | :--- | :--- |
@@ -1223,7 +1223,7 @@ Close in **three layers**: mucosa, muscle, skin. Equal philtral ridges, horizont
 | **6-11 years** | Annual evaluation; involution of adenoids; VPI; therapy |
 | **12-21 years** | Every **2-3 years** or as needed |
 
-[NOTE] "Violence prevention intervention" is printed where **VPI, velopharyngeal insufficiency**, is meant (extra)."""
+"Violence prevention intervention" is printed where **VPI, velopharyngeal insufficiency**, is meant (extra)."""
             },
             {
                 "title": "5. Psychology and Genetics Branches (TPD4)",

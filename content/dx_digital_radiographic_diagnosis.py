@@ -41,7 +41,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """*(TPD4 p117; quoted word for word)*
+                "content": """*(TPD4 p117)*
 
 > **Brightness:** "Digital equivalent to density or overall degree of image darkening".
 
@@ -57,7 +57,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Principle",
-                "content": """*(TPD4 Flowchart 9.1, p118; read from page image)*
+                "content": """*(TPD4 Flowchart 9.1, p118)*
 
 **Direct imaging (CCD, charge-coupled device)**
 
@@ -77,7 +77,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Intraoral Receptors Compared",
-                "content": """*(TPD4 Table 9.1, p117; read from page image)*
+                "content": """*(TPD4 Table 9.1, p117)*
 
 | Feature | Film | CCD | PSP |
 | :--- | :--- | :--- | :--- |
@@ -212,7 +212,7 @@ The book also calls it the "safest method with reduced exposure" *(p118)*."""
             },
             {
                 "title": "3. Components",
-                "content": """*(TPD4 Table 9.2, p119; read from page image)*
+                "content": """*(TPD4 Table 9.2, p119)*
 
 | Component | Details |
 | :--- | :--- |
@@ -398,7 +398,7 @@ The book adds that full clinical evaluation over a range of dental uses is still
             },
             {
                 "title": "5. Cone-Beam CT",
-                "content": """> **CBCT:** "an imaging technique consisting of X-ray CT where the X-rays are divergent, forming a cone" *(TPD4 p121)*.
+                "content": """> **CBCT:** "an imaging technique consisting of X-ray CT where the X-rays are divergent, forming a cone" *(TPD4 p121)*
 
 **Pioneers:** Attilio Tacconi, Piero Mozzo, Daniele Godi, Giordano Ronca *(TPD4 p121)*.
 

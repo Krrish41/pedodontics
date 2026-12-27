@@ -41,8 +41,10 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions and Types",
-                "content": """* **Lischer** *(TPD4 Reference, p490)*: orthodontic appliance is "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure."
-* **Graber** *(p490)*: "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction."
+                "content": """> **Orthodontic appliance (Lischer):** "a mechanism for the application of force to the teeth and their supporting tissues, to produce changes in their relations and to control the growth and development of this structure." *(TPD4 Reference, p490)*
+
+> **Removable orthodontic appliance (Graber):** "a removable orthodontic appliance is a device through which an optimal force is delivered to a tooth or a group of teeth in a predetermined direction." *(p490)*
+
 * **First one:** **Charles Hawley, 1908**, the Hawley's appliance *(p490)*.
 
 **Types (Graber and Neumann)** *(p490)*
@@ -159,7 +161,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
             },
             {
                 "title": "2. Definition, Action and Requirements",
-                "content": """**Definition** *(TPD4 Reference, p491)*: "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures."
+                "content": """> **Clasp:** "Clasp can be defined as a component of removable orthodontic appliance that retains and stabilizes an orthodontic appliance in the oral cavity by contacting the surface of the teeth or by engaging the interproximal embrasures." *(TPD4 Reference, p491)*
 
 **Mode of action** *(p491)*: between the maximum circumference of a tooth and its anatomical neck lie sloped surfaces, the **undercuts**. Clasps engage them.
 
@@ -370,7 +372,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
             },
             {
                 "title": "2. Springs: Definition and Classification",
-                "content": """**Definition** *(TPD4 Reference, p494)*: "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement."
+                "content": """> **Spring:** "Spring is an active component of removable orthodontic appliances which brings about the desired tooth movement." *(TPD4 Reference, p494)*
 
 | Basis *(p494)* | Types |
 | :--- | :--- |
@@ -398,7 +400,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
             },
             {
                 "title": "4. Canine Retractors: Classification",
-                "content": """**Definition** *(TPD4 Reference, p495)*: "Springs that bring about distal movement of canines are called as canine retractors."
+                "content": """> **Canine retractors:** "Springs that bring about distal movement of canines are called as canine retractors." *(TPD4 Reference, p495)*
 
 * **Location:** buccal, palatal.
 * **Design:** helical, looped.
@@ -699,7 +701,7 @@ The base plate can carry **bite planes**, for reducing overbite and reinforcing 
             },
             {
                 "title": "2. Definition and Principle",
-                "content": """**Definition** *(TPD4 Reference, p496)*: "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**.
+                "content": """> **Vestibular (oral) screen:** "It is a simple functional appliance that takes the form of a curved shield of acrylic placed in labial vestibule." Introduced by **Newell, 1912**. *(TPD4 Reference, p496)*
 
 **Principle** *(p496)*
 

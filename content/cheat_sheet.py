@@ -287,7 +287,7 @@ CHAPTERS = [
 | **Factors of impact** | Hallet 1954 | Energy, resilience, shape, direction | Energy = mass x velocity |
 | **Classification** | Ellis and Davey; Andreasen 1981 | 9 classes; 4 groups (WHO-based) | WHO 873.60-873.69 |
 | **Newer classifications** | Fried and Erickson 1995; Spinas 2002 (TPD4 p810) | Primary teeth I to VI; crown lesions A to D | b1, c1, d1 = pulp exposed; C = at least a third of the crown |
-| **Complicated crown fracture** | TPD4 p814; TOP p520 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
+| **Complicated crown fracture** | TPD4 p814; TOP p527 | Capping vs pulpotomy | 4-5 min (TPD4); 1 mm, 24 h; pulpotomy within 72 h (TOP) |
 | **Root fracture** | TPD4 p816-817; IADT 1 | Beam within 15-20 degrees | 0.5-7% / 2-4%; splint 2-3 months (TPD4) / 4 weeks (IADT) |
 | **Luxations** | TPD4 p818-821 | Intrusion shorter, extrusion longer | Wait 3 months (1-2 mm); splint 2-3 weeks; lateral 2 / 6-8 weeks |
 | **Avulsion** | DCNA 1995 (TPD4 p824) | Less than 20 / 20-60 / more than 60 min | Survival 51-89%, PDL 9-50%, pulp 4-15% |

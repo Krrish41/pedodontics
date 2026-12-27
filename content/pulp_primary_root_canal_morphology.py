@@ -109,7 +109,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Wall Thickness Printed on the Figures",
-                "content": """*(TPD4 Reference, p652-653, read from the page images of Figs 50.2 to 50.7)*
+                "content": """*(TPD4 Reference, p652-653)*
 
 The figures print numbers beside the outer surface and inside the dentin. **The book gives no unit and no legend.** They fit millimetres: outer number = pulp to tooth surface, inner number = dentin alone. This reading is an inference, not a statement of the book.
 
@@ -273,7 +273,7 @@ The figures print numbers beside the outer surface and inside the dentin. **The 
             },
             {
                 "title": "6. Wall Thickness Printed on the Molar Figures",
-                "content": """*(TPD4 Reference, p654-656, read from the page images of Figs 50.8 to 50.11)*
+                "content": """*(TPD4 Reference, p654-656)*
 
 As for the anterior teeth, the book prints **no unit and no legend**; the numbers fit millimetres (inference). Outer = pulp to surface; inner = dentin alone.
 

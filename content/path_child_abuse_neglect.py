@@ -52,7 +52,7 @@ CHAPTERS = [
 
 > **Forensic medicine (Rao 2000):** "is defined as the branch of medicine wherein the knowledge of medicine is applied to the knowledge of law in order to derive justice." *(TOP p708)*
 
-> **The expert:** "is a specialist who places his particular professional expertise at the disposal of those requesting his assistance, but leaves the legal conclusions that may be drawn from his results to the coroner judge." *(TOP p708)*"""
+> **Expert:** "is a specialist who places his particular professional expertise at the disposal of those requesting his assistance, but leaves the legal conclusions that may be drawn from his results to the coroner judge." *(TOP p708)*"""
             },
             {
                 "title": "3. Historical Perspective",
@@ -551,7 +551,7 @@ TOP figures also show a fractured femur and burns from hot water poured to stop 
                 "title": "2. Definitions",
                 "content": """> **Child sexual abuse (National Center on Child Abuse and Neglect):** "contacts or interactions between a child and an adult when the child is being used for the sexual stimulation of the perpetrator or another person." *(TPD4 p986, p989)*
 
-> **Also:** "any sexual activity with a child under age 18 by an adult." *(TPD4 p989)*
+> **Child sexual abuse:** "any sexual activity with a child under age 18 by an adult." *(TPD4 p989)*
 
 US federal statutes include child pornography, rape, molestation, incest and child prostitution *(TPD4 p989)*."""
             },

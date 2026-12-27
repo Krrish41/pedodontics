@@ -45,7 +45,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Prevention of medical emergencies; (b) Pediatric dosage schedule for emergency drugs; (c) Emergency preparedness of a pedodontic office.
 * **Brief Answers (2 Marks each):** (1) Define emergency; (2) First three concerns in any emergency; (3) Why are child doses listed as a range? (4) Epinephrine dose for a child in anaphylaxis; (5) Treatment of insulin shock in an unconscious child.
 
-### Formal Verbatim Definitions *(TPD4 Reference, p859)*
+### Definitions *(TPD4 Reference, p859)*
 > **Emergency (textbook):** "Emergency is a condition that warrants for immediate attention by the doctor. This situation is an unexpected one under unforeseen circumstances and calls for an urgent treatment."
 
 > **Emergency (Dorland's Medical dictionary):** "A sudden, urgent, usually unforeseen occurrence requiring immediate action."
@@ -116,7 +116,7 @@ CHAPTERS = [
 | **Cardiac arrest** | 20-30 seconds of gasping respirations, respiratory arrest, no pulse, cyanosis, pupils dilated, centric and fixed | Place patient on floor, CPR until hospitalization |
 | **Adrenal crisis** | Past history of episodes, weakness, pallor, perspiration, weak and rapid pulse | Oxygen and supportive therapy until hospitalized; **Decadron IV or IM 1-4 mg (child)**, 4-6 mg (adult) |
 
-[WARNING] Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus."""
+Extra, not in the book: the table prints "IV or intralingual" for epinephrine in anaphylaxis. Current guidelines give the first dose **intramuscularly** into the outer thigh: **0.01 mg/kg of 1:1000** (0.01 mL/kg), up to 0.3 mg in a child and 0.5 mg in an adult. Undiluted 1:1000 is not given as an IV bolus."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -188,7 +188,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Shock and its management in the dental setting (questionnaire item 1, *TPD4 Reference, p867*); (b) Hypotension during oral surgery; (c) Hypertensive episode in the dental chair.
 * **Brief Answers (2 Marks each):** (1) Define shock; (2) Shock position; (3) Dose of atropine; (4) Early signs of syncope; (5) When may dental treatment restart after syncope?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Syncope:** "It is a transient loss of consciousness due to cerebral anoxia. It is perhaps the most common untoward accident seen in the dental clinic." *(TPD4 Reference, p866)*
 
 > **Shock:** "It is a phenomenon marked by circulatory deficiency which is either cardiac or vasomotor in origin exhibiting marked hypotension." *(TPD4 Reference, p859)*
@@ -233,7 +233,7 @@ CHAPTERS = [
 | **2. Syncope** | Jerky, irregular or shallow, imperceptible breathing or apnea; dilated pupils; convulsions; bradycardia; asystole; hypotension; weak pulse |
 | **3. Postsyncope** | Regains consciousness; short period of disorientation; blood pressure begins to rise; heart rate comes to base line; pulse becomes stronger |
 
-[NOTE] The book prints no list under "Presyncope", only the 30 second figure. The reading that the early and late signs belong there is added."""
+The book prints no list under "Presyncope", only the 30 second figure. The reading that the early and late signs belong there is added."""
             },
             {
                 "title": "4. Syncope: Treatment and Prevention",
@@ -294,7 +294,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 5. **Mephentermine 15 mg** intramuscularly.
 6. **Hydrocortisone succinate 100 mg** to combat stress.
 
-[NOTE] "Less than 6 per minute" is as printed on p862; it is a probable misprint for 60 per minute (extra)."""
+"Less than 6 per minute" is as printed on p862; it is a probable misprint for 60 per minute (extra)."""
             },
             {
                 "title": "7. Hypertension",
@@ -397,7 +397,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 * **Short Notes (5 Marks each):** (a) Management of anaphylaxis in the dental operatory (questionnaire item 2, *TPD4 Reference, p867*); (b) Gell and Coombs classification; (c) Angioedema.
 * **Brief Answers (2 Marks each):** (1) Drug of choice in anaphylaxis; (2) Child dose of epinephrine; (3) Which type is IgE mediated? (4) Two antihistamines with doses; (5) Why are corticosteroids not the first drug?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Allergic reaction:** "It is an unwanted response of the body to a complete dose of the drug. It is the result of immunological response of/in the individual." *(TPD4 Reference, p859)*
 
 > **Anaphylaxis:** "This is a severe systemic type allergic reaction and is a medical emergency." *(TPD4 Reference, p860)*"""
@@ -457,7 +457,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 | **Intubated patient** | Can be given endotracheally |
 | **Child** *(p867)* | 1:1000, **0.125-0.25 cc** |
 
-[WARNING] The IV doses of 0.5 to 2 mg of undiluted 1:1,000 epinephrine are printed on p860 and are adult figures. Current practice prefers the IM route for the first dose (extra). For a child quote the 0.125-0.25 cc figure.
+The IV doses of 0.5 to 2 mg of undiluted 1:1,000 epinephrine are printed on p860 and are adult figures. Current practice prefers the IM route for the first dose (extra). For a child quote the 0.125-0.25 cc figure.
 
 ### Corticosteroids *(TPD4 Reference, p860)*
 * For asthma, edema or pruritus. **Too slow acting** for an emergency situation.
@@ -537,7 +537,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 * **Short Notes (5 Marks each):** (a) Management of an asthmatic attack in the dental chair; (b) Hyperventilation; (c) Swallowed and aspirated objects; (d) Dental considerations for the asthmatic child.
 * **Brief Answers (2 Marks each):** (1) Three ways to prevent aspiration; (2) Maneuver for an infant; (3) Phases of complete obstruction; (4) Extrinsic asthma; (5) Globus hystericus.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Bronchospasm:** "Bronchospasm is a generalized contraction of bronchial smooth muscles resulting in the restriction of airflow." *(TPD4 Reference, p860)*
 
 > **Hyperventilation:** "It denotes the increase in alveolar ventilation disturbing the optimum levels of oxygen and carbon dioxide. It is caused by abnormally rapid and deep breathing leading to respiratory alkalosis." *(TPD4 Reference, p861)*
@@ -639,7 +639,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 | Epinephrine 1:1000 | Consider "0.3 g" every 20 minutes (as printed); child 0.125-0.25 cc subcutaneously *(p867)* | **0.3 ml subcutaneously** |
 | Others | Stop treatment, monitor vital signs, call EMS if no improvement, start IV | |
 
-[NOTE] "0.3 g" on p861 is a misprint for 0.3 mg, that is 0.3 mL of 1:1000 (working added; it agrees with *TOP Reference*).
+"0.3 g" on p861 is a misprint for 0.3 mg, that is 0.3 mL of 1:1000 (working added; it agrees with *TOP Reference*).
 
 ### Dental Considerations for the Asthmatic Child
 * History: how often the attacks come and what precipitates them *(TPD4 p861)*; severity and medication *(TOP p560)*.
@@ -672,7 +672,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 6. If available, **Versed (midazolam)** IV 1 mg/minute up to 4-6 mg, or IM 5 mg, to calm the patient.
 7. Determine what precipitated the attack.
 
-[NOTE] The midazolam figures are adult doses. Oxygen is not in the list: the problem is too little carbon dioxide (reason added)."""
+The midazolam figures are adult doses. Oxygen is not in the list: the problem is too little carbon dioxide (reason added)."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -758,7 +758,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 * **Short Notes (5 Marks each):** (a) Management of angina pectoris in the dental office; (b) Differentiate angina from myocardial infarction; (c) Cardiopulmonary arrest; (d) Cerebrovascular accident.
 * **Brief Answers (2 Marks each):** (1) Dose of nitroglycerin; (2) Aspirin in infarction; (3) Elective surgery after infarction; (4) Signs of cardiac arrest; (5) What is a TIA?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Ischemic heart disease:** "It denotes ischemia of the myocardium leading to arrhythmias, angina pectoris, myocardial infarction and sudden death." *(TPD4 Reference, p862)*
 
 > **Cardiopulmonary arrest:** "There is sudden arrest of ventilation and circulation." *(TPD4 Reference, p862)*
@@ -781,7 +781,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 5. Call the patient's physician at once *(p862)*.
 6. Monitor, assess and record vital signs *(p863)*.
 
-[NOTE] The repeat interval is printed three ways: "can be repeated after 5 times" *(p862)*, every 5 minutes *(p863)*, and 3 minutes, three times *(p867)*. Quote every 5 minutes."""
+The repeat interval is printed three ways: "can be repeated after 5 times" *(p862)*, every 5 minutes *(p863)*, and 3 minutes, three times *(p867)*. Quote every 5 minutes."""
             },
             {
                 "title": "3. Acute Myocardial Infarction",
@@ -791,7 +791,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 * Pain **not relieved** by rest or nitroglycerin and of **long duration**.
 * Women may have different signs: **upper abdominal pain and fatigue**.
 
-[NOTE] The list on p863 also repeats "short duration" from the angina list; it contradicts the "long duration" line and is probably a printing slip.
+The list on p863 also repeats "short duration" from the angina list; it contradicts the "long duration" line and is probably a printing slip.
 
 ### Treatment *(TPD4 Reference, p862-863)*
 1. Semi-upright or upright position; oxygen.
@@ -823,7 +823,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 
 **Sequence:** precordial thump, DC shock, DC shock, DC shock, endotracheal intubation, adrenalin, CPR in the ratio 5:1 (massage to ventilation), DC shock.
 
-[WARNING] These figures (A-B-C order, 1-1½ inch, 60-80 per minute, 5:1) are **older** than those of the next chapter, which follows AHA 2010: C-A-B, at least 2 inches, at least 100 per minute, 30:2 *(TPD4 Reference, p870)*. In the exam give the Chapter 67 figures and mention this as the earlier method."""
+These figures (A-B-C order, 1-1½ inch, 60-80 per minute, 5:1) are **older** than those of the next chapter, which follows AHA 2010: C-A-B, at least 2 inches, at least 100 per minute, 30:2 *(TPD4 Reference, p870)*. In the exam give the Chapter 67 figures and mention this as the earlier method."""
             },
             {
                 "title": "5. Cerebrovascular Accident and TIA",
@@ -919,7 +919,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 * **Short Notes (5 Marks each):** (a) Management of an epileptic seizure in the dental chair; (b) Acute adrenal insufficiency; (c) Steroid supplementation before dental treatment; (d) Status epilepticus.
 * **Brief Answers (2 Marks each):** (1) Kussmaul's respiration; (2) Dose of glucagon; (3) Pediatric dose of diazepam; (4) Addison's disease; (5) When is steroid supplementation not required?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Epilepsy:** "This is a central nervous system disturbance involving convulsions followed by loss of consciousness." *(TPD4 Reference, p865)*
 
 > **Status epilepticus:** "When two or more seizures occur in succession, it is labeled as status epilepticus." *(TPD4 Reference, p865)*
@@ -950,7 +950,7 @@ A fall in blood pressure during oral surgical procedures can be due to a simple 
 
 * *TOP Reference (p559):* give the injections if there is no recovery in **2-5 minutes** and the patient is unconscious. Recovery takes **5 to 10 minutes**. Give oral glucose when conscious, to prevent recurrence. No response after **five minutes**: start emergency procedures.
 
-[NOTE] "5% concentration" is clear on the page image of *TOP* p559, but *TPD4* gives 50 percent twice (p863, p867). 5% is a probable misprint.
+*TOP* prints "5% concentration" (p559), but *TPD4* gives 50 percent twice (p863, p867). 5% is a probable misprint.
 
 ### Hyperglycemia
 * *TPD4 Reference (p863):* circulating insulin is ineffective because tissue perfusion is poor, so **improve perfusion first: 1 liter of fluid in the first half hour**, then 1 liter per hour until dehydration is corrected. **Insulin** is the mainstay: it lowers blood sugar and prevents further lipolysis, so ketones and hydrogen ions do not accumulate.
@@ -986,7 +986,7 @@ Mental confusion; muscle weakness; fatigue; nausea and vomiting; hypotension; in
 6. Repeat **every 6 hours for 24 hours**. If stable, reduce to 50 mg (dexamethasone 4 mg) every 6 hours, then taper orally over **4-5 days**.
 7. Quick reference dose, both editions: **Decadron IV or IM, 1-4 mg (child)**, 4-6 mg (adult), with oxygen and supportive therapy until hospitalized *(TPD4 Reference, p867)*.
 
-[NOTE] The 4th edition stops its list at oxygen; it prints no hydrocortisone dose here. For dental treatment of a suppressed patient it asks for supplementation equivalent to **100 mg of cortisol** *(TPD4 Reference, p864)*.
+The 4th edition stops its list at oxygen; it prints no hydrocortisone dose here. For dental treatment of a suppressed patient it asks for supplementation equivalent to **100 mg of cortisol** *(TPD4 Reference, p864)*.
 
 ### Is Steroid Supplementation Needed? *(TPD4 Reference, p864)*
 Use stress reduction protocols and get a medical consult. These guidelines replace the old "rule of two's".
@@ -1033,7 +1033,7 @@ Use stress reduction protocols and get a medical consult. These guidelines repla
 
 * **Tongue:** the book advises a **blunt object between the teeth** to avoid crush injury.
 
-[NOTE] Current first aid advice is to put nothing in the mouth during a seizure (extra, not in the source). Give the textbook line if asked for it, and add this."""
+Current first aid advice is to put nothing in the mouth during a seizure (extra, not in the source). Give the textbook line if asked for it, and add this."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -1121,7 +1121,7 @@ Use stress reduction protocols and get a medical consult. These guidelines repla
 * **Short Notes (5 Marks each):** (a) Local anesthetic toxicity in a child: signs and management; (b) What is hypochlorite accident? (questionnaire item 3, *TPD4 Reference, p867*); (c) Epinephrine overdose; (d) Prevention of adverse drug reactions.
 * **Brief Answers (2 Marks each):** (1) Maximum dose of lidocaine; (2) Cause of slow onset toxicity; (3) Why aspirate? (4) Two drug interactions of epinephrine; (5) Three signs of a hypochlorite accident.
 
-### Formal Verbatim Definition *(TPD4 Reference, p864)*
+### Definition *(TPD4 Reference, p864)*
 > **Hypochlorite accident:** "It is due to expelling of an irrigant such as NaOCl beyond the apex. This happens only by locking the needle of the irrigating syringe in the canal and forcefully injecting the irrigant." """
             },
             {
@@ -1168,9 +1168,9 @@ The midazolam figures are adult doses (extra)."""
 | **Epinephrine**, healthy adult | "0.2 mg/kg" (as printed) |
 | **Epinephrine**, cardiac patient | "0.04 mg/kg" (as printed) |
 
-[WARNING] The epinephrine unit is a probable misprint: 0.2 mg and 0.04 mg are the usual **total** doses per visit, not per kilogram (extra).
+The epinephrine unit is a probable misprint: 0.2 mg and 0.04 mg are the usual **total** doses per visit, not per kilogram (extra).
 
-[NOTE] The local anesthesia chapter differs: bupivacaine **1.3 mg/kg** and mepivacaine with vasoconstrictor **4.4 mg/kg** *(TPD4 Reference, p775)*; *TOP Reference* gives lidocaine 4 mg/kg and bupivacaine 1.2 mg/kg *(TOP Reference, p477)*. For a child use the lower figures.
+The local anesthesia chapter differs: bupivacaine **1.3 mg/kg** and mepivacaine with vasoconstrictor **4.4 mg/kg** *(TPD4 Reference, p775)*; *TOP Reference* gives lidocaine 4 mg/kg and bupivacaine 1.2 mg/kg *(TOP Reference, p477)*. For a child use the lower figures.
 
 ### Avoiding an Adverse Drug Reaction *(TPD4 Reference, p864)*
 * **Prevention is the key.** Take a complete medical history; look for diseases that affect the use of a drug.

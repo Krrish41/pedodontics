@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Root canal anatomy of primary molars; (b) Single visit versus multiple visit pulpectomy; (c) Access opening in primary teeth; (d) Lesion sterilization and tissue repair (guideline).
 * **Brief Answers (2 Marks each):** (1) Why is "pulp canal treatment" preferred to pulpectomy in primary teeth? (2) Interval between pulpectomy appointments; (3) Working length in primary teeth; (4) Who gave indications for multiple visit pulpectomy? (5) Approach for access in maxillary primary incisors.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Pulpectomy (Mathewson 1995):** "the complete removal of the necrotic pulp from the root canals of primary teeth and filling them with an inert resorbable material so as to maintain the tooth in the dental arch." *(TPD4 Reference, p706)*
 
 > **Pulpectomy (Finn):** "removal of all pulpal tissue from the coronal and radicular portions of the tooth." *(TPD4 Reference, p706)*
@@ -305,7 +305,7 @@ Open the chamber; enlarge orifices into receptacles; clean walls with 37% phosph
 * **Short Notes (5 Marks each):** (a) Zinc oxide eugenol as a root canal filling material for primary teeth; (b) Vitapex; (c) Iodoform pastes (KRI, Maisto).
 * **Brief Answers (2 Marks each):** (1) Who gave the ideal requirements? (2) Who advocated the lentulospiral technique? (3) Composition of KRI paste; (4) Why is gutta percha contraindicated? (5) Gauge of mechanical syringe needle; (6) Bidirectional spiral; (7) NaviTip; (8) Hollow tube effect.
 
-### Formal Verbatim Definition
+### Definition
 > **Aim of obturation:** "The aim in obturating the root canal system is to prevent recontamination of the canal from either apical or coronal leakage and to isolate and neutralize any remaining pulpal tissue or bacteria." *(TPD4 Reference, p710)*
 
 > **Ultimate goal of obturation:** "The ultimate goal of endodontic obturation is to create a fluid-tight seal along the length of the root canal system, from the coronal opening to the apical termination." *(TPD4 Reference, p710)*
@@ -329,7 +329,7 @@ An ideal technique offers **consistency**, is **easy to use** and can be **maste
 | Mineral trioxide aggregate | Tricalcium aluminate + tricalcium silicate + silicate oxide + tricalcium oxide + bismuth oxide |
 | Endoflas | Barium sulfate + calcium hydroxide + iodoform + zinc oxide eugenol |
 
-### Composition with Quantities (Table 8.11) *(TOP Reference, p361, read from page image)*
+### Composition with Quantities (Table 8.11) *(TOP Reference, p361)*
 | Walkhoff paste | KRI paste | Maisto paste | Vitapex (Fig. 8.8) |
 | :--- | :--- | :--- | :--- |
 | Parachlorophenol | Iodoform 80.8% | Zinc oxide 14 gms | Calcium hydroxide |
@@ -519,7 +519,7 @@ Coat walls with thin watery mix using a reamer, then thick mix with lentulospira
             },
             {
                 "title": "8. Comparison Tables",
-                "content": """### Comparison of Materials for Pulpectomy in Primary Teeth (Table 8.12) *(TOP Reference, p363, read from page image; Y = yes)*
+                "content": """### Comparison of Materials for Pulpectomy in Primary Teeth (Table 8.12) *(TOP Reference, p363; Y = yes)*
 | Property | ZOE | Ca(OH)2 with iodoform (Vitapex) | KRI paste |
 | :--- | :--- | :--- | :--- |
 | 1. Resorbs at the same rate as the tooth | - | - | - |
@@ -627,7 +627,7 @@ Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
 * **Short Notes (5 Marks each):** (a) Lesion sterilization and tissue repair; (b) Triple antibiotic paste; (c) Newer obturating materials for primary teeth.
 * **Brief Answers (2 Marks each):** (1) NIET; (2) Ratio of the three mixture; (3) Endoflas-CF; (4) Calen paste; (5) Which drug of the mixture discolors teeth?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Theory of LSTR (TPD4):** "The theory behind lesion sterilization and tissue repair (LSTR) is that the repair of damaged tissue might occur if lesions are disinfected." *(TPD4 Reference, p715)*
 
 > **LSTR (AAPD Guideline):** "Lesion sterilization/tissue repair (LSTR) is a procedure that usually has no instrumentation of the root canals but, instead, an antibiotic mixture is placed in the pulp chamber which is intended to disinfect the root canals." *(AAPD Guideline, p4)*
@@ -806,14 +806,14 @@ Vitapex - Neo Dental Chemical Products Co. Ltd., Tokyo, Japan (2000).
 * **Short Notes (5 Marks each):** (a) Frank's criteria for apexification (questionnaire item 7); (b) MTA apical barrier versus calcium hydroxide apexification; (c) Problems in treating an immature incisor with a necrotic pulp.
 * **Brief Answers (2 Marks each):** (1) Define apexification (Cohen); (2) What is a blunderbuss canal? (3) How short of the apex is Ca(OH)2 placed? (4) When is the tooth re-entered? (5) Which file size tests the apical barrier?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apexification (TPD4):** "It is a method of inducing apical closure by formation of a mineralized tissue in the apical region of a nonvital permanent tooth with an incompletely formed root apex." *(TPD4 Reference, p715)*
 
 > **Apexification (Cohen):** "It is defined as a method to induce development of the root apex of an immature pulpless tooth by formation of osteocementum/bone like tissue." *(TPD4 Reference, p715)*
 
 > **Apexification (Morse et al. 1990):** "Apexification is a method of inducing apical closure through the formation of mineralized tissue in the apical pulp region of a nonvital tooth with an incompletely formed root and an open apex." *(TPD4 Reference, p715)*
 
-> **Apexification (TOP, Table 8.13):** "It is the method of inducing the development of root apex in an immature pulpless tooth by formation of osteocementum or other bone like tissue." *(TOP Reference, p364)*
+> **Apexification (TOP):** "It is the method of inducing the development of root apex in an immature pulpless tooth by formation of osteocementum or other bone like tissue." *(TOP Reference, p364, Table 8.13)*
 
 > **Apexification (AAPD Guideline):** "Apexification is a method of inducing root end closure of an incompletely formed nonvital permanent tooth by removing the coronal and nonvital radicular tissue just short of the root end." *(AAPD Guideline, p7)*
 
@@ -929,7 +929,7 @@ Nonvital permanent teeth with incompletely formed roots; should give increased r
 5. On recall in **1 to 3 weeks**, remove the restoration and clean the canal.
 6. **Avoid instrumentation of the dentin walls near the apex.**
 7. Mix Ca(OH)2 and CMCP paste on a glass slab; carry it to the canal and force it to the apex with a large plugger or cone-shaped instrument to fill the canal completely; check by radiograph.
-8. At the **6 month recall**, look for radiographic evidence of apical closure (Weine 1976 - five alternatives, section 7).
+8. At the **6 month recall**, look for radiographic evidence of apical closure (Weine 1976 - five alternatives, see "Evaluation, Outcomes, Failures & Complications").
 9. When apical closure is accomplished, complete the root canal filling.
 10. If not complete, repeat cleaning and insertion of the Ca(OH)2-CMCP paste.
 

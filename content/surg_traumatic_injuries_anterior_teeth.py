@@ -52,7 +52,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Hallet's factors influencing dental trauma; (b) Etiology and predisposing factors of dental injuries in children; (c) Response of oral tissues to trauma; (d) Classify injuries to the permanent teeth in a pediatric patient (*TOP Reference, p532*).
 * **Brief Answers (2 Marks each):** (1) Which tooth is most commonly injured and in what percentage? (2) Most common injury in primary and in permanent teeth? (3) Give Ellis Class IX; (4) Who gave the four factors of impact and in which year? (5) Which WHO code denotes avulsion? (6) What does subclass c1 of Spinas mean? (7) Give Fried and Erickson Class IV.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Injury (TPD4):** "An injury can be defined as an interruption in the continuity of tissues. The result of this process can either be tissue repair, where the continuity is restored but the healed tissue differs in anatomy and function or tissue regeneration, where both anatomy and function are restored." *(TPD4 Reference, p801)*
 
 > **Trauma (TOP):** "Trauma refers to injury; damage; impairment; external violence producing injury or degeneration." *(TOP Reference, p498)*
@@ -646,7 +646,7 @@ H/O loss of consciousness; altered mental status; dilated and unreactive pupil; 
 | Percussion | Tap with mirror handle vertically and horizontally, starting on a **non-injured tooth**; pain means PDL injury; **hard metallic sound = tooth locked in bone**; **dull sound = subluxation or extrusive luxation**. **Periotest** is a calibrated percussion instrument but its force may add trauma, as in root fractures |
 | Pulp testing | Controversial at the initial visit (needs a cooperative, relaxed patient); serves as a reference for later follow-up; the principle is to transmit stimuli to the sensory receptors of the pulp and register the reaction |
 
-TOP adds the signs to record: pain, crepitation, limited mandibular opening or excursions, step defects in bone contour, anesthesia or paresthesia *(TOP Reference, p513)*. Enamel infractions are easily visualized when the light beam is directed parallel to the vertical axis of the tooth *(TOP Reference, p519)*."""
+TOP adds the signs to record: pain, crepitation, limited mandibular opening or excursions, step defects in bone contour, anesthesia or paresthesia *(TOP Reference, p513)*. Enamel infractions are easily visualized when the light beam is directed parallel to the vertical axis of the tooth *(TOP Reference, p526)*."""
             },
             {
                 "title": "3. Diagnostic Workup: Radiographs, Pulp Tests and Special Tests",
@@ -750,9 +750,9 @@ All traumatized teeth are reviewed initially after **1 month, at 3 months and th
         "key_points": [
             "Enamel infractions are crazing within enamel that does not cross the DEJ; treatment is layering with composite (TPD4 Reference, p813).",
             "Uncomplicated crown fracture: immediate Ca(OH)2 on exposed dentin and restore; permanent treatment by reattachment, composite or full coverage crown (TPD4 Reference, p814).",
-            "One square millimetre of dentin exposes 20,000 to 45,000 dentinal tubules; dentin exposed less than 24 hours has a good prognosis (TOP Reference, p519).",
+            "One square millimetre of dentin exposes 20,000 to 45,000 dentinal tubules; dentin exposed less than 24 hours has a good prognosis (TOP Reference, p526).",
             "Complicated crown fracture: small exposure, exposed not more than 4 to 5 minutes - pulp capping; large exposure, more than 5 minutes - pulpotomy or RCT (TPD4 Reference, p814).",
-            "TOP: pulp capping for exposure less than 1 mm, not over 24 hours, minimal hemorrhage; pulpotomy for larger exposure seen within 72 hours; pulpectomy when exposure is more than 72 hours (TOP Reference, p520-521).",
+            "TOP: pulp capping for exposure less than 1 mm, not over 24 hours, minimal hemorrhage; pulpotomy for larger exposure seen within 72 hours; pulpectomy when exposure is more than 72 hours (TOP Reference, p527-528).",
             "Root fractures: 0.5 to 7 percent in permanent and 2 to 4 percent in primary teeth; visible only if the beam is within 15 to 20 degrees of the fracture plane (TPD4 Reference, p816).",
             "TPD4: rigid acid etch splint for 2 to 3 months; IADT: passive flexible splint for 4 weeks, up to 4 months for cervical fractures (TPD4 Reference, p817; IADT Guideline 1, Table 7, p7)."
         ],
@@ -766,14 +766,14 @@ All traumatized teeth are reviewed initially after **1 month, at 3 months and th
 * **Short Notes (5 Marks each):** (a) Enamel infraction; (b) Crown-root fracture; (c) Vertical root fracture; (d) Reattachment of a fractured fragment.
 * **Brief Answers (2 Marks each):** (1) Within how many minutes of exposure is pulp capping advised? (2) How many tubules per square mm of dentin? (3) Splinting period for root fracture? (4) Another name for vertical root fracture; (5) Which IADT material is placed on a traumatic pulp wound?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Crown-root fracture:** "It is defined as a fracture involving enamel, dentin, and cementum." *(TPD4 Reference, p815)*
 
 > **Root fracture:** "It is defined as fractures involving dentin, cementum, and pulp." *(TPD4 Reference, p816)*
 
-> **Apexogenesis (TOP):** "physiological root end development and formation". *(TOP Reference, p520)*
+> **Apexogenesis (TOP):** "physiological root end development and formation". *(TOP Reference, p527)*
 
-> **Apexification (TOP):** "Apexification is defined as a method of inducing apical closure by the formation of osteocementum or a similar hard tissue or the continued apical development of the root(s) of an incompletely formed tooth in which the pulp is no longer vital." *(TOP Reference, p520)*
+> **Apexification (TOP):** "Apexification is defined as a method of inducing apical closure by the formation of osteocementum or a similar hard tissue or the continued apical development of the root(s) of an incompletely formed tooth in which the pulp is no longer vital." *(TOP Reference, p527)*
 
 > **Uncomplicated crown fracture, enamel-dentin (IADT):** "A fracture confined to enamel and dentin without pulp exposure." *(IADT Guideline 1, Table 3, p3)*
 
@@ -816,23 +816,23 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
             },
             {
                 "title": "4. Management of Crown Fractures (Permanent Teeth)",
-                "content": """### Enamel Infraction *(TPD4 Reference, p813; TOP Reference, p519)*
+                "content": """### Enamel Infraction *(TPD4 Reference, p813; TOP Reference, p526)*
 * TPD4: treatment is **layering with composite**.
 * TOP: no treatment required, but because of associated injury to blood vessels, **vitality tests at regular intervals**.
 
-### Enamel Fracture (Ellis Class I) *(TPD4 Reference, p813; TOP Reference, p519; IADT Guideline 1, Table 2, p3)*
+### Enamel Fracture (Ellis Class I) *(TPD4 Reference, p813; TOP Reference, p526; IADT Guideline 1, Table 2, p3)*
 * TPD4: restoration with **composite resin**; corrective grinding and removal of sharp edges is also useful.
 * TOP: a radiograph to determine the full extent; **smoothening and fluoride application** to strengthen the surface layer is usually the treatment of choice; alternatively acid etch composite.
 * IADT: bond the fragment back if available; or smooth the edges or place composite; follow up at **6-8 weeks and 1 year**.
 
 ### Uncomplicated Crown Fracture - Enamel and Dentin (Ellis Class II)
 * **TPD4 (p814):** immediate provisional treatment - place **Ca(OH)2** on exposed dentin and restore; permanent treatment - **reattachment** of the crown fragment, composite, or full coverage crown.
-* **TOP (p519):** radiograph and vitality tests; one square mm of dentin exposes **20,000 to 45,000 tubules**, so any exposure needs immediate attention. Prognosis depends on: (1) time dentin has been exposed (**less than 24 hours** good); (2) remaining dentin thickness over the pulp; (3) state of pulp development. Apply **Ca(OH)2 or glass ionomer** at the earliest; restore with acid etch composite or a temporary crown; recall to check vitality; an **orthodontic band** may serve as a temporary matrix for the dressing; or **reattach** the fragment with composite after cleaning with saline.
+* **TOP (p526):** radiograph and vitality tests; one square mm of dentin exposes **20,000 to 45,000 tubules**, so any exposure needs immediate attention. Prognosis depends on: (1) time dentin has been exposed (**less than 24 hours** good); (2) remaining dentin thickness over the pulp; (3) state of pulp development. Apply **Ca(OH)2 or glass ionomer** at the earliest; restore with acid etch composite or a temporary crown; recall to check vitality; an **orthodontic band** may serve as a temporary matrix for the dressing; or **reattach** the fragment with composite after cleaning with saline.
 * **IADT Guideline 1 (Table 3, p3):** if the fragment is available and intact, bond it back, after **rehydrating in water or saline for 20 min**; cover exposed dentin with **glass ionomer or bonding agent and composite**; if exposed dentin is **within 0.5 mm of the pulp (pink, no bleeding)**, place a **calcium hydroxide lining** covered with glass ionomer. Follow up at 6-8 weeks and 1 year.
 
 ### Complicated Crown Fracture (Ellis Class III)
 * **TPD4 (p814):** treatment depends on extent and time of exposure. **Small exposure, not exposed more than 4 to 5 minutes: pulp capping.** **Large exposure, exposed more than 5 minutes: pulpotomy / RCT** (Figs 63.10A to E: RCT and reattachment).
-* **TOP (p519-521):** factors - size of exposure; contamination (duration and place of injury); pulp vitality; root development. Procedures: direct pulp capping, pulpotomy (apexogenesis), pulpectomy, apexification, extraction.
+* **TOP (p526-528):** factors - size of exposure; contamination (duration and place of injury); pulp vitality; root development. Procedures: direct pulp capping, pulpotomy (apexogenesis), pulpectomy, apexification, extraction.
 
 | Procedure (TOP) | Indications | Technique |
 | :--- | :--- | :--- |
@@ -886,8 +886,8 @@ Root fractures are relatively uncommon: **0.5 to 7 percent** in the permanent an
                 "title": "6. Specialty Considerations: Where the Sources Differ",
                 "content": """| Point | TPD4 Reference | TOP Reference | IADT Guideline |
 | :--- | :--- | :--- | :--- |
-| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p814) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p520) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
-| Pulpotomy criterion | Large exposure, more than 5 minutes (p814) | Large exposure within 72 hours, moderate hemorrhage (p520); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
+| Pulp capping criterion | Small exposure, exposed not more than 4 to 5 minutes (p814) | Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (p527) | Partial pulpotomy or pulp capping in immature teeth (Table 4) |
+| Pulpotomy criterion | Large exposure, more than 5 minutes (p814) | Large exposure within 72 hours, moderate hemorrhage (p527); Table 10.11: "1-2 hours duration" | Partial pulpotomy also preferred in mature teeth |
 | Root fracture splint | Rigid acid etch splint 2 to 3 months (p817) | 2 to 3 months (Andreasen 1981, Jain 1996) (p528) | Passive flexible splint 4 weeks; cervical up to 4 months (Table 7) |
 | Middle third root fracture | Extraction (p817) | Splint (Table 10.11) | Reposition and splint; heal potential |
 | Pulp material | Ca(OH)2 | Hard-setting Ca(OH)2 cement | Non-setting Ca(OH)2 or non-staining calcium silicate cement |
@@ -897,8 +897,8 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
                 "content": """* **4 to 5 minutes** (TPD4) / **24 hours and 1 mm** (TOP) for pulp capping after trauma.
-* **72 hours:** pulpotomy limit; beyond - pulpectomy *(TOP p520-521)*.
-* **20,000 to 45,000 tubules per square mm** *(TOP p519)*.
+* **72 hours:** pulpotomy limit; beyond - pulpectomy *(TOP p527-528)*.
+* **20,000 to 45,000 tubules per square mm** *(TOP p526)*.
 * **Rehydrate a fragment 20 minutes** in water or saline before bonding *(IADT 1, Table 3)*.
 * **0.5 mm from pulp, pink:** Ca(OH)2 lining *(IADT 1, Table 3)*.
 * **Root fracture:** 11 to 20 years; 15-20 degrees beam; splint 2-3 months (TPD4) or 4 weeks / 4 months cervical (IADT).
@@ -923,7 +923,7 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
                 ]
             },
             {
-                "title": "Pulp Capping versus Pulpotomy (Apexogenesis) after Trauma (TOP p520)",
+                "title": "Pulp Capping versus Pulpotomy (Apexogenesis) after Trauma (TOP p527)",
                 "headers": ["Feature", "Pulp capping", "Pulpotomy"],
                 "rows": [
                     ["Exposure size", "Less than 1 mm", "Relatively large"],
@@ -938,13 +938,13 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
             "Define crown-root fracture. (Answer: A fracture involving enamel, dentin and cementum [TPD4 p815].)",
             "Define root fracture. (Answer: Fractures involving dentin, cementum and pulp [TPD4 p816].)",
             "How is an enamel infraction best seen? (Answer: Along the long axis from the incisal edge; fibreoptic light and transillumination [TPD4 p813].)",
-            "Treatment of an enamel infraction? (Answer: Layering with composite [TPD4 p813]; TOP: no treatment, periodic vitality tests [TOP p519].)",
+            "Treatment of an enamel infraction? (Answer: Layering with composite [TPD4 p813]; TOP: no treatment, periodic vitality tests [TOP p526].)",
             "Immediate treatment of an uncomplicated crown fracture? (Answer: Ca(OH)2 on exposed dentin and restore [TPD4 p814].)",
-            "How many tubules are exposed per square mm of dentin? (Answer: 20,000 to 45,000 [TOP p519].)",
+            "How many tubules are exposed per square mm of dentin? (Answer: 20,000 to 45,000 [TOP p526].)",
             "When is pulp capping advised in a complicated crown fracture? (Answer: Small exposure exposed not more than 4 to 5 minutes [TPD4 p814].)",
-            "Give TOP's three criteria for pulp capping after trauma. (Answer: Exposure less than 1 mm, not over 24 hours, minimal hemorrhage [TOP p520].)",
-            "Indications of pulpotomy (apexogenesis) after trauma? (Answer: Relatively large exposure, seen within 72 hours, moderate hemorrhage [TOP p520].)",
-            "How often is the apexification dressing changed? (Answer: Every 3 months; canal instrumented 0.5 mm short [TOP p521].)",
+            "Give TOP's three criteria for pulp capping after trauma. (Answer: Exposure less than 1 mm, not over 24 hours, minimal hemorrhage [TOP p527].)",
+            "Indications of pulpotomy (apexogenesis) after trauma? (Answer: Relatively large exposure, seen within 72 hours, moderate hemorrhage [TOP p527].)",
+            "How often is the apexification dressing changed? (Answer: Every 3 months; canal instrumented 0.5 mm short [TOP p527].)",
             "Why are crown-root fractures hard to see on radiographs? (Answer: The oblique line is almost perpendicular to the central beam [TPD4 p815].)",
             "What is the incidence of root fractures? (Answer: 0.5 to 7 percent permanent, 2 to 4 percent primary [TPD4 p816].)",
             "How long is a root-fractured tooth splinted? (Answer: 2 to 3 months rigid [TPD4 p817]; IADT 4 weeks flexible, up to 4 months for cervical [IADT 1, Table 7].)",
@@ -984,7 +984,7 @@ The exam answer is the textbooks'; the guideline is quoted as current best pract
 * **Short Notes (5 Marks each):** (a) Intrusive luxation; (b) Concussion versus subluxation; (c) Lateral luxation.
 * **Brief Answers (2 Marks each):** (1) Radiographic feature of lateral luxation; (2) How long to wait for re-eruption of a 2 mm intrusion? (3) Another name for extrusive luxation; (4) Which luxation shows the crown shorter? (5) Splinting period for extrusion.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Concussion (TPD4):** "An injury to tooth supporting structures, when there is some crushing injury to apical vasculature and PDL with resultant inflammatory edema with marked reaction to percussion but without abnormal loosening or displacement." *(TPD4 Reference, p818)*
 
 > **Subluxation (TPD4):** "An injury to tooth supporting structures with abnormal loosening but without clinically or radiographically demonstrable displacement of the tooth." *(TPD4 Reference, p818)*
@@ -1151,7 +1151,7 @@ Early endodontic treatment is advisable for fully developed teeth that have been
 * **Short Notes (5 Marks each):** (a) Healing reactions after avulsive injury (item 8); (b) Ideal requirements of a storage medium; (c) Hank's balanced salt solution; (d) Precautions by parents after an avulsed tooth (*TOP Reference, p532*).
 * **Brief Answers (2 Marks each):** (1) pH and osmolality of HBSS; (2) Composition of Eagle's medium; (3) What is tunneling resorption? (4) Within how many minutes should milk be used? (5) Endodontic timing after reimplantation of a closed-apex tooth.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Avulsion (TPD4):** "Term used to describe complete displacement of tooth from its alveolus. It is also called as exarticulation and most often involves the maxillary teeth." *(TPD4 Reference, p821)*
 
 > **Avulsion (Andreasen):** "Avulsion (Exarticulation): Complete displacement of tooth out of its socket." *(TPD4 Reference, p810)*
@@ -1397,7 +1397,7 @@ Age, width and length of the root canal, stage of root development, mechanical d
 * **Short Note (5 Marks):** Procedure for composite (wire-composite) splinting.
 * **Brief Answers (2 Marks each):** (1) Define a splint; (2) Two contraindications of splinting; (3) What is a SVED splint? (4) IADT wire diameter; (5) Etching time for a composite splint.
 
-### Formal Verbatim Definition
+### Definition
 > **Splint:** "a rigid or flexible device that maintains in position a displaced or movable part; also used to keep in place and protect an injured part". *(TPD4 Reference, p828)*"""
             },
             {

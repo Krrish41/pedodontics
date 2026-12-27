@@ -71,7 +71,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
                 "title": "4. Dental Formula",
                 "content": """The **denomination and number of teeth** of mammals are expressed by a formula. Each tooth is an initial letter; the **maxillary** teeth stand above the line and the **mandibular** below. It gives **one side** only, so the total is **doubled** *(TPD4 p93)*.
 
-*(TPD4 Table 7.1, p93; read from page image. Totals are worked out here, extra.)*
+*(TPD4 Table 7.1, p93. Totals are worked out here, extra.)*
 
 | Mammal | I | C | P | M | Total (extra) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -197,7 +197,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
             },
             {
                 "title": "4. Zsigmondy-Palmer System",
-                "content": """*(TPD4 p93-95; Figs 7.1 and 7.2 read from page image)*
+                "content": """*(TPD4 p93-95; Figs 7.1 and 7.2)*
 
 * The most popular system for much of the 20th century. Also called the **angular, grid or quadrant system**.
 * An **L-shaped mark** shows the quadrant: the **vertical line is the midline**, the **horizontal line the occlusal plane**.
@@ -244,7 +244,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
             },
             {
                 "title": "6. Universal System",
-                "content": """*(TPD4 p96; Figs 7.5 and 7.6 read from page image)*
+                "content": """*(TPD4 p96; Figs 7.5 and 7.6)*
 
 * Proposed by **Julius Parreidt** (also printed "Perreidt") in 1882, who disliked the repetition of 1-8 in all four quadrants. It did not cover primary teeth and he abandoned it in **2 months** *(p93)*.
 * A **misnomer**: it is used only in the United States.
@@ -266,7 +266,7 @@ TPD4 prints that type traits are for "interclass" differentiation; the examples 
             },
             {
                 "title": "7. All Systems Side by Side",
-                "content": """*(TPD4 Figs 7.7 and 7.8, p97-98; read from page image)*
+                "content": """*(TPD4 Figs 7.7 and 7.8, p97-98)*
 
 | Tooth | FDI | Palmer | Universal |
 | :--- | :--- | :--- | :--- |

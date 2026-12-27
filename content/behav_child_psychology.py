@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks):** Importance of child psychology in pediatric dentistry. (*TOP Reference, p128*.)
 * **Brief Answers (2 Marks each):** (1) Define behaviour management (Wright); (2) Define behaviour; (3) Name the psychodynamic theories with their authors and years; (4) Name the learning theories with their authors and years; (5) What is the humanistic perspective?
 
-### Definitions (quote word for word)
+### Definitions
 > **Psychology (TPD4):** "Is the science dealing with human mature function and phenomenon of his soul in the main." *(TPD4 Reference, p217)*
 
 > **Psychology (TOP):** "is the science dealing with human nature, function and phenomenon of his soul in the main." *(TOP Reference, p128)*
@@ -59,7 +59,7 @@ CHAPTERS = [
 
 > **Behaviour management (Wright, 1975):** "The means by which dental health team effectively and efficiently performs treatment for a child and simultaneously instills a positive dental attitude in the child." It "can also be considered as an attempt to alter the child's behaviour and emotion in a beneficial manner according to the laws of society." *(TOP Reference, p128)*
 
-[NOTE] The two books differ by one word in each definition ("mature" vs "nature"; "through" vs "between"). Both are quoted as printed.
+The two books differ by one word in each definition ("mature" vs "nature"; "through" vs "between"). Both are quoted as printed.
 
 ### Why Study Child Psychology *(TPD4 Reference, p217)*
 * Provides background about children's behavior and psychological growth under a variety of environmental conditions; psychological scales for appraising developmental status; norms of growth for comparison; understanding of learning, motivation, maturation and socialization; general principles to evaluate new trends and fads in child care; practical suggestions for guiding psychological growth.
@@ -112,7 +112,7 @@ Psychological development is a dynamic process which begins at birth and proceed
 
 **TOP version (p129):** I. Psychodynamic theories - psychosexual (Freud), psychosocial (Eric Erickson), cognitive (Piaget); II. **Behavioural theories** - hierarchy of needs (Maslow), social learning (Bandura), classical conditioning (Pavlov), operant conditioning (Skinner). TOP also describes **Mahler's theory (1933)** of object relations (p132).
 
-[NOTE] **Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231)."""
+**Answer:** Erikson **1950** (Childhood and Society; second edition 1963), Maslow **1943** (book 1954). The books: Erikson's theory is dated **1963** in the classification (TPD4 p218, TOP p135) but "proposed by Erikson in **1950** in his book Childhood and Society" (TPD4 p223). Maslow is **1954** in the classification (TPD4 p218, TOP p135) but "given in **1943** ... in his paper A Theory of Human Motivation" (TPD4 p231)."""
             },
             {
                 "title": "4. Approaches (Perspectives) in Psychology",
@@ -204,15 +204,15 @@ Psychological development is a dynamic process which begins at birth and proceed
 ### Key Terms *(TPD4 Reference, p219-220)*
 > **Free association:** "the person should say everything that comes to his mind regardless of how trivial and embarrassing it might be." *(TPD4 Reference, p219)*
 
-> **Phi neuron** - concerned with condition of emotion; **Psi neuron** - concerned with storage of emotion. "When the emotions reach a certain level, a discharge is sparked off and this overdisplay of emotions is called **archaic discharge**." *(TPD4 Reference, p219)*
+> **Archaic discharge:** "When the emotions reach a certain level, a discharge is sparked off and this overdisplay of emotions is called archaic discharge." (phi neuron: concerned with condition of emotion; psi neuron: concerned with storage of emotion) *(TPD4 Reference, p219)*
 
-> **ID (TPD4):** "It is the most primitive part of a personality. It is the basic structure of personality, which serves as a reservoir of instincts. It is present at birth as impulse and strives for immediate pleasure and gratification." *(TPD4 Reference, p220)*
+> **Id:** "It is the most primitive part of a personality. It is the basic structure of personality, which serves as a reservoir of instincts. It is present at birth as impulse and strives for immediate pleasure and gratification." *(TPD4 Reference, p220)*
 
 > **Superego (TPD4):** "That part of personality that is internalized representation of the values and morals of society as taught to the child by parents and others. It is essentially an individual conscience, and it judges whether the action is right or wrong." *(TPD4 Reference, p220)*
 
 > **Ego (TPD4):** "It is the part of self, that is, concerned with overall functioning and organization of personality through its capacity to test reality and utilization of ego-defense mechanism and other functions like memory, language, and creativity." *(TPD4 Reference, p220)*
 
-> **Anxiety (TOP, Freud):** "The expression of discomfort as a result of conflict between the three components of the psychic structure is defined as anxiety." *(TOP Reference, p129)*
+> **Anxiety (Freud):** "The expression of discomfort as a result of conflict between the three components of the psychic structure is defined as anxiety." *(TOP Reference, p129)*
 
 ### About the Theory *(TPD4 Reference, p219; TOP Reference, p129)*
 * Given in **1905** by **Sigmund Freud**, "father of modern day psychiatry". [NOTE - extra: TPD4 prints "an Australian physician"; Freud was Austrian.]
@@ -269,11 +269,11 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 * **Oedipus complex:** named after the young man in a Greek myth who killed his father and married his mother unaware of their identities *(TPD4 p221)*. TOP: young boys are attached to the mother and consider the father their enemy, so they imitate the father to get the mother's affection; Oedipus, King of Thebes *(TOP p129)*.
 * **Electra complex:** TPD4 - after Agamemnon's daughter, who arranged for her mother to be murdered; the girl notices she lacks her father's organs, experiences **penis envy**, resents her mother, yet identifies with her *(TPD4 p221)*. TOP - Electra helped her brother slay the lover of their father Agamemnon *(TOP p129)*.
 
-[NOTE] The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother."""
+The two books tell the Electra myth differently. **Answer:** it is the girl's attachment to her father, with rivalry toward the mother."""
             },
             {
                 "title": "4. TOP Table 4.1: Freud's Stages of Development",
-                "content": """*(TOP Reference, p130-131; read from page images)*
+                "content": """*(TOP Reference, p130-131)*
 
 | Row | Birth | Oral stage | Anal stage |
 | :--- | :--- | :--- | :--- |
@@ -289,7 +289,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 | Objectives | Similar to anal stage | Realizes sexual qualities without embarrassment; regulation of drive impulse | Further development of personality; consolidation of sex roles; maturation of ego, mastery over skills | Matures the personality; separation from dependence on parents; acceptance of adult role |
 | Pathology | Loss of urethra control gives shame; competitiveness; ambition | Unresolved - balance between male and female roles does not develop | Lack of or excessive inner control - pathological trait; lack gives immature behaviour, fewer skills | Unresolved traits of previous phases in modified form |
 
-[NOTE] **Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131)."""
+**Answer:** phallic **3 to 5 years**, genital **from puberty**. The books: phallic stage **4 to 5 years** (TPD4 p221) versus **3rd to 5th year** (TOP p131); genital stage **puberty onwards** (TPD4 p222) versus **11 to 13 years to young adulthood** (TOP p131)."""
             },
             {
                 "title": "5. Summary: Assumptions, Applications, Strengths and Limitations",
@@ -452,7 +452,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 | 7. Generativity vs Stagnation | Middle adulthood | Contribution to continuity of life | Trivialization of one's activities |
 | 8. Ego integrity vs Despair | Late adulthood | Unity in life's accomplishments | Regret over lost opportunities |
 
-### TOP Table 4.4: Erickson's and Freud's Stages Compared *(TOP Reference, p135; read from page image)*
+### TOP Table 4.4: Erickson's and Freud's Stages Compared *(TOP Reference, p135)*
 | Age | Erickson's stage | Freud's stage |
 | :--- | :--- | :--- |
 | 0-1 | Basic trust versus mistrust - infant forms the first trusting relationship with the caregiver | Oral |
@@ -464,7 +464,7 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 | 26-50 | Generativity versus stagnation - rears children or performs creative act, failing which stagnation | - |
 | 50+ | Ego integrity versus despair - integrates earlier stages, sense of integrity | - |
 
-[NOTE] **Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation"."""
+**Answer:** stage 2 at **1-3 years**, stage 3 at **3-6**, stage 6 at **19-40**, stage 7 at **40-65** and called **Generativity versus Stagnation**, stage 8 **after 65**. The books: stage 2 is **1-2 years** in the TPD4 text, **1.5-3 years** in the TPD4 box, **2-3** in TOP Table 4.4 and **1-3 years** in the TOP appendix; stage 3 is **2-6 years** (TPD4 text), **3-6** (TPD4 box), **4-5** (TOP), **3-5** (TOP appendix); stage 6 is **19-40** (TPD4) versus **19-25** (TOP); stage 7 is **40-65** (TPD4) versus **26-50** (TOP); stage 8 is **65 to death** (TPD4) versus **50+** (TOP). TPD4's text calls stage 7 "Creativity vs Stagnation", its box "Generativity vs Stagnation"."""
             },
             {
                 "title": "4. High-Yield Viva Pearls & Rapid Review",
@@ -539,27 +539,33 @@ Behavior influenced by **biological drives (id), social rules (superego) and med
 * **Short Notes (5 Marks each):** (a) Preoperational stage and its dental application; (b) Assimilation and accommodation.
 * **Brief Answers (2 Marks each):** (1) Define genetic epistemology; (2) What is animism? (3) Glass water experiment; (4) Ages of the concrete operational period; (5) What is object permanence?
 
-### About the Theory *(TPD4 Reference, p225)*
-* **Jean Piaget**, world's leading theorist in cognitive development, proposed this theory in **1952**; leading figure of the **Geneva school** since the early 1920s; over **25 books** and **160 articles**.
-* Derived from **asking questions to children** - less interested in correct answers than in how the child arrived at them; development proceeds from an **egocentric** position through predictable expansion of learned experience.
-* TOP: according to Piaget, the environment does not shape child behaviour but the child and adult **actively seek to understand** the environment; adaptation has 3 functional variants *(TOP p133)*.
-
-### Definitions (quote word for word)
+### Definitions
 > **Genetic epistemology:** "the study of acquisition, modification, and growth of abstract ideas on the basis of inherited substrate an intelligent functioning that makes growth possible." *(TPD4 Reference, p225)*
 
 > **Operation:** "An action, which the child performs mentally and which has the added property of being reversible." *(TPD4 Reference, p225)*
 
 > **Schema:** "Represent a dynamic process of differentiation and reorganization of knowledge with the resultant evolution of behavior and cognitive functioning apparatus for the age of child. Schemas are categories of knowledge that help us to interpret and understand the world." *(TPD4 Reference, p225)*
 
-> **Assimilation (TPD4):** "New object or idea interpreted in terms of idea or action, the child has already acquired within his age-specific skills." *(TPD4 Reference, p225-226)*. **TOP:** concerns with observing, recognizing, taking up an object and relating it with earlier experiences or categories *(TOP p134)*.
+> **Assimilation (TPD4):** "New object or idea interpreted in terms of idea or action, the child has already acquired within his age-specific skills." *(TPD4 Reference, p225-226)*
 
-> **Accommodation (TPD4):** "Accommodation involves altering existing schemas, or ideas, as a result of new information or new experiences." *(TPD4 Reference, p225)*. **TOP:** accounts for changing concepts and strategies as a result of new assimilated information; Piaget calls strategies and mental categories 'schemes' *(TOP p134)*.
+> **Assimilation (TOP):** "Assimilation concerns with observing, recognizing, taking up an object and relating it with earlier experiences or categories." *(TOP p134)*
 
-> **Equilibrium (TPD4):** "State established as a result of new knowledge to the child." Balance between assimilation and accommodation is achieved through **equilibration** *(TPD4 Reference, p226)*. **TOP:** equilibration refers to changing basic assumptions following adjustments in assimilated knowledge so that the facts fit better *(TOP p134)*.
+> **Accommodation (TPD4):** "Accommodation involves altering existing schemas, or ideas, as a result of new information or new experiences." *(TPD4 Reference, p225)*
+
+> **Accommodation (TOP):** "Accommodation accounts for changing concepts and strategies as a result of new assimilated information. Piaget calls the strategies and mental categories as 'schemes'." *(TOP p134)*
+
+> **Equilibrium (TPD4):** "State established as a result of new knowledge to the child." Balance between assimilation and accommodation is achieved through **equilibration** *(TPD4 Reference, p226)*
+
+> **Equilibrium (TOP):** "Equilibration refers to changing basic assumptions following adjustments in assimilated knowledge so that the facts fit better." *(TOP p134)*
 
 **Schema has two parts:** the category of knowledge and the process of obtaining it; with experience new information modifies, adds to or changes earlier schemas. **Assimilation is somewhat subjective**, because experience is modified to fit pre-existing beliefs *(TPD4 p225)*. **Equilibration** helps explain how children move from one stage of thought into the next *(TPD4 p226)*.
 
-Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimilation**); creating a separate category for helicopters is **accommodation** *(TPD4 p225-226)*."""
+Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimilation**); creating a separate category for helicopters is **accommodation** *(TPD4 p225-226)*.
+
+### About the Theory *(TPD4 Reference, p225)*
+* **Jean Piaget**, world's leading theorist in cognitive development, proposed this theory in **1952**; leading figure of the **Geneva school** since the early 1920s; over **25 books** and **160 articles**.
+* Derived from **asking questions to children** - less interested in correct answers than in how the child arrived at them; development proceeds from an **egocentric** position through predictable expansion of learned experience.
+* TOP: according to Piaget, the environment does not shape child behaviour but the child and adult **actively seek to understand** the environment; adaptation has 3 functional variants *(TOP p133)*."""
             },
             {
                 "title": "2. The Four Stages",
@@ -570,7 +576,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | **Concrete operational** | 7 to 11 years | 6 to 12 years | Improved reasoning with objects that can be handled; decentres; conservation and reversibility; syllogistic reasoning | Concrete instructions ("this is a retainer, brush like this"); hold the mirror; hold the suction tip |
 | **Formal operational** | Beyond 11 years (abstract reasoning by 11-12) | 11 to 15 years | Abstract concepts; thinks about thinking; new egocentrism; hypothetical problems with systematic search | Understands health, disease and prevention; esthetic and corrective treatment |
 
-[NOTE] **Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
+**Answer:** preoperational **2-7**, concrete **7-11**, formal **11 onwards**. The books: TPD4 2-7 / 7-11 / beyond 11; TOP text 2-6 / 6-12 / 11-15; TOP appendix item 8 gives preoperational 2-7, concrete operational 7-11, formal 11 years through adolescence *(TOP p737)*.
 
 ### Sensorimotor Substages (Table 18.1) *(TPD4 Reference, p226)*
 | Stage | Age | Schemata | Coordinated reflexes |
@@ -598,7 +604,7 @@ Examples: a child who learns "bird" calls a bee or helicopter a bird (**assimila
 | Reversibility | Numbers or objects can be changed and returned (if 4+4 = t, t-4 = 4) |
 | Elimination of egocentrism | Viewing things from another's perspective |
 
-### TOP Table 4.3: Sequence of Development *(TOP Reference, p134; read from page image)*
+### TOP Table 4.3: Sequence of Development *(TOP Reference, p134)*
 * **Sensorimotor:** every child is born with strategies for interacting with the environment; no capacity yet to represent objects or people mentally; simple reflexes become coordinated (looking along with arm movements gives hand watching); by the **10th month** a variety of elementary schemes develop; object permanence develops through coordinating actions and repeated contacts with the environment.
 * **Pre-operational:** primitive strategies change as the child assimilates and accommodates; uses symbols in language and play; learns to classify; solves problems by intuitive thinking but cannot explain why.
 * **Concrete operation:** thinking becomes logical; complex operations such as addition and subtraction; understands others' point of view.
@@ -729,7 +735,7 @@ Developing good habits; breaking habits and elimination of conditioned fear; psy
 
 > **Voice control:** "speaking to child in a firm voice to gain his/her attention, telling him that his present behavior is unacceptable, and directing him as to how he should behave." *(TPD4 Reference, p230)*
 
-[NOTE] TOP adds: positive and negative reinforcements are the **most suitable** types for a dental office; the other two should be used **with caution** *(TOP p133)*."""
+TOP adds: positive and negative reinforcements are the **most suitable** types for a dental office; the other two should be used **with caution** *(TOP p133)*."""
             },
             {
                 "title": "4. Social Learning Theory (Bandura, 1963)",
@@ -852,7 +858,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 | 4 | **Esteem** | Self-respect, self-esteem, respect of others; competence, achievement, success, independence | Desire to be acknowledged and appreciated |
 | 5 (apex) | **Self-actualization** | All needs met; finding one's "passion or mission" | Reached by a very small group of people |
 
-[NOTE] **Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135)."""
+**Answer: 1943**. The books: **1943** (paper; TPD4 p231) versus **1954** (classification; TPD4 p218, TOP p135)."""
             },
             {
                 "title": "3. Mahler's Theory (1933) - TOP Reference Only",
@@ -864,7 +870,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 | **2. Normal symbiotic phase** | 3-4 weeks to 4-5 months | Infant slightly aware of the caretaker but both still undifferentiated |
 | **3. Separation-individualisation** | 5 to 36 months | Four subphases (Table 4.2) |
 
-### Table 4.2: Separation-Individualisation Subphases *(TOP Reference, p133; read from page image)*
+### Table 4.2: Separation-Individualisation Subphases *(TOP Reference, p133)*
 | Subphase | Age | Characteristics |
 | :--- | :--- | :--- |
 | **Differentiation** | 5-10 months | Infant becomes alert as cognitive and neurological maturation occurs; characteristic anxiety is **stranger anxiety**; differentiates between self and other |
@@ -872,13 +878,13 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 | **Rapprochement** | 16-24 months | Toddler more aware of physical separateness; shows mother new skills; mother's efforts to help fail, giving **temper tantrums**; **rapprochement crisis** - wants to be soothed but cannot accept help; resolved as skill improves |
 | **Consolidation and object constancy** | 24-36 months | Definite sense of individuality; copes with mother's absence knowing she will return; improved sense of time; tolerates delay |
 
-[NOTE] TOP p132 prints the normal autistic phase as "0 - 1 yrs" while the symbiotic phase starts at 3-4 weeks; the appendix places both under age 0-1 *(TOP p737)*. Recorded as printed.
+TOP p132 prints the normal autistic phase as "0 - 1 yrs" while the symbiotic phase starts at 3-4 weeks; the appendix places both under age 0-1 *(TOP p737)*. Kept as printed.
 
 [NOTE - extra, not in the source: the clinical message drawn from this table, that a toddler of 10-24 months is best treated with the mother in sight, follows from the separation anxiety described here and from Erikson's stage 1-2 dental applications (TPD4 p223).]"""
             },
             {
                 "title": "4. Comparison of Psychological Theories (TOP Appendix Item 8)",
-                "content": """*(TOP Reference, p737; read from page image)*
+                "content": """*(TOP Reference, p737)*
 
 | Age | Mahler | Freud | Piaget | Eric Erickson |
 | :--- | :--- | :--- | :--- | :--- |
@@ -892,7 +898,7 @@ Social learning theory is "the most complete, clinically useful and theoreticall
 
 (" = continues from the row above. The appendix prints "Normal symbolic phase" for symbiotic.)
 
-[NOTE] This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**."""
+This appendix gives Freud's oral phase as **birth to 1 year** and anal **1 to 3 years**, whereas TPD4 gives **0-1.5** and **1.5-3 years** (TPD4 p220). **Answer:** oral **0-1.5**, anal **1.5-3 years**."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",

@@ -100,7 +100,7 @@ A difference of **6 to 12 months** can be considered normal.
             },
             {
                 "title": "5. Treatment Based on Risk Assessment",
-                "content": """*(TOP Reference, p218, Table 6.1; read from page image)*
+                "content": """*(TOP Reference, p218, Table 6.1)*
 
 | Group | Professional therapy | Home care |
 | :--- | :--- | :--- |
@@ -192,7 +192,7 @@ A difference of **6 to 12 months** can be considered normal.
             },
             {
                 "title": "2. Breast Feeding versus Bottle Feeding",
-                "content": """*(TOP Reference, p220, Table 6.2; read from page image)*
+                "content": """*(TOP Reference, p220, Table 6.2)*
 
 | Aspect | Breast feeding | Bottle feeding |
 | :--- | :--- | :--- |
@@ -463,7 +463,7 @@ At **10 months** the child is assertive and parents may give in. Dilute graduall
             },
             {
                 "title": "2. Definition and Purpose",
-                "content": """> "Parent counselling can be defined as educating the parents regarding the child's oral health status, optimal health care and informing them about the prevention of potential dental diseases" *(TOP Reference, p225)*
+                "content": """> **Parent counselling:** "Parent counselling can be defined as educating the parents regarding the child's oral health status, optimal health care and informing them about the prevention of potential dental diseases" *(TOP Reference, p225)*
 
 **Why parents?** Unmet need cannot be controlled by treatment alone; prevention rests on health education. Parents are **role models**, and the child's cooperation is related to the opinion and anxieties of the **maternal figure**. Educators should target mothers.
 
@@ -603,7 +603,7 @@ Many children have dental disease **before 3 years**; nursing caries is a partic
                 "title": "2. From 3 to 6 Years",
                 "content": """Gingivitis is frequent. **Rampant decay** may follow nursing caries, or eating patterns after weaning *(TOP p226)*.
 
-### Diet *(TOP p226, p228; p226 read from page image)*
+### Diet *(TOP p226, p228; p226)*
 
 * **Frequency** of exposure is the most important factor.
 * **Clearance:** sticky chocolates and toffees are more cariogenic than sugared drinks that clear quickly.

@@ -41,8 +41,10 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and History",
-                "content": """* **Stainless steel crowns (TPD4 Reference, p621):** "Stainless steel crowns can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent."
-* **Stainless steel crown (TOP Reference, p321):** "Stainless steel crown is a semi-permanent restoration used in the primary and young permanent teeth."
+                "content": """> **Stainless steel crowns:** "Stainless steel crowns can be defined as prefabricated crown forms that are adapted to individual teeth and cemented with a biocompatible luting agent." *(TPD4 Reference, p621)*
+
+> **Stainless steel crown:** "Stainless steel crown is a semi-permanent restoration used in the primary and young permanent teeth." *(TOP Reference, p321)*
+
 * **AAPD name (AAPD Restorative, p6):** preformed metal crowns (**PMC**), also known as SSC. The definition is the same as in TPD4.
 
 ### History
@@ -120,7 +122,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
             },
             {
                 "title": "5. Composition: 18-8 Stainless Steel",
-                "content": """*(TPD4 Reference, p623, boxes read from page image; TOP Reference, p323)*
+                "content": """*(TPD4 Reference, p623; TOP Reference, p323)*
 
 * Stainless steels are **low-carbon** alloy steels with at least **11.5 percent chromium**.
 
@@ -156,7 +158,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
 * **Higher hardness** makes the crown **more difficult to contour and adapt** *(TPD4 p623)*.
 * Good formability and ductility for clinical adaptation, and wear resistance against occlusal forces *(TOP p323)*.
 
-### The Three Printed Compositions (Read from Page Images)
+### The Three Printed Compositions
 
 | Element | TPD4 box, p623 | TPD4 classification, p622 | TOP p323 |
 | :--- | :--- | :--- | :--- |
@@ -273,7 +275,7 @@ Rocky Mountain, **Prime Pedo**, 3M, Inconel, NuSmile *(TPD4 p622)*. TPD Referenc
 | **Space maintainer** | Crown and loop, or crown band and loop | TPD4 p622 |
 | **Preventive restoration** | High caries susceptibility; handicapped child with poor hygiene | TOP p324 |
 | **Mixed dentition** | On primary molars, prevents undue wear of first permanent molars | TOP p324 |
-| **Single tooth crossbite** | See section 3 | TOP p324 |
+| **Single tooth crossbite** | See "Two Special Uses" | TOP p324 |
 | **Lost anterior teeth** | **Double** crowns on abutment teeth to replace maxillary anteriors | TOP p324 |
 
 **AAPD additions (AAPD Restorative, p6):** cervical decalcification; when another material is likely to fail; definitive treatment for high caries-risk children, often when treated under sedation or general anesthesia."""
@@ -515,7 +517,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 * Sizes **2 to 7** are available and can be tried until one fits *(TPD4 p635, Fig 48.24)*.
 * **When:** before preparation from the tooth width, or after reduction by trial *(TOP p325)*. TPD4 measures the tooth before preparation *(p635)*.
 
-### Table 48.1: Crown Dimensions in mm (TPD4 p626, Read from Page Image)
+### Table 48.1: Crown Dimensions in mm (TPD4 p626)
 
 | Crown | Mesiodistal | Labiolingual | Occlusocervical |
 | :--- | :--- | :--- | :--- |
@@ -835,7 +837,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
             },
             {
                 "title": "10. The Whole Procedure in Order",
-                "content": """*(TPD4 Reference, p634 flowchart, read from page image)*
+                "content": """*(TPD4 Reference, p634 flowchart)*
 
 1. Select crown by mesiodistal diameter; pick it up with sterile tweezers
 2. Evaluate the occlusion
@@ -855,7 +857,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 16. Remove excess cement
 17. Polish with acidulated phosphate fluoride paste
 
-### The Ten Picture Steps (Fig 48.24, TPD4 p635, Read from Page Image)
+### The Ten Picture Steps (Fig 48.24, TPD4 p635)
 
 * **Tooth:** 1 rubber dam, mesiodistal width measured before preparation; 2 occlusal reduction with a large diamond bur, 1 to 1.5 mm; 3 proximal reduction with a tapered diamond bur, no ledge; 4 final preparation.
 * **Crown:** 5 selection for trial fit; 6 placement; 7 clinical trial (blanching, festooning, trimming); 8 contouring and crimping; 9 cementation, lingual to buccal; 10 final check."""
@@ -945,7 +947,8 @@ The names do not agree. In the viva give the **number with its job** and the sou
             },
             {
                 "title": "2. Definition and Basis",
-                "content": """* **Hall technique (TPD4 Reference, p623):** "This method of SSCs is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success."
+                "content": """> **Hall technique:** "This method of SSCs is based on biologic or minimal cutting approach and was named after Dr Norna Hall, a general dental practitioner from Scotland who developed and used the technique with good success." *(TPD4 Reference, p623)*
+
 * **AAPD Restorative (p7):** a crown is cemented over a caries-affected primary molar **without local anesthetic, caries removal or tooth preparation**.
 * **How it works (AAPD Restorative, p7-8):** caries is controlled by managing the **biofilm**. Bacteria sealed in and denied substrate die, and a crown is the best way to make the marginal seal."""
             },
@@ -1116,7 +1119,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 | **Crown too large** (small tooth, often after space loss) | Cut up the **buccal** surface to the occlusal surface; **overlap** the edges; try in and mark the overlap; **spot weld**; polish with rubber wheel and fine abrasives |
 | **Crown too small** (large tooth) | Cut, separate the edges and weld a piece of **0.004 inch** orthodontic band across; contour; **solder** to fill microscopic gaps; polish |
 
-### Step Lists in TPD4 (p632, Flowcharts Read from Page Image)
+### Step Lists in TPD4 (p632)
 
 | Step | Oversized crown | Undersized crown |
 | :--- | :--- | :--- |
@@ -1141,7 +1144,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 | **Bruxism** | Increase the **occlusal thickness** of the crown to compensate for wear: **Croll** (1982) | TPD4 p633 |
 | **Lower molar with a small mesiodistal width** | Use an **upper molar crown** | TPD4 p633 |
 
-### Crown Extension for a Deep Proximal Lesion (TPD4 p633, Flowchart Read from Page Image)
+### Crown Extension for a Deep Proximal Lesion (TPD4 p633)
 
 1. Prepare the crown for the tooth.
 2. Cut a piece of **orthodontic band** conforming to the lesion.
@@ -1157,7 +1160,7 @@ The names do not agree. In the viva give the **number with its job** and the sou
 | **Interproximal ledge** | Wrong angulation of the tapered fissure bur | Crown difficult to seat | Remove the ledge. If the neighbour is **partly erupted**, contact is poor and a deep slice may cause a ledge or damage the erupting tooth: **delay** the crown |
 | **Crown tilt** | Lingual or buccal wall lost by caries or bad cutting; crown tilts to the deficient side | Minimal in primary teeth; on young **permanent molars** the opposing tooth may supraerupt | Build a core (alloy) **before** crowning |
 | **Poor margins** | Poor adaptation | Recurrent caries, plaque, gingivitis | Accurate contouring and crimping (extra) |
-| **Inhalation or ingestion** | Slip from the hand, sudden movement | See section 8 | Rubber dam until cementation, upright seating, floss on the crown |"""
+| **Inhalation or ingestion** | Slip from the hand, sudden movement | See "Inhaled or Swallowed Crown" | Rubber dam until cementation, upright seating, floss on the crown |"""
             },
             {
                 "title": "8. Inhaled or Swallowed Crown: What to Do",

@@ -64,7 +64,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Applicability of Laser Devices (Table)",
-                "content": """*(TPD4 p1018, read from the page image)*
+                "content": """*(TPD4 p1018)*
 
 | Device | Used for |
 | :--- | :--- |
@@ -101,7 +101,7 @@ CHAPTERS = [
 | **Stern and Sognnaes, 1972** | Super-pulsed **CO2** laser at **10-15 J/cm2**: lased enamel much more resistant than unlased control |
 | **Tagomori and Morioka, 1989** | Pulsed Nd:YAG with APF: **APF after irradiation** gave a remarkable increase in acid resistance and greater fluoride uptake than APF before |
 
-**How laser makes enamel less soluble** *(flowchart, p1013, read from the page image)*
+**How laser makes enamel less soluble** *(flowchart, p1013)*
 
 1. Carbonate is lost from the carbonated apatite mineral during specific laser irradiation.
 2. Pulsed CO2 laser irradiation interacts with the **phosphate groups** of the mineral.
@@ -118,7 +118,7 @@ CHAPTERS = [
 * **TO Myers and WO Myers, 1985** (about 30 extracted teeth with incipient pit and fissure lesions): Nd:YAG, pulse **30 ps**, removed organic and inorganic debris without pulpal or enamel injury.
 * **Er:YAG** is the best for caries and hard tissue removal *(p1021)*.
 
-**[NOTE]** The Myers study prints a wavelength of "1600 A". That does not fit Nd:YAG, which the previous chapter gives as 1,064 nm *(p1010)*; treat it as a misprint."""
+The Myers study prints a wavelength of "1600 A". That does not fit Nd:YAG, which the previous chapter gives as 1,064 nm *(p1010)*; treat it as a misprint."""
             },
             {
                 "title": "7. Curing, Bleaching and Desensitization",
@@ -358,7 +358,7 @@ The **pulsed Nd:YAG** laser has commanded the most attention."""
 | **Ebihara, 1989** (printed "Ehihara"), Nd:YAG on amputated pulps | Better healing in the 1st week; dentinal bridge facilitated in the **4th and 12th** weeks |
 | **Jeng-fen Liu et al, 1999** (printed "Jeng-Icn"), primary teeth | All clinically successful; **one** tooth had internal resorption at **6 months** |
 
-**[NOTE]** Pages 1016-1017 print "5.25% sodium **chloride**" as the irrigant. The chemistry and the direct capping steps on p1016 point to sodium **hypochlorite**. The two author spellings are corrected from general knowledge (extra)."""
+Pages 1016-1017 print "5.25% sodium **chloride**" as the irrigant. The chemistry and the direct capping steps on p1016 point to sodium **hypochlorite**. The two author spellings are corrected from general knowledge (extra)."""
             },
             {
                 "title": "6. Pulpectomy and Canal Disinfection",
@@ -489,7 +489,7 @@ The page prints "CO" for CO2 in several of these lines."""
                 "content": """**General disadvantages** *(TPD4 p1019)*
 
 * Direct or reflected beam can injure patient or operator: **retinal burn**
-* "General anesthesia is usually required for patient undergoing laser treatment in the mouth." The cases on p1014-1015 were done under local or no anesthesia, so both statements are kept
+* "General anesthesia is usually required for patient undergoing laser treatment in the mouth." *(TPD4 p1019)* The cases on p1014-1015 were done under local or no anesthesia, so both statements are kept
 * Combustion hazards
 * Loss of tactile feedback
 * Removing soft tissue over bone can damage the bone
@@ -522,7 +522,7 @@ The page prints "CO" for CO2 in several of these lines."""
 
 **By type** *(p1019)*: ocular hazard, tissue damage, respiratory hazard, fire and explosion, electrical shock.
 
-**The hazard figure** *(Fig. 79.5, p1019, read from the page image)*
+**The hazard figure** *(Fig. 79.5, p1019)*
 
 | Hazard | Source and effect |
 | :--- | :--- |

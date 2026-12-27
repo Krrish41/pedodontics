@@ -40,7 +40,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """*(TOP p13; quoted word for word)*
+                "content": """*(TOP p13)*
 
 > **Diagnosis:** "The determination of the nature of the disease."
 
@@ -56,11 +56,9 @@ CHAPTERS = [
 
 TPD4 calls the diagnosis "an explanation for the patient's symptoms and identification of other significant disease process" *(p81)*.
 
-**Vital statistics, both books:**
+> **Vital statistics:** "It is a systematic approach to collect and compile all the information related to the vital events like birth, death, recognition, social structure, and legislation." *(TPD4 p82)*
 
-> **TPD4 p82:** "It is a systematic approach to collect and compile all the information related to the vital events like birth, death, recognition, social structure, and legislation."
-
-> **TOP p14:** "a systematic approach to collect and compile in numerical form the information related to vital events. live births, deaths, recognition, social structure and legislation.\""""
+> **Vital statistics:** "a systematic approach to collect and compile in numerical form the information related to vital events. live births, deaths, recognition, social structure and legislation." *(TOP p14)*"""
             },
             {
                 "title": "3. Components and the Route to a Diagnosis",
@@ -95,7 +93,7 @@ TPD4 calls the diagnosis "an explanation for the patient's symptoms and identifi
                 "title": "5. Vital Statistics",
                 "content": """Enter all details **before the appointment**, with the details of the medical practitioner *(TPD4 p82)*.
 
-| Item | Significance in TPD4 (Table 6.1, p82; read from page image) | Added by TOP p14 |
+| Item | Significance in TPD4 (Table 6.1, p82) | Added by TOP p14 |
 | :--- | :--- | :--- |
 | **Date** | Time the patient reported; referred back to at later appointments | Same |
 | **Name** | Rapport, communication, record, medicolegal | Sense of importance and acceptance |
@@ -164,7 +162,7 @@ TPD4 calls the diagnosis "an explanation for the patient's symptoms and identifi
 | **Postnatal** | Milestones (crawling, sitting, walking); speech; immunization schedule *(TPD4 p83)* | Growth and development |
 | **Postnatal, TOP p15** | Breast and bottle feeding time, bottle misuse, type of nipple; habits (duration, frequency, intensity); cooperation; past dental experience; school progress and play with others | Caries, habits, behavior and emotional development |
 
-**Birth problems** *(TOP p15; read from page image)*
+**Birth problems** *(TOP p15)*
 
 * **Rh incompatibility:** sensitized maternal antibodies cross the placental barrier and cause **erythroblastosis fetalis**. Teeth show a **"hump"** and characteristic **blue-green discoloration**.
 * **Neonatorum jaundice:** immature RBCs are rapidly destroyed in the spleen; the liver cannot clear the bilirubin; the jaundice is **transient**.
@@ -452,7 +450,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
             },
             {
                 "title": "2. Caries Index: WHO (1987) Criteria",
-                "content": """Applied on **each tooth surface** *(TOP p16-17, Table 1.2; read from page image)*
+                "content": """Applied on **each tooth surface** *(TOP p16-17, Table 1.2)*
 
 | Permanent code | Condition or status | Primary code |
 | :--- | :--- | :--- |
@@ -471,7 +469,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
             },
             {
                 "title": "3. Plaque Index (Silness and Loe, 1964)",
-                "content": """*(TOP p16-17; read from page image)*
+                "content": """*(TOP p16-17)*
 
 > **Plaque:** "A specific, highly selective entity resulting from a sequential colonization of microorganisms on the surface of the teeth, soft tissues, restorations and appliances." Silness and Loe included materia alba and debris under plaque.
 
@@ -500,7 +498,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
             },
             {
                 "title": "4. Gingival Index (Loe and Silness)",
-                "content": """*(TOP p18; read from page image. The book prints 1967; the original paper is usually dated 1963, extra.)*
+                "content": """*(TOP p18. The book prints 1967; the original paper is usually dated 1963, extra.)*
 
 **Purpose:** severity of gingivitis and its location in **four areas** of a tooth. **Same teeth** as the Plaque Index.
 
@@ -521,7 +519,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
             },
             {
                 "title": "5. Probes",
-                "content": """*(TOP p18; read from page image)*
+                "content": """*(TOP p18)*
 
 | Probe | What it is | Why it matters |
 | :--- | :--- | :--- |
@@ -650,7 +648,7 @@ The case sheet adds overjet and overbite in mm, and crossbite *(TOP p22-23)*. FD
             },
             {
                 "title": "5. Systematic Approach (Flowchart)",
-                "content": """*(TOP p24; read from page image)*
+                "content": """*(TOP p24)*
 
 1. **Collect information:** parental history; prenatal, natal and postnatal history; extraoral and intraoral examination; adjunctive procedures. At this stage a diagnosis from history or a **spot diagnosis** is possible.
 2. **Evaluate and classify** abnormalities, using the characteristics of the disease (etiology, pathogenesis, clinical, radiographic and histopathological features, changes in other tissues). This is the **clinical diagnosis**. Seek additional information if needed.

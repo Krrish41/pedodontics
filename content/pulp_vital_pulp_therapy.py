@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Layers of carious dentin and their significance in indirect pulp capping; (b) Infected versus affected dentin; (c) Single-appointment versus two-appointment indirect pulp therapy; (d) Stepwise excavation technique.
 * **Brief Answers (2 Marks each):** (1) Who gave the objectives of indirect pulp capping and in which year? (2) After how many weeks is the tooth re-entered? (3) Name the three types of new dentin formed after IPC; (4) Name two caries detector dyes; (5) Who termed IPC "Reconstructed Dentin"?
 
-### Formal Verbatim Definitions
+### Definitions
 > **Indirect pulp capping (Ingle):** "Indirect pulp capping is defined as a procedure wherein small amount of carious dentin is retained in deep areas of cavity to avoid exposure of pulp, followed by placement of a suitable medicament and restorative material that seals off the carious dentin and encourages pulp recovery." *(TPD4 Reference, p683)*
 
 > **Indirect pulp capping (McDonald):** "A procedure in which only the gross caries is removed from the lesion and the cavity is sealed for a time with a biocompatible material." *(TPD4 Reference, p683)*
@@ -365,7 +365,7 @@ Three distinct types of new dentin formation take place:
 * **Short Notes (5 Marks each):** (a) Why is direct pulp capping contraindicated in primary teeth? (Textbook questionnaire item 3, *TPD4 Reference, p703*); (b) Calcium hydroxide as a pulp capping agent; (c) Histological changes after pulp capping.
 * **Brief Answers (2 Marks each):** (1) pH of calcium hydroxide; (2) Composition of the two Dycal pastes; (3) Who described histological changes after pulp capping? (4) Who introduced BMP? (5) Success rate of MTA pulp capping.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Direct pulp capping (Kopel 1992):** "the placement of a medicament or nonmedicated material on a pulp that has been exposed in course of excavating the last portions of deep dentinal caries or as a result of trauma." *(TPD4 Reference, p686)*
 
 > **Direct pulp capping (TOP):** "The procedure in which the small exposure of the pulp, encountered during cavity preparation or following a traumatic injury or due to caries, with a sound surrounding dentin, is dressed with an appropriate biocompatible radiopaque base in contact with the exposed pulp tissue prior to placing a restoration is termed as a direct pulp capping." *(TOP Reference, p345)*
@@ -634,7 +634,7 @@ Figs 54.2A to C: remove the caries with a slow-speed bur; place the pulp capping
 * **Short Notes (5 Marks each):** (a) Buckley's formocresol: composition, dilution and mechanism of action; (b) Histological changes after formocresol pulpotomy; (c) Concerns about formocresol toxicity.
 * **Brief Answers (2 Marks each):** (1) Composition of Buckley's formula; (2) How is 1/5th dilution prepared? (3) Current application time of formocresol; (4) Who described histological zones? (5) Minimum root length required for pulpotomy.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Pulpotomy (Finn 1995):** "the complete removal of the coronal portion of the dental pulp, followed by placement of a suitable dressing or medicament that will promote healing and preserve vitality of the tooth." *(TPD4 Reference, p689; TOP Reference, p348)*
 
 > **Pulpotomy (American Academy of Pediatric Dentistry 1998):** "the amputation of affected, infected coronal portion of the dental pulp preserving the vitality and function of the remaining part of radicular pulp." *(TPD4 Reference, p689)*
@@ -824,7 +824,7 @@ Permanent tooth hypoplasia; systemic distribution; antigenicity; mutagenicity an
 * **Emmerson et al. (1959 in the reference list):** histology - immediately below the amputation a homogeneous yellow-stained area, below it a normal-appearing fixed zone of pulp tissue, below that degenerated odontoblasts and linear pulp calcification; no inflammatory cells, no resorption or metaplastic changes.
 * **Fuks and Bimstein (1981 in the reference list):** 1:5 dilution of formocresol gave a clinical success of **94.3%**; it is an effective alternate medicament for primary vital pulpotomy.
 
-### Success Rate of Formocresol Pulpotomies *(TPD4 Reference, p693, table read from page image)*
+### Success Rate of Formocresol Pulpotomies *(TPD4 Reference, p693)*
 | Author | Observation time | Clinical success % | Radiographic success % |
 | :--- | :--- | :--- | :--- |
 | Doyl et al. (1962) | 5-18 months | 100 | - |
@@ -943,7 +943,7 @@ Permanent tooth hypoplasia; systemic distribution; antigenicity; mutagenicity an
 * **Short Notes (5 Marks each):** (a) Glutaraldehyde pulpotomy and its advantages over formocresol (TOP self-assessment item 7, *TOP Reference, p369*); (b) Mortal pulpotomy (TOP item 8); (c) Electrosurgical pulpotomy; (d) Two-visit devitalization pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Concentration of ferric sulfate used; (2) Name the three two-visit devitalizing pastes; (3) Who introduced glutaraldehyde? (4) Laser used for pulpotomy; (5) Electrode distance in electrosurgical pulpotomy.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Two-visit devitalization pulpotomy:** "This is two-stage procedure involving the use of paraformaldehyde to fix the entire coronal and radicular pulp tissue in two visits." *(TPD4 Reference, p692)*
 
 > **Mortal pulpotomy:** "It is also called nonvital pulpotomy. Ideally, nonvital tooth should be treated by pulpectomy, but sometimes it is impracticable due to non-negotiable root canals and limited patient cooperation, mortal pulpotomy is indicated for such patients." *(TPD4 Reference, p696)*
@@ -1017,7 +1017,7 @@ Young permanent molars to be retained only for a short period (Trask 1972)."""
             },
             {
                 "title": "5. Armamentarium & Materials: Devitalizing Pastes",
-                "content": """### Materials Used for Two-visit Pulpotomy *(TPD4 Reference, p693, table read from page image)*
+                "content": """### Materials Used for Two-visit Pulpotomy *(TPD4 Reference, p693)*
 | Gysi Triopaste | Easlick's paraformaldehyde paste | Paraform devitalizing paste |
 | :--- | :--- | :--- |
 | Tricresol | Paraformaldehyde | Paraformaldehyde |
@@ -1026,7 +1026,7 @@ Young permanent molars to be retained only for a short period (Trask 1972)."""
 | Paraformaldehyde | Petroleum jelly | Carbowax |
 | ZOE | | Carmine to color |
 
-### Formulas with Quantities *(TOP Reference, p351, read from page image)*
+### Formulas with Quantities *(TOP Reference, p351)*
 | Paste | Formula |
 | :--- | :--- |
 | **Gysi Triopaste** | Tricresol 10 ml; cresol 20 ml; glycerin 4 ml; paraformaldehyde 20 ml *(as printed)*; zinc oxide 60 gm |
@@ -1250,10 +1250,10 @@ TOP adds: low antigenicity, low toxicity and **elimination of cresol** *(TOP p35
 * **Short Notes (5 Marks each):** (a) Mineral trioxide aggregate (questionnaire item 8); (b) Cvek's pulpotomy (questionnaire item 4); (c) Apexogenesis.
 * **Brief Answers (2 Marks each):** (1) pH of MTA before and after setting; (2) Growth factors in lyophilized platelet preparation; (3) Who proposed Cvek's pulpotomy? (4) Depth of partial pulpotomy; (5) Define apexogenesis.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apexogenesis (TPD4):** "It is defined as the treatment of a vital pulp by capping or pulpotomy in order to permit continued growth of the root and closure of the open apex." *(TPD4 Reference, p701)*
 
-> **Apexogenesis (TOP, Table 8.13):** "It is the physiologic process of root development in vital infected tooth." *(TOP Reference, p364)*
+> **Apexogenesis (TOP):** "It is the physiologic process of root development in vital infected tooth." *(TOP Reference, p364, Table 8.13)*
 
 > **Apexogenesis (AAPD Guideline):** "Apexogenesis is a histological term used to describe the continued physiologic development and formation of the root's apex." *(AAPD Guideline, p5)*
 
@@ -1559,7 +1559,7 @@ Figs 54.11A to C: traumatic injury to young permanent teeth; Ca(OH)2 apexogenesi
 * **Short Notes (5 Marks each):** (a) Biodentine; (b) Portland cement as a pulpotomy agent; (c) Platelet-rich plasma in pulp therapy; (d) Pulpotec; (e) Natural agents in pulpotomy.
 * **Brief Answers (2 Marks each):** (1) Composition of Biodentine powder; (2) Setting time of Biodentine; (3) Who introduced PRP? (4) Name the five plants in Ankaferd blood stopper; (5) What does bismuth oxide do in MTA?
 
-### Verbatim Descriptions from the Textbook
+### Descriptions
 > **Biodentine:** "Biodentin new bioactive calcium silicate-based cement has been recently launched in the dental market as a 'dentin substitute'" *(TPD4 Reference, p700, as printed)*
 
 > **Portland cement:** "MTA and Portland cement had the same clinical, biological, and mechanical characteristics. The only difference was bismuth oxide was added to MTA for improved radiopacity" *(TPD4 Reference, p696-697)*
@@ -1593,7 +1593,7 @@ Figs 54.11A to C: traumatic injury to young permanent teeth; Ca(OH)2 apexogenesi
 * **Bogen G et al.:** the interaction of Biodentine with the dentin and pulp tissue interface stimulates pulp cell recruitment and differentiation, upregulates transformation factors (gene expression) and promotes dentinogenesis.
 * Supplied as a **capsule** containing the ideal ratio of powder and liquid.
 
-### Table 54.2: Composition of Biodentine *(TPD4 Reference, p701, read from page image)*
+### Table 54.2: Composition of Biodentine *(TPD4 Reference, p701)*
 | Powder | Role | Percentage |
 | :--- | :--- | :--- |
 | Tricalcium silicate (3CaO.SiO2) | Main core material | 80.1 |
@@ -1663,7 +1663,7 @@ Figs 54.11A to C: traumatic injury to young permanent teeth; Ca(OH)2 apexogenesi
             },
             {
                 "title": "6. Step-by-Step Procedure: Biodentine Pulpotomy",
-                "content": """*(TPD4 Reference, p701, flowchart read from page image)*
+                "content": """*(TPD4 Reference, p701)*
 1. Access, coronal pulp amputation and **hemostasis** as for any vital pulpotomy.
 2. Strike the Biodentine capsule gently on a solid surface to loosen the powder.
 3. Add **5 droplets of liquid** and mix for **30 seconds** in a triturator, following the manufacturer's instructions.

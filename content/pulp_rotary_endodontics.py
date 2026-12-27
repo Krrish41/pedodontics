@@ -79,7 +79,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Classification: Table 56.1",
-                "content": """*(TPD4 Reference, p721, read from the page image)*
+                "content": """*(TPD4 Reference, p721)*
 
 | Group | System | Manufacturer | Mode of action |
 | :--- | :--- | :--- | :--- |
@@ -290,7 +290,7 @@ Ni-Ti rotary files are designed for **conical** canals. Most primary molar canal
             },
             {
                 "title": "7. Recent Modifications and Outcome",
-                "content": """### Reciprocating Systems (TPD4 Reference, p730, table read from page image)
+                "content": """### Reciprocating Systems (TPD4 Reference, p730)
 
 | Mode of action | Introduced by | System | Material |
 | :--- | :--- | :--- | :--- |

@@ -45,7 +45,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """*(TPD4 p101; quoted word for word)*
+                "content": """*(TPD4 p101)*
 
 > **Radiation:** "A form of energy carried by waves or a stream of particles".
 
@@ -79,7 +79,7 @@ CHAPTERS = [
                 "title": "3. History",
                 "content": """**Discovery** *(TPD4 p100-101)*: Roentgen, professor of physics at **Wurzburg**, worked with a **Crookes tube** covered with black cardboard in a dark room. A fluorescent plate across the room glowed. He named the unknown ray **X** and imaged his wife Bertha's hand and his shotgun.
 
-*(TPD4 p102; read from page image)*
+*(TPD4 p102)*
 
 | Year | Event | Name |
 | :--- | :--- | :--- |
@@ -170,7 +170,7 @@ It should also be free from **technical or processing errors** and give sufficie
 
 Exposure forms an invisible **latent image**; chemical processing makes it visible.
 
-**Sizes** *(TOP p27; read from page image)*
+**Sizes** *(TOP p27)*
 
 | Film | Use |
 | :--- | :--- |
@@ -269,7 +269,7 @@ Most extraoral films are used with **intensifying screens**."""
                 "title": "3. Paralleling Technique",
                 "content": """**Names:** right angle, **long cone**, MacCormack's, Fitzgerald technique. Pioneer: **Dr Gordon Fitzgerald**, "father of modern radiology" *(TPD4 p103-104)*.
 
-> **Principle:** "central ray should be focused perpendicular to long axis of the film with the X-ray film being parallel to long axis of tooth" *(TPD4 p103)*.
+> **Principle:** "central ray should be focused perpendicular to long axis of the film with the X-ray film being parallel to long axis of tooth" *(TPD4 p103)*
 
 **Purpose:** a true radiographic orientation of teeth and supporting structures *(TPD4 p103)*.
 
@@ -295,9 +295,9 @@ Most extraoral films are used with **intensifying screens**."""
                 "title": "4. Bisecting Angle Technique",
                 "content": """**Names:** **short cone**, isometric triangulation technique. Promoted by **Weston Price, 1904** *(TPD4 p104)*. The book also prints "Millers Right angle technique" here; that name belongs to localization in the mandible *(p108; extra)*.
 
-> **Cieszynski's rule of isometry:** "two triangles are equal when they share one complete side and have two equal angles" *(TPD4 p104)*.
+> **Cieszynski's rule of isometry:** "two triangles are equal when they share one complete side and have two equal angles" *(TPD4 p104)*
 
-> **Principle:** "the film is placed close to the teeth and central ray is directed at right angles to the line bisecting the angle formed by the plane of the film and the long axis of the tooth" *(TPD4 p104)*.
+> **Principle:** "the film is placed close to the teeth and central ray is directed at right angles to the line bisecting the angle formed by the plane of the film and the long axis of the tooth" *(TPD4 p104)*
 
 * Holders are not needed, but **Renn-Snap** or **Snap-A-Ray** prevent exposure of the patient's hand, film slippage and cone cut.
 * **Head** upright for maxillary teeth; the tooth in the center of the film *(TOP p28)*.
@@ -319,7 +319,7 @@ The box on p106 calls this technique "more accurate" and repeats the 20 degree r
                 "title": "5. Angulation of the Tube Head",
                 "content": """Horizontal angulation is **0 degrees** as printed *(TPD4 p104)*; in practice the beam passes through the contacts *(extra)*.
 
-**Vertical angulation in degrees** *(TPD4 p104; TOP p28; both read from page images)*
+**Vertical angulation in degrees** *(TPD4 p104; TOP p28)*
 
 | Teeth | TPD4 | TOP |
 | :--- | :--- | :--- |
@@ -467,7 +467,7 @@ It needs little skill, as the patient simply bites."""
 
 > **Buccal object rule:** "the image of a buccally oriented object appears to move in the opposite direction from a moving X-ray source. And the image of any lingually oriented object appears to move in the same direction as a moving X-ray source." *(TPD4 p107)*
 
-**Steps** *(TPD4 Fig. 8.14, p107; read from page image)*
+**Steps** *(TPD4 Fig. 8.14, p107)*
 
 1. Two radiographs are made of the unerupted tooth.
 2. Sagittal plane perpendicular and ala-tragus line parallel to the floor.
@@ -563,7 +563,7 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
             },
             {
                 "title": "2. Radiographic Protocol",
-                "content": """When a new patient has no previous radiographs, a **baseline series** may be necessary. The choice is governed by the protocol *(TPD4 p108, Table 8.1; read from page image)*.
+                "content": """When a new patient has no previous radiographs, a **baseline series** may be necessary. The choice is governed by the protocol *(TPD4 p108, Table 8.1)*.
 
 | Age (years) | Considerations | Radiographs |
 | :--- | :--- | :--- |
@@ -577,7 +577,7 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
             },
             {
                 "title": "3. Radiographic Survey",
-                "content": """The entire set of films is the **radiographic survey**: 4-, 8-, 12- or 16-film series, individualized by age and caries *(TPD4 p108, Table 8.2 and Fig. 8.15; read from page image)*.
+                "content": """The entire set of films is the **radiographic survey**: 4-, 8-, 12- or 16-film series, individualized by age and caries *(TPD4 p108, Table 8.2 and Fig. 8.15)*.
 
 | Series | Films |
 | :--- | :--- |
@@ -750,11 +750,11 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
 
 **Cephalometrics:** "It is the study of the dental and skeletal relationships in the head" *(TPD4 p111)*. Used before, during and after treatment. Traced by hand or digitized. TOP says cephalograms are for conventional measurements and **cannot be used** to evaluate craniofacial anomalies *(p31)*. Details in Chapter 31.
 
-**Planes on the TOP tracing** *(Fig. 1.7, p31; read from page image)*: facial, basion-nasion, Frankfort horizontal, anterior nasal spine-Xi, functional occlusal, corpus axis, mandibular (Ricketts), mandibular vertical, facial axis, condylar, sella-articulare, pterygoid root vertical, nasion-sella."""
+**Planes on the TOP tracing** *(Fig. 1.7, p31)*: facial, basion-nasion, Frankfort horizontal, anterior nasal spine-Xi, functional occlusal, corpus axis, mandibular (Ricketts), mandibular vertical, facial axis, condylar, sella-articulare, pterygoid root vertical, nasion-sella."""
             },
             {
                 "title": "6. Xeroradiography",
-                "content": """*(TPD4 p109-110; principle read from page image)*
+                "content": """*(TPD4 p109-110)*
 
 * Records X-ray images by the **xerographic copying process**, with **no wet chemicals and no dark room**.
 * **Chester Carlson, 1937.** First dental use (cephalometry, sialography, panoramic): **Pogorzelska-Stronczak**.
@@ -785,7 +785,7 @@ Two views at right angles: a periapical for the mesiodistal and vertical positio
 
 A small amount of contrast is injected into the duct of a single gland, then routine projections are taken *(TPD4 p110)*. The dye runs **retrograde** *(TOP p32)*.
 
-**Procedure** *(TPD4 p110; read from page image)*
+**Procedure** *(TPD4 p110)*
 
 1. Preoperative radiographs.
 2. Fill the gland with contrast until **discomfort or back pressure** is felt.
@@ -895,7 +895,7 @@ A small amount of contrast is injected into the duct of a single gland, then rou
                 "title": "2. ALARA",
                 "content": """Rigid rules have been replaced by a philosophy: **as low as reasonably achievable** *(TPD4 p111)*.
 
-> "The concept is one of minimum exposure without specifying a specific dose or level of exposure to radiation that is unacceptable or deemed potentially harmful." *(TPD4 p111)*"""
+> **ALARA:** "The concept is one of minimum exposure without specifying a specific dose or level of exposure to radiation that is unacceptable or deemed potentially harmful." *(TPD4 p111)*"""
             },
             {
                 "title": "3. Protection of the Patient",

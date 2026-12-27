@@ -44,7 +44,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Drug absorption in infants; (b) Hepatic and renal immaturity and drug toxicity; (c) Why neonates need lower antibiotic doses.
 * **Brief Answers (2 Marks each):** (1) Why are syrups avoided at night? (2) Minimum oxygen concentration during anesthesia; (3) Barbiturates and porphyria; (4) Effect of long steroid therapy on growth.
 
-### Verbatim Lines *(TPD4 Reference, p883)*
+### Key Statements *(TPD4 Reference, p883)*
 > **The child and drugs:** "The body of the pediatric patient is not simply a miniaturized version of his adult counterpart but significantly differs from those of adults."
 
 > **Drug disposition:** "The physiologic processes that determine drug disposition undergo radical changes during biological maturation. Thus, the process of drug absorption, distribution, metabolism, and excretion are modified throughout infancy and childhood."
@@ -68,7 +68,7 @@ Route and rate of administration; dosage; onset and duration of action; possibil
 
 The GIT undergoes continuous developmental change from birth to old age (the 4th edition prints "develop-system mental", a line-setting slip), and many drugs are absorbed and metabolized by the gut.
 
-[NOTE] Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
+Basic pharmacology books explain acid drugs differently: a weak acid is less ionized, and so better absorbed, in an acid stomach. Penicillin does better in the infant mainly because less of it is destroyed by acid (extra). In the examination give the book's line first.
 
 ### The Neonate *(TOP Reference, p535)*
 Antibiotic dosages for children are similar to those in adults when adjusted to body weight. The exceptions are **neonates**, who have:
@@ -169,7 +169,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
 * **Short Notes (5 Marks each):** (a) Clark's and Young's rules; (b) Body surface area method; (c) Gabius' and Catzel's fractions.
 * **Brief Answers (2 Marks each):** (1) Fried's rule; (2) Dilling's rule; (3) DuBois formula; (4) Augsberger's rule.
 
-### Verbatim Lines *(TPD4 Reference, p884)*
+### Key Statements *(TPD4 Reference, p884)*
 > **Clark's rule:** "The rule is to divide the weight of the child in pounds, by the average weight of the adult, 150, and to take this fraction of the adult dose."
 
 > **Young's rule:** "It is to divide the age of the child by the age plus 12, and the resulting fraction is the portion of the adult dose, which is to be used."
@@ -185,7 +185,7 @@ Hence a **lower antibiotic dosing** is required in neonates."""
             },
             {
                 "title": "2. Rules Based on Weight or Age",
-                "content": """*(TPD4 Reference, p884; formulas read from the page image)*
+                "content": """*(TPD4 Reference, p884)*
 
 | Rule | Formula (fraction x adult dose = child dose) | Based on | Remark |
 | :--- | :--- | :--- | :--- |
@@ -217,11 +217,11 @@ A safe guide **based on surface area**, expressed as a percentage of the adult d
                 "content": """### Steps *(TPD4 Reference, p884)*
 1. Find the child's BSA from a **nomogram** using height and weight, or calculate it with the **DuBois formula**:
 
-> **DuBois formula:** BSA (square meters) = body weight (kg) to the power 0.425 x height (cm) to the power 0.725 x 0.007184
+$$BSA (square meters) = body weight (kg) to the power 0.425 × height (cm) to the power 0.725 × 0.007184$$
 
 2. Calculate the dose:
 
-> **Child dose** = (child's BSA / 1.7) x adult dose
+$$Child dose = (child's BSA / 1.7) × adult dose$$
 
 The figure 1.7 is the surface area of the average adult in square meters (extra: the book does not name it).
 
@@ -231,7 +231,7 @@ Anders in 1992 stated that giving a drug on the infant's weight alone is seldom 
 * **By weight:** child dose = adult dose x (weight of child / weight of adult)
 * **Surface rule (better):** child dose = adult dose x (weight of child / weight of adult) to the power **0.7**
 
-[NOTE] The key under this formula on p536 prints the same symbol for "dose of child" and "dose of adult". The left side of the formula is the child's dose (correction added).
+The key under this formula on p536 prints the same symbol for "dose of child" and "dose of adult". The left side of the formula is the child's dose (correction added).
 
 ### Why the Surface Area Is Preferred (extra)
 A small child has a large surface for the weight, and metabolism, water loss and kidney function follow the surface more closely than the weight."""
@@ -347,7 +347,7 @@ A small child has a large surface for the weight, and metabolism, water loss and
 * **Short Notes (5 Marks each):** (a) Pain perception and pain reaction; (b) AAPD guidelines on analgesics; (c) Combination therapy for pain; (d) Prescription after extraction of an infected tooth in a seven year old (self-assessment item 3, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Paracetamol dose; (2) Ibuprofen dose; (3) Why not aspirin below 12 years; (4) Three narcotic analgesics.
 
-### Verbatim Lines
+### Key Statements
 > **Pain perception:** "Pain perception is objective and measurable, with an anatomic and neurologic basis, initiated by physical and chemical stimuli." *(TOP Reference, p533)*
 
 > **Pain reaction:** "pain reaction depends upon learned experience, ethnic background, age, suggestions of peers and friends, emotional status, and presence of fear and anxiety." *(TOP Reference, p533)*
@@ -427,15 +427,15 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 | **Mefenamic acid** | 500 mg three times a day | Analgesic 10-25 mg/kg/day in 6 hourly doses; antipyretic 3 mg/kg/dose every 6 hours | Only named in a combination (p535) |
 | **Aspirin** | Not in the table | Not in the table | **30-65 mg/kg** at 4 to 6 hour interval; contraindicated below 12 years |
 
-[WARNING] The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
+The two ibuprofen figures use different units: TPD4 is **per dose**, TOP is **per day**.
 
-[NOTE] "Children 12 years: 200 mg" probably means 12 years and above (unsure; the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day (unsure).
+"Children 12 years: 200 mg" probably means 12 years and above (the sign is missing in print). TOP does not say whether its aspirin figure is per dose or per day.
 
-[WARNING] Extra: India has not allowed nimesulide for children below 12 years since 2011, because of liver toxicity; aspirin is avoided in children because of Reye's syndrome; many present day references limit paracetamol to 75 mg/kg/day. Check the current formulary."""
+Extra: India has not allowed nimesulide for children below 12 years since 2011, because of liver toxicity; aspirin is avoided in children because of Reye's syndrome; many present day references limit paracetamol to 75 mg/kg/day. Check the current formulary."""
             },
             {
                 "title": "6. Table 10.12: Action, Forms, Contraindications, Side Effects",
-                "content": """*(TOP Reference, p534; read from the page image)*
+                "content": """*(TOP Reference, p534)*
 
 | Drug | Action | Use | Forms | Contraindications | Side effects |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -541,7 +541,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 * **Short Notes (5 Marks each):** (a) Antibiotic prophylaxis: which cases need it? (self-assessment item 4, *TOP Reference, p536*); (b) Development of oral microflora; (c) Antibiotic resistance; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Define antibiotic prophylaxis; (2) First oral streptococcus; (3) Antibiotic for an avulsed tooth; (4) Amoxicillin dose for prophylaxis.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Antibiotic prophylaxis:** "It is the administration of antibiotics to the patients without the evidence of infection to prevent bacterial colonization to reduce subsequent post operative complications." *(TOP Reference, p536)*
 
 > **What antibiotics do:** "Antibiotics do not cure the patient, but function to provide time for the normal host defenses, initially overwhelmed by microbes, to gain control and eliminate the infectious process" *(TOP Reference, p535)*"""
@@ -562,7 +562,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 * ***S. mutans* and *S. sanguis*** are not established until teeth erupt.
 * *S. mutans* disappears when a full mouth extraction is done and reappears with dentures.
 
-[NOTE] The page prints the other genera after the words "reappears with dentures along with following micro-organisms". The heading above them is the flora at 12 months, and they are listed there in this table."""
+The page prints the other genera after the words "reappears with dentures along with following micro-organisms". The heading above them is the flora at 12 months, and they are listed there in this table."""
             },
             {
                 "title": "3. Principles of Antibiotic Therapy",
@@ -612,9 +612,9 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 | **Erythromycin** (used if resistant to amoxicillin) | 20 mg/kg | 10 mg/kg |
 | **Clindamycin** (used if resistant to erythromycin) | 10 mg/kg | 5 mg/kg |
 
-[NOTE] In practice the change is made for **allergy** to penicillin, not resistance (extra).
+In practice the change is made for **allergy** to penicillin, not resistance (extra).
 
-[WARNING] Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
+Extra, not in either book's text: this is an old regimen. The American Heart Association guideline of **2007**, which the textbook lists in its bibliography (TPD4 p885), uses a **single** dose 30 to 60 minutes before the procedure (amoxicillin 50 mg/kg, not above 2 g), has no second dose and no erythromycin, and limits prophylaxis to the highest risk heart conditions. The 2021 update no longer recommends clindamycin. In an examination give the table and add this line.
 
 ### Table 10.14: Patients at Risk from Bacteremia Induced Infections *(TOP Reference, p537)*
 **Prophylaxis indicated**
@@ -714,7 +714,7 @@ Two drugs that act by **different mechanisms** (central and peripheral) might be
 * **Short Notes (5 Marks each):** (a) Amoxicillin; (b) Metronidazole; (c) Cotrimoxazole; (d) Complications of antibiotic therapy (item 5, *TOP p536*).
 * **Brief Answers (2 Marks each):** (1) Child dose of amoxicillin; (2) Age limit of tetracycline; (3) Mode of action of erythromycin; (4) Drug for anaerobes.
 
-### Verbatim Lines: Modes of Action *(TOP Reference, p538-539)*
+### Modes of Action *(TOP Reference, p538-539)*
 > **Penicillins:** "Interferes with cell wall replication of susceptible organisms, the cell wall rendered osmotically unstable, swells and bursts from osmotic pressure."
 
 > **Cephalexin:** "Inhibits bacterial cell wall synthesis, rendering cell wall osmotically unstable"
@@ -744,13 +744,13 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
 * **Periodontal disease, including necrotizing ulcerative gingivitis:** adolescents and adults 250 mg every 6-8 hours for 10 days.
 * **Aggressive oral infections:** 250 mg 3 times a day **with amoxicillin** (250-375 mg 3 times a day) for 7-10 days.
 
-[WARNING] **Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition *(TPD Reference, p823)* it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
+**Row slip in the 4th edition (p885).** The line "Children 6 months up to 16 years: 5-12 mg/kg one time/day (maximum 500 mg/day) or 30 mg/kg as a single dose (maximum 1,500 mg)" is printed at the end of the **ciprofloxacin** row. In the 3rd edition *(TPD Reference, p823)* it is the first line of the **azithromycin** row, and that is where it belongs: ciprofloxacin is "to be avoided in children below 18 years" in the same box. Do not quote it as a ciprofloxacin dose.
 
-[NOTE] "30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day (unsure); TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day."""
+"30/mg/day" is a misprint in both editions. It is probably 30 mg/kg/day; TOP gives 5 mg/kg three times a day, which is 15 mg/kg/day."""
             },
             {
                 "title": "3. Table 10.15: Actions",
-                "content": """*(TOP Reference, p538-539; read from the page images)*
+                "content": """*(TOP Reference, p538-539)*
 
 | Drug | Action | Site |
 | :--- | :--- | :--- |
@@ -775,7 +775,7 @@ The chapters give a mode of action, not a one-line definition, for each drug."""
 | **Erythromycin** | Tablets 250, 500 mg; capsules 250 mg; suspension 125, 250 mg/5 ml | Candidiasis, rash, urticaria, pruritus, hypersensitivity, nausea, vomiting, diarrhea, **hepatotoxicity**, abdominal pain, pseudomembranous colitis (word incomplete in print), tinnitus | Hypersensitivity; pre-existing hepatic disease |
 | **Metronidazole** | Tablets 400, 800 mg | Dry mouth, furry tongue, bitter and **metallic taste**, leukopenia, bone marrow aplasia, rash, urticaria, nausea, vomiting, diarrhea, abdominal pain, nephrotoxicity | Hypersensitivity; renal disease; pregnancy; lactation; hepatic disease; alcoholic patients (disulfiram like reaction) |
 
-[NOTE] The cephalexin suspension "25 mg/5 ml" is probably 250 mg/5 ml (unsure)."""
+The cephalexin suspension "25 mg/5 ml" is probably 250 mg/5 ml."""
             },
             {
                 "title": "5. Complications of Antibiotic Therapy",

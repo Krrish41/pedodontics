@@ -41,8 +41,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions and Terms",
-                "content": """* **Dentition:** "Dentition means a set of teeth" *(TOP Reference, p92)*.
-* **Teeth in the dental arch:** "used to designate the natural teeth in position in their alveoli" *(TOP p92)*.
+                "content": """> **Dentition:** "Dentition means a set of teeth" *(TOP Reference, p92)*
+
+> **Teeth in the dental arch:** "used to designate the natural teeth in position in their alveoli" *(TOP p92)*
 
 | Basis | Term | Meaning | Example given | Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -231,13 +232,15 @@ From reptile to mammal the dentition went from **polyphyodont to diphyodont**, a
             },
             {
                 "title": "2. Definitions",
-                "content": """| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **Word meaning** | "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." | TPD4 Reference, p177 |
-| **Maury Massler and Schour (1941)** | "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." | TPD4 p177 |
-| **Osborne** | "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." | TPD4 p177 |
-| **James K Avery** | "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." | TPD4 p177 |
-| **TOP** | "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." | TOP Reference, p98 |
+                "content": """> **Word meaning:** "The word eruption properly refers to the cutting of the tooth through the gum. It is derived from the Latin word erumpere, meaning 'to break out'." *(TPD4 p177)*
+>
+> **Eruption (Maury Massler and Schour, 1941):** "a process whereby the forming tooth migrates from its intraosseous location in the jaw to its functional position within the oral cavity." *(TPD4 p177)*
+>
+> **Eruption (Osborne):** "the axial movement of the tooth which brings the crown of the tooth from its developmental position within the bone of the jaw to its functional position in the occlusal plane." *(TPD4 p177)*
+>
+> **Eruption (James K Avery):** "the movement of the teeth through the bone of the jaws and the overlying mucosa to appear and function in the oral cavity." *(TPD4 p177)*
+>
+> **Eruption (TOP):** "the movement of the tooth from its position within the jaws to its functional position in an occlusal plane, in vertical/axial direction." *(TOP p98)*
 
 * **Emergence** through the gingiva is the first clinical sign of eruption.
 * Eruption is only part of physiologic tooth movement: teeth also move to hold their place in the growing jaws and to compensate for masticatory wear *(TPD4 p177)*."""
@@ -586,7 +589,8 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "2. Definition and Need for Two Dentitions",
-                "content": """* **Shedding (TPD4):** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD4 Reference, p180; the same wording in TOP Reference, p101)*
+                "content": """> **Shedding:** "The physiologic process resulting in the elimination of the deciduous dentition is called shedding or exfoliation." *(TPD4 Reference, p180; the same wording in TOP Reference, p101)*
+
 * **Two generations:** deciduous, then permanent. Infant jaws are small and carry limited teeth; teeth cannot grow once formed, so a second set of **larger and more numerous** teeth is needed for adult jaws *(TPD4 p180)*."""
             },
             {
@@ -715,7 +719,9 @@ Forces **opposing** eruption probably control post-emergent eruption, as resorpt
             },
             {
                 "title": "2. Definition and Sources of Data",
-                "content": """* **Chronology (TOP):** Chronos, time; logos, study. "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." *(TOP Reference, p97)*
+                "content": """> **Chronology:** "chronology may be defined as the study which deals with the timings of the various stages of tooth development, starting with the initiation of the first dental tissue laid down to the emergence of tooth into the oral cavity and its completion of calcification (completion of root formation)." *(TOP p97)*
+
+* **Chronology, the word:** Chronos, time; logos, study *(TOP p97)*.
 * **Stages of development:** growth, calcification, eruption, attrition, resorption and exfoliation *(TOP p97)*.
 * **Original data:** Logan and Kronfeld, 1933. Later reviews: Massler and Schour 1941; Moorrees, Fanning and Hunt 1963; Kraus and Jordan 1965; Nystrom 1977 *(TOP p97)*.
 * The regular sequence suggests **genetic control**, but nutrition, hormones and disease affect it. Disturbed sequence or age contributes to **malocclusion** *(TPD4 Reference, p183)*."""

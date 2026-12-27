@@ -42,7 +42,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) What is preanesthetic medication? (item 1); (b) Properties of an ideal anesthetic; (c) History of general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Four cardinal features; (2) Two contraindications; (3) Atropine in premedication; (4) Who first used ether? (5) Use of H2 blockers before anesthesia.
 
-### Formal Verbatim Definitions *(TPD4 Reference, p874)*
+### Definitions *(TPD4 Reference, p874)*
 > **General anesthesia:** "General anesthesia is defined as a controlled state of unconsciousness accompanied by a loss of protective reflexes, including the ability to maintain an airway independently and respond purposefully to physical stimulation or verbal command."
 
 > **Preanesthetic medication:** "It refers to the use of drugs before anesthesia to make it more pleasant and safe."
@@ -114,7 +114,7 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 5. **Antiemetic** effect extending into the postoperative period.
 6. Decrease **acidity and volume of gastric juice**, so it is less damaging if aspirated.
 
-### Table 68.1: Drugs *(TPD4 Reference, p875; read from the page image)*
+### Table 68.1: Drugs *(TPD4 Reference, p875)*
 | Drug | Dosage | Route | Uses | Disadvantages |
 | :--- | :--- | :--- | :--- | :--- |
 | **Opioids** | Morphine 10 mg; pethidine 50-100 mg | Intramuscular | Allay anxiety; pre- and postoperative analgesia; smoothen induction; reduce the dose of anesthetic; supplement poor analgesics; reduce postoperative restlessness | Depressed respiration; fall in blood pressure during anesthesia; lack of amnesia; flushing; delayed gastric emptying; biliary spasm |
@@ -124,9 +124,9 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 | **H2 blockers** | Ranitidine 150 mg | Oral | Prolonged operations, cesarean section, obese patients at risk of regurgitation; reduces the acidity and may reduce the volume of gastric juice | Not given |
 | **Antiemetics** | Metoclopramide 10-20 mg | Intramuscular | Reduces postoperative vomiting | Extrapyramidal effects, motor restlessness |
 
-[WARNING] These are **adult** single doses (extra); the table does not say so. For children *TOP Reference (p170)* gives **atropine 0.02 mg/kg** and glycopyrrolate 0.01 mg/kg.
+These are **adult** single doses (extra); the table does not say so. For children *TOP Reference (p170)* gives **atropine 0.02 mg/kg** and glycopyrrolate 0.01 mg/kg.
 
-[NOTE] The table says ranitidine "reduces the pH" of gastric juice. It reduces the **acidity**, so the pH rises (correction added)."""
+The table says ranitidine "reduces the pH" of gastric juice. It reduces the **acidity**, so the pH rises (correction added)."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -210,11 +210,12 @@ GA is sometimes necessary to provide quality dental care for the child. Dependin
 * **Short Notes (5 Marks each):** (a) Consent for general anesthesia; (b) Monitoring during general anesthesia; (c) Discharge advice to parents; (d) Care pathway for a child who needs extractions under GA.
 * **Brief Answers (2 Marks each):** (1) Minimum number of persons; (2) What is EUA? (3) Four parameters monitored; (4) When may fluids be given? (5) What is 4-handed dentistry used for here?
 
-The procedure follows the **American Dental Association, October 2012** guidelines *(TPD4 Reference, p876)*."""
+### Guidelines Followed *(TPD4 p876)*
+The procedure follows the **American Dental Association, October 2012** guidelines."""
             },
             {
                 "title": "2. A Suggested Care Pathway",
-                "content": """*(Flowchart on TPD4 Reference, p876; read from the page image)*
+                "content": """*(Flowchart on TPD4 Reference, p876)*
 
 | Step | Who and where | What is done |
 | :--- | :--- | :--- |
@@ -263,7 +264,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 
 * If the same person gives the anesthetic and does the dental procedure, one additional trained member must be designated for **patient monitoring**.
 
-[NOTE] Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
+Page 876 tells parents that a consultant anesthetist, not a dentist, gives the anesthetic; page 877 (ADA text) allows a qualified dentist. The first follows British guidance and the second American (reading added).
 
 ### Anesthetic Procedure and Clinical Effectiveness
 * Follow the prescribed standards for dental general anesthesia; check the equipment and monitors beforehand.
@@ -516,7 +517,7 @@ The procedure follows the **American Dental Association, October 2012** guidelin
 | | **Dissociative anesthesia:** ketamine |
 | | **Opioid analgesia:** fentanyl |
 
-### Verbatim Definition of Inducing Agents *(TPD4 Reference, p880)*
+### Definition of Inducing Agents *(TPD4 Reference, p880)*
 > **Inducing agents:** "These are drugs which on IV injection produce loss of consciousness in one arm-brain circulation time (approximately 11 s); are generally used for induction because of rapidity of onset of action."
 
 Anesthesia is then usually maintained by an inhalational agent. They reduce the amount of maintenance anesthetic. With analgesics and muscle relaxants they can be the sole anesthetic *(TPD4 Reference, p880)*."""
@@ -530,7 +531,7 @@ Anesthesia is then usually maintained by an inhalational agent. They reduce the 
 * Onset quick and smooth, recovery rapid: **low blood solubility**. Thiopentone is often used for induction.
 * Used as a **carrier and adjuvant:** 70 percent N2O + 25-30 percent O2 + 0.2-2 percent of another potent anesthetic. The other agent can be reduced to **one third**.
 
-### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879; read from the page image)*
+### Clinical Findings During Nitrous Oxide Sedation *(Langa 1976, TPD4 Reference, p879)*
 | Finding | Meaning | What to do |
 | :--- | :--- | :--- |
 | Reduced activity of the eyes (closed, or comfortably fixed toward the ceiling) | Good sedation | No change |
@@ -567,7 +568,7 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 * Like isoflurane: respiratory depression, muscle relaxation, vasodilatation and fall in BP, maintained cardiac contractility and coronary circulation; no seizures or arrhythmia provoked; no liver or kidney toxicity.
 * Good alternative to isoflurane, especially for prolonged operations.
 
-[NOTE] Isoflurane, sevoflurane and etomidate are only listed in this chapter; no details are printed."""
+Isoflurane, sevoflurane and etomidate are only listed in this chapter; no details are printed."""
             },
             {
                 "title": "4. Intravenous Inducing Agents",
@@ -602,8 +603,9 @@ The full technique of nitrous oxide sedation is in the Chapter 22 topic of this 
 | **Midazolam** | 1-2.5 mg IV, then one fourth supplemental doses; water soluble, nonirritating to veins, faster and shorter; preferred over diazepam |
 
 ### Ketamine *(TPD4 Reference, p881)*
+> **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
+
 * Related to the hallucinogen **phencyclidine**.
-* **Dissociative anesthesia:** "characterized by profound analgesia, immobility, amnesia with light sleep and feeling of dissociation from one's own body and the surroundings."
 * Respiration **not depressed**; airway reflexes maintained; muscle tone increases; limb movements occur; eyes may remain open.
 * **1-3 (average 1.5) mg/kg IV or 5 mg/kg IM:** effect within a minute; recovery starts after 10-15 minutes; amnesia 1-2 hours.
 * Metabolized in the liver; elimination t½ 3-4 hours.

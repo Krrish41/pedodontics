@@ -43,25 +43,31 @@ CHAPTERS = [
                 "title": "2. Definitions of Growth",
                 "content": """> **Growth:** "It is a dynamic process with stable pattern of changes resulting in the increase in physical change of mass during the course of development." *(TPD4 Reference, p142)*
 
-| Author | Definition, word for word (TPD4 p142) |
-| :--- | :--- |
-| **Stewart (1982)** | "Defined as developmental increase in mass" |
-| **Proffit (1986)** | "Growth refers to increase in size or number" |
-| **Moyers (1988)** (printed "Moyer") | "Changes in amount of living substance" |
-| **Moyers** (printed "Moyer") | "Quantitative aspect of biologic development per unit time" |
-| **Moss** | "Change in any morphological parameter which is measurable" |
-| **Todd (1931)** | "Growth refers to increase in size" |
-| **JS Huxley** | "Self-multiplication of living substance" |
+> **Growth (Stewart, 1982):** "Defined as developmental increase in mass" *(TPD4 p142)*
+>
+> **Growth (Proffit, 1986):** "Growth refers to increase in size or number" *(TPD4 p142)*
+>
+> **Growth (Moyers, 1988):** "Changes in amount of living substance" (name printed "Moyer") *(TPD4 p142)*
+>
+> **Growth (Moyers):** "Quantitative aspect of biologic development per unit time" (name printed "Moyer") *(TPD4 p142)*
+>
+> **Growth (Moss):** "Change in any morphological parameter which is measurable" *(TPD4 p142)*
+>
+> **Growth (Todd, 1931):** "Growth refers to increase in size" *(TPD4 p142)*
+>
+> **Growth (JS Huxley):** "Self-multiplication of living substance" *(TPD4 p142)*
 
 **TOP Reference wording** *(TOP p43)*
 
-| Author | Definition, word for word |
-| :--- | :--- |
-| **Stewart (1982)** | "Growth may be defined as a developmental increase in mass, in other words it is a process that leads to an increase in the physical size of cells, tissues, organs or organisms as a whole" |
-| **Proffit (1986)** | "Growth refers to an increase in size or number" |
-| **Moyers (1988)** | "Growth may be defined as the normal changes in the amount of a living substance" |
-| **Stedman (1990)** | "Growth is an increase in the size of a living being or any of its parts, occurring in the process of development" |
-| **Pinkham (1994)** | "Growth signifies an increase, expansion or extension of any given tissue" |
+> **Growth (Stewart, 1982):** "Growth may be defined as a developmental increase in mass, in other words it is a process that leads to an increase in the physical size of cells, tissues, organs or organisms as a whole" *(TOP p43)*
+>
+> **Growth (Proffit, 1986):** "Growth refers to an increase in size or number" *(TOP p43)*
+>
+> **Growth (Moyers, 1988):** "Growth may be defined as the normal changes in the amount of a living substance" *(TOP p43)*
+>
+> **Growth (Stedman, 1990):** "Growth is an increase in the size of a living being or any of its parts, occurring in the process of development" *(TOP p43)*
+>
+> **Growth (Pinkham, 1994):** "Growth signifies an increase, expansion or extension of any given tissue" *(TOP p43)*
 
 Growth is **not a random process**; it is dynamic, has a stable pattern and can be predicted with reasonable certainty *(TOP p43)*.
 
@@ -73,27 +79,33 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
             },
             {
                 "title": "3. Definitions of Development",
-                "content": """| Author | Definition, word for word (TPD4 Reference, p142-143) |
-| :--- | :--- |
-| **Todd (1931)** | "Increase in complexity" |
-| **Todd (1931)** | "Progress toward maturity" |
-| **Moyers (1988)** | "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." |
-| **Pinkham (1994)** | "Development addresses the progressive development of a tissue" |
-| **Enlow** | "A maturational process involving progressive differentiation at the cellular and tissue levels." |
+                "content": """> **Development (Todd, 1931):** "Increase in complexity" *(TPD4 p142)*
+>
+> **Development (Todd, 1931):** "Progress toward maturity" *(TPD4 p142)*
+>
+> **Development (Moyers, 1988):** "Naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death." *(TPD4 p142)*
+>
+> **Development (Pinkham, 1994):** "Development addresses the progressive development of a tissue" *(TPD4 p142)*
+>
+> **Development (Enlow):** "A maturational process involving progressive differentiation at the cellular and tissue levels." *(TPD4 p143)*
 
 **TOP Reference wording** *(TOP p43-44)*
 
-| Author | Definition, word for word |
-| :--- | :--- |
-| **Todd (1931)** | "Development is an increase in complexity" |
-| **Lowrey (1951)** | "Development is used to indicate an increase in the skill and complexity of functions" |
-| **Proffit (1986)** | "Development is in complexity" *(as printed)* |
-| **Vaughan (1987)** (printed "Vaugham") | "Development embraces other aspects of differentiation of form, but principally involves changes of function, including those largely shaped by interaction with the structural, emotional or social environment" |
-| **Moyers (1988)** | "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death" |
-| **Stedman (1990)** | "The act or process of natural progression from a previous, lower or embryonic stage to a later, more-complex, or adult stage" |
-| **Pinkham (1994)** | "Development addresses the progressive evolution of a tissue" |
+> **Development (Todd, 1931):** "Development is an increase in complexity" *(TOP p43)*
+>
+> **Development (Lowrey, 1951):** "Development is used to indicate an increase in the skill and complexity of functions" *(TOP p43)*
+>
+> **Development (Proffit, 1986):** "Development is in complexity" (as printed) *(TOP p43)*
+>
+> **Development (Vaughan, 1987):** "Development embraces other aspects of differentiation of form, but principally involves changes of function, including those largely shaped by interaction with the structural, emotional or social environment" (name printed "Vaugham") *(TOP p43)*
+>
+> **Development (Moyers, 1988):** "Development refers to all the naturally occurring unidirectional changes in the life of an individual from its existence as a single cell to its elaboration as a multifunctional unit terminating in death" *(TOP p43)*
+>
+> **Development (Stedman, 1990):** "The act or process of natural progression from a previous, lower or embryonic stage to a later, more-complex, or adult stage" *(TOP p43)*
+>
+> **Development (Pinkham, 1994):** "Development addresses the progressive evolution of a tissue" *(TOP p44)*
 
-> **Summary definition:** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." *(TOP p44)*
+> **Development (summary):** "Therefore, development comprises all the normal sequential series of events which result in the increased complexity or maturity in the course of natural progression from a single cell to the multi-functional organism ending at death." *(TOP p44)*
 
 **Pinkham differs between the books:** "progressive development of a tissue" in TPD4, "progressive **evolution** of a tissue" in TOP.
 
@@ -101,12 +113,13 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
             },
             {
                 "title": "4. Theory, Concept, Hypothesis, Principle",
-                "content": """| Term | Meaning, word for word | Source |
-| :--- | :--- | :--- |
-| **Theory** | "A set of ideas formulated to explain something—an opinion; a supposition" | TPD4 Reference, p143 |
-| **Concept** | "An idea; a general notion." | TPD4 p143 |
-| **Hypothesis** | "A supposition put forward as a basis for reasoning or investigation." | TPD4 p143 |
-| **Principle** | "General truth used as a basis of action." | TPD4 p143 |"""
+                "content": """> **Theory:** "A set of ideas formulated to explain something—an opinion; a supposition" *(TPD4 p143)*
+>
+> **Concept:** "An idea; a general notion." *(TPD4 p143)*
+>
+> **Hypothesis:** "A supposition put forward as a basis for reasoning or investigation." *(TPD4 p143)*
+>
+> **Principle:** "General truth used as a basis of action." *(TPD4 p143)*"""
             },
             {
                 "title": "5. Principles of Bone Growth",
@@ -354,7 +367,7 @@ Growth is **not a random process**; it is dynamic, has a stable pattern and can 
             },
             {
                 "title": "2. Statement of the Hypothesis",
-                "content": """> "The functional matrix hypothesis (FMH) claims that the origin, form, position, growth, and maintenance of all skeletal tissues and organs are always secondary, compensatory, and necessary response to chronologically and morphologically prior events or processes that occur in specifically related nonskeletal tissues, organs, or functioning spaces." *(TPD4 Reference, p144)*
+                "content": """> **Functional matrix hypothesis (FMH):** "The functional matrix hypothesis (FMH) claims that the origin, form, position, growth, and maintenance of all skeletal tissues and organs are always secondary, compensatory, and necessary response to chronologically and morphologically prior events or processes that occur in specifically related nonskeletal tissues, organs, or functioning spaces." *(TPD4 Reference, p144)*
 
 * **Melvin Moss, 1962**, built it on the **functional cranial component** of Van der Klaauw (printed "Van Der Klaaus").
 * Control for growth is **not in cartilage or bone** but in adjacent **soft tissues**: neither the nasal septum nor the mandibular condyle is a determinant of growth.

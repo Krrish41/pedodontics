@@ -115,7 +115,7 @@ Swelling and pain fall dramatically."""
 | **Monofilament nylon** | Large flaps 3/0; extra strength as in palate closure 4/0; **skin 6/0** | 3/0, 4/0, 6/0 | Cutting | **Non-resorbable**, 15 to 20 percent degradation; excellent compatibility; very clean |
 | **Polyglycolic acid** | Alveolar mucosa; attached gingiva | 4/0; 3/0, 4/0 | Taper; cutting | Absorbed in **90 days**; excellent strength for two weeks; braided, so collects plaque |
 
-[NOTE] **Chromic catgut, print point:** a suture absorbed in two days cannot keep strength for five. The figure is clear on the page and probably a misprint; quote it only "as printed in TOP"."""
+**Chromic catgut, print point:** a suture absorbed in two days cannot keep strength for five. The figure is clear on the page and probably a misprint; quote it only "as printed in TOP"."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -188,7 +188,7 @@ Swelling and pain fall dramatically."""
 * **Short Notes (5 Marks each):** (a) Write a short note on mucocele (item 1, *TPD4 p843*); (b) What is the treatment of ranula? (item 4, *TOP p496*); (c) Why is enucleation contraindicated in ranula? (item 5, *TOP p496*); (d) Lesions of the newborn; (e) Eruption cyst.
 * **Brief Answers (2 Marks each):** (1) Epstein's pearls; (2) Bohn's nodules; (3) Plunging ranula; (4) Origin of the word ranula; (5) Ducts of Rivini.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Mucocele (TPD4):** "An oral mucocele is a cavity of mucus that develops in association with the salivary glands." *(TPD4 Reference, p837)*
 
 > **Ranula (TPD4):** "Ranula is a mucocele in the floor of the mouth." *(TPD4 Reference, p837)*
@@ -372,7 +372,7 @@ Swelling and pain fall dramatically."""
 * **Short Notes (5 Marks each):** (a) What is a tongue-tie? (item 3, *TOP p496*); (b) Diagnosis of an abnormal frenum; (c) Z-plasty; (d) Timing of frenectomy in midline diastema.
 * **Brief Answers (2 Marks each):** (1) Frenectomy versus frenotomy; (2) Blanching test; (3) Tectolabial bands; (4) Heart-shaped tongue; (5) Bell shaped defect.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Superior labial frenum (TPD4):** "The superior labial frenum is a triangular fold of tissue that originates in the lip and inserts into the attached gingiva at the maxillary midline." *(TPD4 Reference, p838)*
 
 > **Frenectomy and frenotomy (TPD4):** "Frenectomy is the complete excision of the frenum and the term frenotomy indicates a partial removal (relocation)." *(TPD4 Reference, p839)*
@@ -433,7 +433,7 @@ Excise the frenum, make **two oblique incisions** down to periosteum, raise the 
 * Excise the tissue; deepen the vestibule if it is shallow.
 * Suture; a **periodontal pack** may cover the raw surface and is removed after **2 weeks**.
 
-[NOTE] **Depth differs:** TPD4 dissects to periosteum, TOP carries the incision to bone."""
+**Depth differs:** TPD4 dissects to periosteum, TOP carries the incision to bone."""
             },
             {
                 "title": "5. Ankyloglossia: Features and Surgery",
@@ -466,7 +466,7 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
 
 **Z-plasty** is also shown for the tongue *(Figs 64.4A and B, p840)*. The case in Figs 64.5A to H *(p841)* shows a heart-shaped tongue, high frenal attachment and restricted elevation, then an **elliptical incision** and relief of the attachment, with better elevation and protrusion afterwards.
 
-[NOTE] **Figure references, as printed:** the frenectomy flowchart points to the Z-plasty drawings (Fig. 64.4) and the frenotomy flowchart points to the elliptical incision case (Fig. 64.5). Learn the steps from the flowcharts."""
+**Figure references, as printed:** the frenectomy flowchart points to the Z-plasty drawings (Fig. 64.4) and the frenotomy flowchart points to the elliptical incision case (Fig. 64.5). Learn the steps from the flowcharts."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -474,7 +474,7 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
 * **Catch question:** why operate after orthodontic closure? Wound contraction helps retention *(TPD4 p839)*.
 * **Catch question:** which teeth should have erupted first? Permanent canines and lateral incisors *(TPD4 p839)*.
 * **Catch question:** a W-shaped alveolar process means what? Incomplete fusion of the intermaxillary suture *(TPD4 p839)*.
-* **Unsure:** "with anesthesia ... below 1 year" may be a misprint for "without"; the page is clear, so it is quoted as printed *(TPD4 p840)*."""
+* **Print note:** "with anesthesia ... below 1 year" may be a misprint for "without" *(TPD4 p840)*."""
             },
             {
                 "title": "7. Must-Draw Diagram: Two Frenectomies",
@@ -540,7 +540,7 @@ Observation and history are sufficient. Short, thick frenum with decreased mobil
 * **Short Notes (5 Marks each):** (a) What is marsupialization? (self-assessment item 7, *TOP Reference, p496*); (b) Traumatic bone cyst; (c) Removal of an impacted supernumerary tooth; (d) Odontoma; (e) SLOB rule.
 * **Brief Answers (2 Marks each):** (1) Marsupialization versus enucleation; (2) Best radiograph for a deeply impacted tooth with a cyst; (3) Types of odontoma; (4) Lining of a traumatic bone cyst.
 
-### Formal Verbatim Lines
+### Key Statements
 > **Marsupialization (TOP):** "The procedure basically involves removal of a part of the lining, to establish drainage, then the lesion re-epitheliazes after formation of the granulation tissue and shrinks in size. The cyst is then enucleated." *(TOP Reference, p488)*
 
 > **Cyst enucleation (TOP):** "The lesion is removed completely along with all its lining." *(TOP Reference, p488)*"""
@@ -705,7 +705,7 @@ TOP also illustrates an **impacted primary central incisor** exposed after bone 
 * **Short Notes (5 Marks each):** (a) Acute osteomyelitis in infants; (b) Chronic osteomyelitis; (c) Radiological picture.
 * **Brief Answers (2 Marks each):** (1) Organism; (2) Sequestrum; (3) Saucerization; (4) Exanthemata that precede it.
 
-### Formal Verbatim Definition
+### Definition
 > **Osteomyelitis (TOP):** "Osteomyelitis is the inflammation of the soft tissue of the bone marrow spaces of the spongiosa and the haversian system of the cortex." *(TOP Reference, p493)*
 
 * **Site:** maxilla more than mandible in **infants**; mandible more in **adults** *(TOP p493)*.
@@ -854,7 +854,7 @@ TOP illustrates osteomyelitis of the mandible treated by curettage *(Fig. 10.14,
 * **Short Notes (5 Marks each):** (a) Indications and contraindications; (b) Flap design in apicoectomy; (c) Retrofilling materials.
 * **Brief Answers (2 Marks each):** (1) Purpose of the bevel; (2) How much root is removed? (3) Ochsenbein-Luebke flap.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Apicoectomy (TPD4):** "Apicoectomy is the term used for surgery involving the root apex to treat the apical infection. It is the removal of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions." *(TPD4 Reference, p841)*
 
 > **Apicoectomy (TOP):** "Apicoectomy is the root resection or root amputation." *(TOP Reference, p494)*"""
@@ -869,7 +869,7 @@ TOP illustrates osteomyelitis of the mandible treated by curettage *(Fig. 10.14,
 5. Draining sinus tract, or a tooth nonresponsive to root canal treatment.
 6. Sealer or filling extended beyond the apex.
 
-[NOTE] **Print point:** TPD4 runs items 3 and 4 together ("Fracture of apical-third of the root formation of periapical granuloma or cyst", p841). They are two separate indications, as the 3rd edition lists them *(TPD Reference, p777)*.
+**Print point:** TPD4 runs items 3 and 4 together ("Fracture of apical-third of the root formation of periapical granuloma or cyst" *(TPD4 p841)*). They are two separate indications, as the 3rd edition lists them *(TPD p777)*.
 
 ### TOP: Two Clinical Situations *(TOP Reference, p494)*
 1. **Mechanical problem** during conventional treatment, such as apical discharge or perforation: the untreated apical portion is removed.
@@ -917,7 +917,7 @@ TOP illustrates osteomyelitis of the mandible treated by curettage *(Fig. 10.14,
 | **Inclination** | Depends mainly on anatomic location and possible extra canals | Visibility is directly proportionate to the inclination |
 | **Retrofilling** | **Zinc free amalgam** most commonly used; gutta percha also used with success | Seals the canal |
 
-[NOTE] **Extra, not in either book:** mineral trioxide aggregate (MTA) is widely used today as a retrofilling material. If asked for current practice, say so after quoting the textbook."""
+**Extra, not in either book:** mineral trioxide aggregate (MTA) is widely used today as a retrofilling material. If asked for current practice, say so after quoting the textbook."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",

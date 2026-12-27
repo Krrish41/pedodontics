@@ -53,7 +53,7 @@ CHAPTERS = [
 * Work as a **visiting consultant** in general practices.
 * **Academics**, practicing the specialty only in a teaching institute.
 
-### The Three Situations Compared *(TPD4 p63-64; read from page image)*
+### The Three Situations Compared *(TPD4 p63-64)*
 
 | Aspect | In general dental practice | Consulting practice | Exclusive practice |
 | :--- | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ CHAPTERS = [
                 "title": "5. Vision and Objectives",
                 "content": """*(TPD4 p65)*
 
-> **Welch and Welch, mission based on values:** "We treat the customers the way we would want to be treated".
+> **Mission based on values (Welch and Welch):** "We treat the customers the way we would want to be treated".
 
 > **Example of a mission statement:** "To be a preferred choice for the preventive and therapeutic dental needs of children from infancy through adolescence."
 
@@ -202,7 +202,9 @@ The vision statement tells people what the practice **stands for**, defines its 
                 "title": "3. Financial Parameters",
                 "content": """*(TPD4 p66)*
 
-> **NP = TO - OE** (NP: net profit in a month; TO: turnover in a month; OE: outgoing expenditure in a month)
+$$NP = TO - OE$$
+
+**NP:** net profit in a month; **TO:** turnover in a month; **OE:** outgoing expenditure in a month.
 
 * **OE** includes salaries, professional fees, materials, electricity, telephone, laboratory, maintenance.
 * **Net profit after tax:** NP after the applicable tax rates.
@@ -299,9 +301,9 @@ Try to **exceed** expectations: "A satisfied team always performs well." """
             },
             {
                 "title": "2. Leadership: Definition, Leader and Manager",
-                "content": """> **Northouse, 2007:** "Leadership is a process whereby an individual influences a group of individuals to achieve a common goal". *(TPD4 p67)*
+                "content": """> **Leadership (Northouse, 2007):** "Leadership is a process whereby an individual influences a group of individuals to achieve a common goal". *(TPD4 p67)*
 
-> **McPheat:** "Most effective leaders are those who can successfully influence the way other people influence themselves." *(TPD4 p67)*
+> **Leadership (McPheat):** "Most effective leaders are those who can successfully influence the way other people influence themselves." *(TPD4 p67)*
 
 | Aspect | Managers | Leaders |
 | :--- | :--- | :--- |
@@ -314,7 +316,7 @@ Try to **exceed** expectations: "A satisfied team always performs well." """
 | **Role** | Supervisory | Influential |
 | **Authority** | Positional | Behavioral (due to his/her mindset) |
 
-*(McPheat; TPD4 p67; read from page image)*
+*(McPheat; TPD4 p67)*
 
 **Eight skills of a leader (McPheat):** commitment to a vision, understanding of the role, integrity, leading by example, motivating others, communication, taking risks, problem-solving.
 
@@ -322,7 +324,7 @@ Leaders are **not necessarily born**; the skills can be acquired. **Three essent
             },
             {
                 "title": "3. Styles of Leadership",
-                "content": """*(TPD4 p67; read from page image)*
+                "content": """*(TPD4 p67)*
 
 | Style | Advantages | Disadvantages | Good for |
 | :--- | :--- | :--- | :--- |
@@ -358,7 +360,7 @@ Leaders are **not necessarily born**; the skills can be acquired. **Three essent
             },
             {
                 "title": "5. Roles",
-                "content": """> "Role is an important component of social structure that plays an important part in understanding human behavior in organizations." *(TPD4 p68; TPD Reference p30 credits the role section to Gündüz, 2008)*
+                "content": """> **Role:** "Role is an important component of social structure that plays an important part in understanding human behavior in organizations." *(TPD4 p68; TPD Reference p30 credits the role section to Gündüz, 2008)*
 
 * **Behavioral** (anthropologic-sociologic) perspective: "typically exhibited" behavior.
 * **Expectancy** (psychological) perspective: "expected behavior".
@@ -576,7 +578,7 @@ A **boss** takes Theory X, a **leader** Theory Y. In a dental practice, manageme
             },
             {
                 "title": "3. Types of Patients",
-                "content": """*(TPD4 p70-71; figures read from page image)*
+                "content": """*(TPD4 p70-71)*
 
 | Basis | Types | Detail |
 | :--- | :--- | :--- |
@@ -717,7 +719,7 @@ There is no "one size fits all" (**Asimakopoulou, 2007; Newton and Asimakopoulou
             },
             {
                 "title": "2. Porter's Five Forces",
-                "content": """*(TPD4 p73-74; Fig. 5.4 read from page image)* The forces together determine **long-term profitability** in a sector: prices, investment, market share, profit margins and industry volume.
+                "content": """*(TPD4 p73-74; Fig. 5.4)* The forces together determine **long-term profitability** in a sector: prices, investment, market share, profit margins and industry volume.
 
 > **Industry structure (Porter):** "the underlying economic and technical characteristics of an industry."
 
@@ -815,7 +817,7 @@ In a pedodontic practice the value already exists, because children need dental 
             },
             {
                 "title": "2. Definition",
-                "content": """> "Time management is the ability to plan the time more effectively in order to become more productive." *(TPD4 p75)*
+                "content": """> **Time management:** "Time management is the ability to plan the time more effectively in order to become more productive." *(TPD4 p75)*
 
 "Managed time is always productive, and unmanaged time is often frustrating." *(TPD4 p76)* Children are unpredictable, so keep a calm mind and concentrate on what can be controlled."""
             },
@@ -831,7 +833,7 @@ In a pedodontic practice the value already exists, because children need dental 
             },
             {
                 "title": "4. Appointments",
-                "content": """*(TOP p37; read from page image)*
+                "content": """*(TOP p37)*
 
 * The receptionist guides parents to the best hour and can **justify** the schedule.
 * **Morning** appointments for a young patient: fresh and active.

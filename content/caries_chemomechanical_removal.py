@@ -213,7 +213,7 @@ Available as **single mix or multi mix** syringes."""
             },
             {
                 "title": "4. Mode of Action",
-                "content": """### Flow Chart 43.1 *(TPD4 Reference, p566; read from page image)*
+                "content": """### Flow Chart 43.1 *(TPD4 Reference, p566)*
 1. On mixing, amino acids **bind chlorine and form chloramines at high pH**.
 2. Several reactions act together to disrupt the fiber structure of collagen.
 3. The three amino acids are **differently charged**: electrostatic attraction to different areas of the proteins in carious dentin.
@@ -242,7 +242,7 @@ Combined electronic instrument for power-operated, minimally invasive removal wi
             },
             {
                 "title": "6. Clinical Procedure",
-                "content": """*(TPD4 Reference, p568; read from page image)*
+                "content": """*(TPD4 Reference, p568)*
 1. **Mix** the two components thoroughly; put the required amount in a container.
 2. Pick up gel with a Carisolv instrument and apply to carious dentin.
 3. **Soak** the caries generously.
@@ -263,7 +263,7 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
             },
             {
                 "title": "7. Caridex versus Carisolv",
-                "content": """| Characteristic *(TPD4 Reference, p569; read from page image)* | Caridex | Carisolv |
+                "content": """| Characteristic *(TPD4 Reference, p569)* | Caridex | Carisolv |
 | :--- | :--- | :--- |
 | **Solution 1** | 1% NaOCl | 0.5% NaOCl |
 | **Solution 2** | 0.1 M aminobutyric acid, glycine, NaCl, 0.1 M NaOH | 0.1 M glutamic acid, leucine, lysine, NaCl, NaOH |
@@ -275,7 +275,7 @@ Do not rush; give the gel **30 seconds**; keep the child informed; if there is p
 | **Equipment** | Applicator unit | Basic hand instruments |
 | **Active time after mixing** | 1 hour | 20 minutes |
 
-### Research Studies on Carisolv *(TPD4 p569; read from page image)*
+### Research Studies on Carisolv *(TPD4 p569)*
 | Study | Compared | Finding |
 | :--- | :--- | :--- |
 | **Kumar J et al. 2012** | Carisolv and Papacarie | Time **11.67 +/- 3.25** and **10.48 +/- 2.96 minutes**. Papacarie removed a higher mean volume of carious tissue; difference not significant |
@@ -397,7 +397,7 @@ Papacarie is compared with Carisolv in the studies of Kumar, El-Tekeya, Pires Co
             },
             {
                 "title": "3. Clinical Procedure",
-                "content": """*(TPD4 Reference, p569; read from page image)*
+                "content": """*(TPD4 Reference, p569)*
 1. **Radiograph** of the target tooth.
 2. **Prophylaxis** with rubber cup and pumice slurry.
 3. Rinse with air/water spray or a wet cotton pellet.

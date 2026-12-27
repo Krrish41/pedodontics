@@ -43,7 +43,8 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Requirements",
-                "content": """* **Dental amalgam (TPD4 Reference, p592):** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy."
+                "content": """> **Dental amalgam:** "Dental amalgam is produced by mixing liquid mercury with solid particles of an alloy of silver, tin, copper, and sometimes zinc, palladium, indium, and selenium. This combination of solid metals is known as the amalgam alloy." *(TPD4 Reference, p592)*
+
 * Used for more than **150 years** *(TPD4 p592)*. TOP p310 calls it the most reliable and inexpensive material for deciduous teeth.
 * Deciduous teeth have a limited life span, so **plastic materials placed directly** are normal. Gold inlays and foils are difficult in young patients *(TOP Reference, p299)*.
 
@@ -66,7 +67,7 @@ CHAPTERS = [
 | **Particle shape** | **Lathe-cut:** irregular filings cut from an ingot on a lathe. **Spherical:** liquid alloy atomized into a stream of inert gas. **Admixed:** contains both lathe-cut and spherical particles |
 | **Gamma 2 content (TOP)** | Gamma 2 containing; gamma 2 free |
 
-### Composition by Weight (TOP p311, Table 7.4; read from page image)
+### Composition by Weight (TOP p311, Table 7.4)
 
 | Metal | Low copper alloy | High copper alloy |
 | :--- | :--- | :--- |
@@ -286,7 +287,7 @@ CHAPTERS = [
 | **Marginal leakage** | Significantly less than conventional amalgam |
 | **Cuspal flexure** | Reduced; tooth is stronger |
 
-### Clinical Technique (read from page image)
+### Clinical Technique
 
 1. Anesthesia and rubber dam.
 2. Remove smear layer with **10 to 40 percent polyacrylic acid for 10 seconds**; rinse.
@@ -294,7 +295,7 @@ CHAPTERS = [
 4. Matrix band; etch cement and enamel with **40 percent phosphoric acid gel for 20 seconds**; rinse **20 seconds**; dry.
 5. Condense and carve amalgam as usual.
 6. Remove band and dam; check occlusion.
-7. Polish with **pumice and tin oxide**. The time is missing in print: "approximately minutes after condensation" (**unsure**)."""
+7. Polish with **pumice and tin oxide**. The time is missing in print: "approximately minutes after condensation"."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -372,8 +373,10 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and History",
-                "content": """* **Composite (TPD4 Reference, p595):** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e., metals, ceramics, and polymers."
-* **Dental composites (TPD4 p595):** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane-coupling agents which bond the reinforcing fillers to the polymer matrix."
+                "content": """> **Composite:** "In material science, a composite is a mixture produced from at least two of the different classes of materials, i.e., metals, ceramics, and polymers." *(TPD4 Reference, p595)*
+
+> **Dental composites:** "Dental composites are complex, tooth-colored filling materials composed of synthetic polymers, particulate ceramic reinforcing fillers, molecules which promote or modify the polymerization reaction that produces the cross-linked polymer matrix from the dimethacrylate resin monomers, and silane-coupling agents which bond the reinforcing fillers to the polymer matrix." *(TPD4 p595)*
+
 * **Word:** componere, to combine. Developed in **1962** by combining dimethacrylates (epoxy resin and methacrylic acid) with silanized quartz powder, Bowen 1963 *(TPD4 p595)*.
 
 | Person | Date | Contribution (TOP Reference, p305, Table 7.3) |
@@ -407,7 +410,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Classification by Matrix",
-                "content": """*(TPD4 Reference, p595; read from page image)*
+                "content": """*(TPD4 Reference, p595)*
 
 | Matrix | Chemical system | Group | Example |
 | :--- | :--- | :--- | :--- |
@@ -418,7 +421,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Classification by Filler: Lutz and Phillips 1983",
-                "content": """*(TPD4 Reference, p595; read from page image; the author is misprinted "Phiups")*
+                "content": """*(TPD4 Reference, p595; the author is misprinted "Phiups")*
 
 | Feature | Macrofiller (above 10 micrometres) | Hybrid (macrofiller with 0.01-0.1 micrometre, as printed) | Homogeneous microfiller | Inhomogeneous microfiller |
 | :--- | :--- | :--- | :--- | :--- |
@@ -835,7 +838,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
             },
             {
                 "title": "6. Lining Materials",
-                "content": """Reasons for a lining: sedate an inflamed pulp and prevent irritation from sudden temperature change *(TOP Reference, p312-313; read from page images)*.
+                "content": """Reasons for a lining: sedate an inflamed pulp and prevent irritation from sudden temperature change *(TOP Reference, p312-313)*.
 
 | Material | Why it was used | Verdict |
 | :--- | :--- | :--- |
@@ -977,7 +980,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
 | **VIII** | GIC for ART |
 | **IX** | Geriatric and pediatric |
 
-### By Author (TPD4 p601-602; read from page image)
+### By Author (TPD4 p601-602)
 
 | Author | Scheme |
 | :--- | :--- |
@@ -1001,7 +1004,7 @@ Nanocomposite, antimicrobial and stimuli responsive composites, nanoionomer and 
             },
             {
                 "title": "5. Setting Reaction",
-                "content": """An **acid base** reaction *(TPD4 Reference, p604 flowchart, read from page image; TOP Reference, p301-303)*
+                "content": """An **acid base** reaction *(TPD4 Reference, p604 flowchart; TOP Reference, p301-303)*
 
 1. Powder and liquid are mixed; **hydrogen ions** attack the glass surface.
 2. **Calcium, aluminium, sodium and fluoride** ions are released.
@@ -1317,9 +1320,11 @@ Acid base reaction, a little slower; **light** activated poly HEMA; then **oxida
             },
             {
                 "title": "2. Definitions",
-                "content": """* **Zirconomer (TPD4 Reference, p607):** "Zirconomer defines a new class of restorative glass ionomer that promises the strength and durability of amalgam with the protective benefits of glass ionomer while completely eliminating the hazard of mercury."
-* **Stimuli-responsive materials (TPD4 p597):** "Stimuli-responsive materials possess properties that may be considerably changed in a controlled fashion by external stimuli such as changes of temperature, mechanical stress, pH, moisture or electric or magnetic fields."
-* **Nanocomposite (TPD4 p597):** "Nanotechnology may provide composite resins with a dramatically smaller filler particle size that can be dissolved in higher concentrations and polymerized into the resin system." """
+                "content": """> **Zirconomer:** "Zirconomer defines a new class of restorative glass ionomer that promises the strength and durability of amalgam with the protective benefits of glass ionomer while completely eliminating the hazard of mercury." *(TPD4 Reference, p607)*
+
+> **Stimuli-responsive materials:** "Stimuli-responsive materials possess properties that may be considerably changed in a controlled fashion by external stimuli such as changes of temperature, mechanical stress, pH, moisture or electric or magnetic fields." *(TPD4 p597)*
+
+> **Nanocomposite:** "Nanotechnology may provide composite resins with a dramatically smaller filler particle size that can be dissolved in higher concentrations and polymerized into the resin system." *(TPD4 p597)*"""
             },
             {
                 "title": "3. Classification",

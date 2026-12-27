@@ -40,7 +40,7 @@ CHAPTERS = [
                 "title": "2. Definition and History",
                 "content": """> **Nanotechnology** (US government): "Nanotechnology is research and technology development at the atomic, molecular or macromolecular level in the length scale of approximately 1-100 nm range, to provide a fundamental understanding of phenomena and materials at the nanoscale and to create and use structures, devices and systems that have novel properties and functions because of their small and/or intermediate size". *(TPD4 p1025)*
 
-> **Nanodentistry:** the introduction of nanotechnology into dentistry, which followed from the nano-dimensioned hydroxyapatite crystallites and collagen fibrils of dentoalveolar structures *(TPD4 p1026, reworded)*.
+> **Nanodentistry:** "The existence of nano-dimensioned hydroxyapatite crystallites and collagen fibrils in the dentoalveolar structures led the introduction of nanotechnology into dentistry which today we term it as nanodentistry." *(TPD4 p1026)*
 
 | Name | Year | Contribution *(TPD4 p1025)* |
 | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ CHAPTERS = [
                 "title": "3. Size-Dependent Altered Properties",
                 "content": """As size falls, the quantum mechanical properties change and the material behaves very differently from its bulk form *(TPD4 p1025)*.
 
-| Property | Change *(Fig. 80.1, p1026, read from the page image)* |
+| Property | Change *(Fig. 80.1, p1026)* |
 | :--- | :--- |
 | **Biological** | Increased cellular uptake; enhanced permeability and retention (EPR) effect; targeted delivery; theragnostic potential |
 | **Rheological** | Improved flow; altered fluid resistance; enhanced solubility |

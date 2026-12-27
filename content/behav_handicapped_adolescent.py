@@ -44,10 +44,10 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Reasons for lack of dental care in differently-abled children (*TPD4 questionnaire, p292*); (b) AAPD recommendations for SHCN; (c) Preventive strategies for the handicapped child.
 * **Brief Answers (2 Marks each):** (1) Dental home; (2) SHCN; (3) Informed consent in the handicapped; (4) Barriers to care.
 
-### Definition (quote word for word)
-> **Dentally handicapped person, American academy of pediatric dentistry (1996) (TPD4):** "A person should be considered dentally handicapped if he has pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p288)*
+### Definition
+> **Dentally handicapped person (American Academy of Pediatric Dentistry, 1996):** "A person should be considered dentally handicapped if he has pain, infection, or lack of functional dentition which affects the following: Restricts consumption of diet adequate to support normal growth and developmental needs. Delays or alters growth and development. Inhibits performance of any major life activity including work, learning communication, and recreation." *(TPD4 Reference, p288)*
 
-[NOTE] The 4th edition prints **"differently-abled"** where the 3rd printed "handicapped" (chapter title, Plummer's reasons, questionnaire). The definition itself still says "dentally handicapped" *(TPD4 p288; TPD Reference, p255)*.
+The 4th edition prints **"differently-abled"** where the 3rd printed "handicapped" (chapter title, Plummer's reasons, questionnaire). The definition itself still says "dentally handicapped" *(TPD4 p288; TPD Reference, p255)*.
 
 ### Principle: Normalizing Life *(TPD4 p288)*
 Individuals with a disability, developmental or acquired, are entitled to appropriate rehabilitation, to **realize their maximal level of functioning** and to be assisted in "normalizing" their lives."""
@@ -156,12 +156,12 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 * **Short Notes (5 Marks each):** (a) First visit of a child with mental retardation; (b) Positioning and stabilization in cerebral palsy; (c) Control of the gag and startle reflex.
 * **Brief Answers (2 Marks each):** (1) Two-person lift; (2) Definition of mental retardation; (3) Definition of cerebral palsy.
 
-### Definitions (quote word for word)
-> **Mental retardation, American Association of Mental Deficiency (AAMD) (TPD4):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p288)*
+### Definitions
+> **Mental retardation (American Association of Mental Deficiency, AAMD):** "Sub-average general intellectual functioning which originates during the developmental period and is associated with impairment in adaptive behavior." *(TPD4 Reference, p288)*
 
-> **Cerebral palsy, Nelson (TPD4):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p289)*
+> **Cerebral palsy (Nelson):** "a group of nonprogressive disorders resulting from malfunctioning of the motor centers and pathways of the brain." *(TPD4 Reference, p289)*
 
-[NOTE] The term "mental retardation" is used as printed. The current term is intellectual disability (extra). Full medical detail of these conditions belongs to the special-child chapters of this portal; this topic covers behavior management."""
+The term "mental retardation" is used as printed. The current term is intellectual disability (extra). Full medical detail of these conditions belongs to the special-child chapters of this portal; this topic covers behavior management."""
             },
             {
                 "title": "2. Mental Retardation: Management",
@@ -177,7 +177,7 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 
 **Best approaches in short** *(TPD4 p292)*: tell-show-do, short appointment, favorite toy in the operatory.
 
-[NOTE] The list closes with: "There is no mention of general anesthesia" *(TPD4 p289; new line in the 4th edition)*. For any patient with special needs, the AAPD part of the same chapter allows sedation or general anesthesia only when protective stabilization is not feasible or effective *(TPD4 p291)*."""
+The list closes with: "There is no mention of general anesthesia" *(TPD4 p289; new line in the 4th edition)*. For any patient with special needs, the AAPD part of the same chapter allows sedation or general anesthesia only when protective stabilization is not feasible or effective *(TPD4 p291)*."""
             },
             {
                 "title": "3. Cerebral Palsy: Management",
@@ -267,11 +267,11 @@ Memory aid (extra): **Profession, Information, Planners, Parents, Home care**.""
 * **Brief Answers (2 Marks each):** (1) Definition of blindness; (2) Rewards in autism; (3) Hearing aid and handpiece; (4) Feel-show-do.
 
 ### Definitions
-> **Childhood autism, Kanmer (1944) (TPD4):** "a clinical syndrome in children with inability to relate appropriately to people and situations." *(TPD4 Reference, p289)*
+> **Childhood autism (Kanmer, 1944):** "a clinical syndrome in children with inability to relate appropriately to people and situations." *(TPD4 Reference, p289)*
 
-> **Blindness (TPD4):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses, or if the acuity is >20/200 but accompanied by a visual field of no >20°." *(TPD4 Reference, p289; ">" is read as "greater than")*
+> **Blindness (TPD4):** "A person is considered to be affected by blindness if the visual acuity does not exceed 20/200 in the better eye, with correcting lenses, or if the acuity is >20/200 but accompanied by a visual field of no >20°." *(TPD4 Reference, p289)*
 
-[NOTE] TPD4 prints "Kanmer (1944)" *(p289)*, as the 3rd edition did. The name usually given is Leo Kanner, 1943 (extra)."""
+TPD4 prints "Kanmer (1944)" *(p289)*, as the 3rd edition did. The name usually given is Leo Kanner, 1943 (extra)."""
             },
             {
                 "title": "2. Childhood Autism",
@@ -396,7 +396,7 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
 * **Short Notes (5 Marks each):** (a) Common dental problems of adolescents (*TOP self-assessment, p183*); (b) Examination findings in the adolescent; (c) Dental changes in adolescence.
 * **Brief Answers (2 Marks each):** (1) Define ephebodontics (*TOP p183*); (2) When is the third molar complete? (*TOP p183*); (3) Puberty.
 
-### Definitions (quote word for word)
+### Definitions
 > **Ephebodontics / adolescent dentistry (TOP):** "is the science of dentistry which deals with the children who are in the process of growing up from childhood to manhood or womenhood." *(TOP Reference, p175)*
 
 > **Adolescence, medically (TOP):** "can be considered as the period beginning with the appearance of the secondary sex characters and terminating with the cessation of somatic growth." *(TOP Reference, p175)*
@@ -445,7 +445,7 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
 | Facial skeleton | Adult twice as large as the newborn; the brain differs by only 50% |
 | Skull bones | **27** (15 single, 8 pairs - as printed) become **22** (6 single, 8 pairs), excluding hyoid and ear bones |
 
-[NOTE] 15 single and 8 pairs add up to 31, not 27. The figures are kept as printed on TOP p176.
+15 single and 8 pairs add up to 31, not 27. The figures are kept as printed on TOP p176.
 
 ### Dental *(TOP p176-177)*
 | Event | Age |
@@ -470,7 +470,7 @@ Summary in Points to Remember: Braille signs and **feel-show-do** are most effec
             },
             {
                 "title": "5. Examination of the Adolescent (Table 4.13)",
-                "content": """*(TOP p181; read from page image)*
+                "content": """*(TOP p181)*
 
 | Structure | Finding | Comment |
 | :--- | :--- | :--- |
@@ -567,7 +567,7 @@ As a psychosocial phase extending over years, adolescence is **unique to man** *
             },
             {
                 "title": "2. Five Typical Personality Types",
-                "content": """*(TOP p178-179; read from page image and text)*
+                "content": """*(TOP p178-179)*
 
 | Type | Sense of identity | Features |
 | :--- | :--- | :--- |
@@ -616,7 +616,7 @@ Base of acceptance and security to solidify his changing body image and independ
 | **4. Anorexia nervosa** | Mostly females; dependency on a male authority figure | Full attention at visits; without counseling they demand time outside appointments |
 | **5. Illicit drug use** | Mental dissociation, drifting, verbal aberrations, extreme changes in personality | Recognize the variation |
 
-[NOTE] Suspected abuse of a minor also has legal reporting duties that TOP does not discuss (extra)."""
+Suspected abuse of a minor also has legal reporting duties that TOP does not discuss (extra)."""
             },
             {
                 "title": "5. Common Behaviour Problems and Suggested Solutions",

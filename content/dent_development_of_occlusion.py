@@ -40,10 +40,13 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """* **Occlusion:** from the Latin *occlusio* *(TPD4 prints "occluso")*, "the relationship between all the components of the masticatory system in normal function, dysfunction and parafunction." *(TOP Reference, p113; TPD4 Reference, p197, prints "masticator system")*
-* **Ideal occlusion (TOP):** "the perfect interdigitation at the upper and lower teeth, which is a result of developmental process consisting of the main three events, jaw growth, tooth formation and eruption." *(TOP p113)*
-* **Gum pads (TPD4):** "The alveolar process at the time of birth is called the gum pads" *(TPD4 p197)*.
-* **Predentate period (TOP):** "the period from birth to the eruption of the first deciduous teeth in the oral cavity" *(TOP p113)*.
+                "content": """> **Occlusion:** from the Latin *occlusio* *(TPD4 prints "occluso")*, "the relationship between all the components of the masticatory system in normal function, dysfunction and parafunction." *(TOP Reference, p113; TPD4 Reference, p197, prints "masticator system")*
+
+> **Ideal occlusion:** "the perfect interdigitation at the upper and lower teeth, which is a result of developmental process consisting of the main three events, jaw growth, tooth formation and eruption." *(TOP p113)*
+
+> **Gum pads:** "The alveolar process at the time of birth is called the gum pads" *(TPD4 p197)*
+
+> **Predentate period:** "the period from birth to the eruption of the first deciduous teeth in the oral cavity" *(TOP p113)*
 
 Development of occlusion is conditioned by **genes and environment**, with much individual variation *(TPD4 p197)*. Failure in one part may cause an anomaly or be compensated by another. Occlusion goes on changing through life, so it is **dynamic rather than static** *(TOP p113)*."""
             },
@@ -339,7 +342,7 @@ The primary dentition develops largely **independently of skeletal maturation**.
             },
             {
                 "title": "2. Definition and Types",
-                "content": """**Terminal plane:** "The mesiodistal relation between the distal surfaces of maxillary and mandibular second deciduous molars is called terminal plane." *(TPD4 Reference, p199)*
+                "content": """> **Terminal plane:** "The mesiodistal relation between the distal surfaces of maxillary and mandibular second deciduous molars is called terminal plane." *(TPD4 Reference, p199)*
 
 The distal surface of the second primary molar **guides the first permanent molar** into the arch *(TOP Reference, p117)*. The lower second molar is somewhat wider mesiodistally, which typically gives a flush plane at the end of the primary dentition *(TOP p117)*.
 
@@ -485,7 +488,8 @@ A definite distal step generally does **not improve** with age but **deteriorate
             },
             {
                 "title": "2. Definitions and Phases",
-                "content": """* **Mixed dentition:** "The period during which both the primary and permanent teeth are present in the mouth together is known as mixed dentition." *(TPD4 Reference, p201)*
+                "content": """> **Mixed dentition:** "The period during which both the primary and permanent teeth are present in the mouth together is known as mixed dentition." *(TPD4 Reference, p201)*
+
 * **Successional teeth** replace deciduous teeth; **accessional teeth** erupt behind the primary teeth *(TPD4 p201; TOP Reference, p118)*.
 
 | Phase | Events | Source |
@@ -637,10 +641,13 @@ The **arch perimeter** is used to align the incisors and to allow the adaptive c
             },
             {
                 "title": "2. Definitions",
-                "content": """* **Anomaly (TOP):** "marked deviation from normal" *(TOP Reference, p124)*.
-* **Self-correcting anomalies (TPD4):** "Anomalies, which arise in the child, develop dentition during the period of transition from predentate period to permanent dentition period and get corrected on their own without any dental treatment" *(TPD4 Reference, p208; "develop dentition" is a misprint for "developing dentition")*.
-* **Self-correcting anomalies (TOP):** "the anomalies which arise in the child's developing dentition during the period of transition from that of gum pads stage to the onset of permanent period and get corrected on their own without any dental treatment" *(TOP p124)*.
-* **Ugly duckling stage (TOP):** "The transitional mal-alignment during the exchange period of the upper anterior teeth" *(TOP p123)*."""
+                "content": """> **Anomaly:** "marked deviation from normal" *(TOP Reference, p124)*
+
+> **Self-correcting anomalies:** "Anomalies, which arise in the child, develop dentition during the period of transition from predentate period to permanent dentition period and get corrected on their own without any dental treatment" *(TPD4 Reference, p208; "develop dentition" is a misprint for "developing dentition")*
+
+> **Self-correcting anomalies:** "the anomalies which arise in the child's developing dentition during the period of transition from that of gum pads stage to the onset of permanent period and get corrected on their own without any dental treatment" *(TOP p124)*
+
+> **Ugly duckling stage:** "The transitional mal-alignment during the exchange period of the upper anterior teeth" *(TOP p123)*"""
             },
             {
                 "title": "3. Ugly Duckling Stage: Mechanism",

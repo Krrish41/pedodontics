@@ -80,7 +80,7 @@ CHAPTERS = [
 ### Cycle *(TOP Reference, p247)*
 Enters the air by **volcanic action** and by wind lifting soil and water; returns as **dust, rain, snow and fog**; reaches water by **leaching** from soil and minerals.
 
-### Concentrations in TOP Fig. 6.8a *(p248; read from page image)*
+### Concentrations in TOP Fig. 6.8a *(p248)*
 | Lithosphere | Biosphere | Hydrosphere | Atmosphere |
 | :--- | :--- | :--- | :--- |
 | Rocks, minerals: > 50 | Plants: 2-20 mg/g | Ground water | Ambient air: 0.16 mg/m3 (as printed) |
@@ -90,11 +90,11 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 
 **Answer: about 1 mg/L** (0.8-1.4). The books: sea water is 0.8-1.4 mg/L in TPD4 and 15-18 mg in TOP (no volume printed).
 
-[NOTE] Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it."""
+Extra: the ambient air figure is probably a slip in the unit. Fluoride in ordinary air is usually below 1 **microgram**/m3, in line with the "through technology" figure beside it."""
             },
             {
                 "title": "4. Fluorosis Belts: India and the World",
-                "content": """### India (Susheela; range in drinking water, ppm) *(TPD4 p353; read from page image)*
+                "content": """### India (Susheela; range in drinking water, ppm) *(TPD4 p353)*
 | Districts affected | States |
 | :--- | :--- |
 | **70-100 percent** | **Rajasthan** 0.10-10.0; **Gujarat** 1.5-13.0; **Andhra Pradesh** 0.4-29.0 |
@@ -102,7 +102,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 | **1-40 percent** | Jammu and Kashmir 0.5-4.21; West Bengal 1.1-14.47; Odisha 0.60-9.20; Kerala 0.2-5.40 |
 | **Not known** | Himachal Pradesh, Sikkim, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya, Goa |
 
-### Fluoride belts in TOP Fig. 6.11 *(p269; read from page image)*
+### Fluoride belts in TOP Fig. 6.11 *(p269)*
 | State | Districts affected | Maximum fluoride |
 | :--- | :--- | :--- |
 | Rajasthan | 27 | 40 |
@@ -118,7 +118,7 @@ Enters the air by **volcanic action** and by wind lifting soil and water; return
 
 Endemic belts have ground water with **more than 4.00 ppm** *(TOP p268)*.
 
-### Countries with endemic fluorosis (UNICEF) *(TPD4 p353; read from page image)*
+### Countries with endemic fluorosis (UNICEF) *(TPD4 p353)*
 Mexico, Argentina, Algeria, Libya, Morocco, Egypt, Senegal, Palestine, Jordan, Syria, Turkey, Iraq, Iran, United Arab Emirates, Ethiopia, Uganda, Kenya, Tanzania, Pakistan, India, Sri Lanka, Bangladesh, Thailand, China, Japan, Australia, New Zealand."""
             },
             {
@@ -143,7 +143,7 @@ Mexico, Argentina, Algeria, Libya, Morocco, Egypt, Senegal, Palestine, Jordan, S
             },
             {
                 "title": "6. Fluoride Content of Foods: TOP Reference",
-                "content": """**Principal source is water.** Also plants, marine animals and dust. Dried mackerel and dried salmon **84.5 ppm**; potatoes **6.4 ppm**; tea average **97 ppm** *(TOP p252)*. Tandon and Thomas 1989 *(p253-255; tables read from page images)*:
+                "content": """**Principal source is water.** Also plants, marine animals and dust. Dried mackerel and dried salmon **84.5 ppm**; potatoes **6.4 ppm**; tea average **97 ppm** *(TOP p252)*. Tandon and Thomas 1989 *(p253-255)*:
 
 ### Cold beverages (Table 6.12)
 | Drink | ppm | In 200 ml (micrograms, *extra: unit not printed*) |
@@ -490,7 +490,7 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
 | Mechanism | How it works |
 | :--- | :--- |
 | **1. Improved crystallinity** | Increases crystal size with less strain in the lattice, by converting **amorphous calcium phosphate into crystalline hydroxyphosphate** |
-| **2. Void theory** | Fluoride fills missing hydroxyl sites (see section 4) |
+| **2. Void theory** | Fluoride fills missing hydroxyl sites (see "Void Theory") |
 | **3. Acid solubility** | Fluorapatite (solubility constant printed **10.60**) is less soluble than hydroxyapatite (**10.55**), so more stable |
 | **4. Enzyme inhibition** | Inhibits **enolase**, a metalloenzyme, by complexing its divalent cation; inhibits glucose transport; also nonmetalloenzymes such as **phosphatases**: less acid |
 | **5. Suppressing the flora** | **Stannous fluoride** oxidizes the **thiol** group in bacteria and inhibits metabolism |
@@ -631,12 +631,13 @@ Crystals are arranged in rods with **structural imperfections** and inclusions o
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Water fluoridation** | "It is defined as the upward adjustment of the concentration of fluoride ion in public water supply in such way that the concentration of fluoride ion in the water may be consistently maintained at one part per million (ppm) by weight." | TPD4 p357 |
-| **Community water fluoridation** | "Community water fluoridation in the process of adjusting the amount of fluoride in a community water supply to an optimum level for the prevention of dental caries." ("in" is printed for "is") | TOP p257 |
-| **Community water fluoridation** | "the process of adjusting the fluoride in community water supplies to optimal concentration for preventing caries" | AAPD Guideline, Policy p1 |
-| **School water fluoridation** | "School water fluoridation is the adjustment of the fluoride concentration of a school's water supply for caries prevention." | TOP p258 |"""
+                "content": """> **Water fluoridation:** "It is defined as the upward adjustment of the concentration of fluoride ion in public water supply in such way that the concentration of fluoride ion in the water may be consistently maintained at one part per million (ppm) by weight." *(TPD4 p357)*
+>
+> **Community water fluoridation:** "Community water fluoridation in the process of adjusting the amount of fluoride in a community water supply to an optimum level for the prevention of dental caries." ("in" is printed for "is") *(TOP p257)*
+>
+> **Community water fluoridation:** "the process of adjusting the fluoride in community water supplies to optimal concentration for preventing caries" *(AAPD Guideline, Policy p1)*
+>
+> **School water fluoridation:** "School water fluoridation is the adjustment of the fluoride concentration of a school's water supply for caries prevention." *(TOP p258)*"""
             },
             {
                 "title": "3. Compounds and Equipment",
@@ -1422,7 +1423,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
             },
             {
                 "title": "4. Fluoride Mouth Rinses",
-                "content": """*(TOP Reference, p267-268; Table 6.21 read from page image)*
+                "content": """*(TOP Reference, p267-268; Table 6.21)*
 * Simple and frequent exposure at school or home; NaF, APF and SnF2 rinses cut caries by **20 to 50 percent**.
 * **Non-prescribed:** 0.05 percent NaF, about 225 ppm; swish vigorously **1 minute, once a day**, spit.
 * **Prescribed:** 0.2 percent NaF, about 900 ppm; supervised, **once a week**, 1 minute.
@@ -1461,7 +1462,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
             },
             {
                 "title": "7. Reports on Slow Release",
-                "content": """*(TOP Reference appendix 14b, 14c, p743-744; read from page images)*
+                "content": """*(TOP Reference appendix 14b, 14c, p743-744)*
 
 | Study | Material | Effect |
 | :--- | :--- | :--- |
@@ -1551,13 +1552,15 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
             },
             {
                 "title": "2. Definitions",
-                "content": """| Term | Definition (verbatim) | Source |
-| :--- | :--- | :--- |
-| **Acute toxicity** | "Ingestion of large doses of fluoride at one time." | TPD4 p366 |
-| **Probably toxic dose (PTD)** | "Defined as the threshold dose that could cause serious or life-threatening systemic signs and symptoms" | TPD4 p366 |
-| **Chronic toxicity** | "It is defined as ingestion of variant doses of fluoride over a prolonged period of time." | TPD4 p367 |
-| **Chronic toxicity** | "Chronic toxicity is due to a long term ingestion of a smaller amount of fluoride which usually effect the hard tissue and kidney." | TOP p268 |
-| **Dental fluorosis** | "Dental fluorosis is a developmental disturbance of dental enamel, caused by successive exposures to high concentrations of fluoride during tooth development, leading to enamel with lower mineral content and increased porosity." | TPD4 p367 |"""
+                "content": """> **Acute toxicity:** "Ingestion of large doses of fluoride at one time." *(TPD4 p366)*
+>
+> **Probably toxic dose (PTD):** "Defined as the threshold dose that could cause serious or life-threatening systemic signs and symptoms" *(TPD4 p366)*
+>
+> **Chronic toxicity:** "It is defined as ingestion of variant doses of fluoride over a prolonged period of time." *(TPD4 p367)*
+>
+> **Chronic toxicity:** "Chronic toxicity is due to a long term ingestion of a smaller amount of fluoride which usually effect the hard tissue and kidney." *(TOP p268)*
+>
+> **Dental fluorosis:** "Dental fluorosis is a developmental disturbance of dental enamel, caused by successive exposures to high concentrations of fluoride during tooth development, leading to enamel with lower mineral content and increased porosity." *(TPD4 p367)*"""
             },
             {
                 "title": "3. Acute Toxicity: Doses",
@@ -1571,7 +1574,7 @@ Twice daily, **supervised**, starting with the **first tooth**; keep rinsing to 
 
 **Answer: act on 5 mg/kg**, the probably toxic dose. The TPD4 "safe" range is above the AAPD probably toxic dose. TPD4 itself starts hospital care at **5 mg/kg** *(p367)*.
 
-### CLD and STD by age (Table 6.23b) *(TOP p270; read from page image)*
+### CLD and STD by age (Table 6.23b) *(TOP p270)*
 | Age (years) | Weight (lb) | CLD (mg) | STD (mg) |
 | :--- | :--- | :--- | :--- |
 | 2 | 22 | 320 | 80 |
@@ -1627,7 +1630,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
                 "title": "6. Chronic Toxicity: Doses and Effects",
                 "content": """**Types:** dental and skeletal fluorosis *(TPD4 p367)*.
 
-### Table 6.22 *(TOP p268; read from page image)*
+### Table 6.22 *(TOP p268)*
 | Effect | Dosage | Duration |
 | :--- | :--- | :--- |
 | Dental fluorosis | 2 times optimal | Until 5 years (excluding third molars) |
@@ -1647,7 +1650,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
 | **Nervous** | Nervousness, depression, tingling of fingers and toes, thirst, frequent urination; Li et al.: low IQ in children exposed to high fluoride |
 | **Other** | Arthritis, cataract, thyroid problems, fractures, urinary and gallstones |
 
-### Effect on enamel formation by plasma peak *(TOP appendix 14a, p743; read from page image)*
+### Effect on enamel formation by plasma peak *(TOP appendix 14a, p743)*
 | Stage | Fluoride (micromol/L) | Effect |
 | :--- | :--- | :--- |
 | **Cell proliferation** | 1 and above; 3 and above | Cell inhibition, cell death; delayed differentiation, epithelial-mesenchymal interaction affected (row alignment is loose in print) |
@@ -1686,7 +1689,7 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
                 "content": """Named: Dean, Thylstrup and Fejerskov, Horowitz, Moller, FDI *(TPD4 p367)*.
 
 ### Dean's index
-**1934**; all tooth surfaces, good natural light, child facing a window *(TPD4 p369)*. TOP gives the **1945** version *(p744; read from page image)*.
+**1934**; all tooth surfaces, good natural light, child facing a window *(TPD4 p369)*. TOP gives the **1945** version *(p744)*.
 
 | Score | Grade | TPD4 criteria *(p369)* | TOP description *(p744)* |
 | :--- | :--- | :--- | :--- |
@@ -1815,10 +1818,9 @@ Parental supervision; a small amount of paste; low-fluoride products; teach chil
             },
             {
                 "title": "2. Definition and Background",
-                "content": """| Definition (verbatim) | Source |
-| :--- | :--- |
-| "It is the process of removing excess, naturally occurring fluorides from drinking water in order to reduce the prevalence and severity of dental fluorosis." | TPD4 p369 |
-| "Defluoridation is a scientific means to improve the quality of water with high fluoride concentration by adjusting the optimum level in drinking water." | TOP p270 |
+                "content": """> **Defluoridation:** "It is the process of removing excess, naturally occurring fluorides from drinking water in order to reduce the prevalence and severity of dental fluorosis." *(TPD4 p369)*
+>
+> **Defluoridation:** "Defluoridation is a scientific means to improve the quality of water with high fluoride concentration by adjusting the optimum level in drinking water." *(TOP p270)*
 
 * **WHO 1963** optimum: **0.7 to 1.2 ppm** *(TPD4 p369)*. Target: **less than 1 mg/L** *(TOP p270)*.
 * **NEERI, Nagpur**, began in **1961** *(TPD4 p369)*.
@@ -2015,7 +2017,7 @@ Three chemicals in sequence: **sodium aluminate or lime, bleaching powder, filte
             },
             {
                 "title": "6. Caries Vaccine: Definition and Basis",
-                "content": """**Definition** *(TOP p276; read from page image):* "a suspension of attenuated or killed micro-organisms administered for the prevention, amelioration or treatment of infectious diseases" (Stedman's dictionary, 1990).
+                "content": """> **Vaccine:** "a suspension of attenuated or killed micro-organisms administered for the prevention, amelioration or treatment of infectious diseases" (Stedman's dictionary, 1990). *(TOP p276)*
 
 * **Concept:** mutans streptococci are the key organisms, so prevent their **colonization**.
 * **How it works:** first exposure makes **B and T memory cells**; a later attack meets a faster, stronger **secondary immune response**.

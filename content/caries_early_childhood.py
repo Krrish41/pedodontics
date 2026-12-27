@@ -43,14 +43,14 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Stages of nursing caries (*TOP p215*); (b) Terminologies of nursing caries (*TOP p215*); (c) Severe early childhood caries; (d) Clinical features of nursing caries.
 * **Brief Answers (2 Marks each):** (1) AAPD definition of ECC; (2) Why are mandibular incisors spared? (3) MDSMD; (4) Type II ECC; (5) Nursing bottle mouth; (6) AAPD definition as modified in 2014.
 
-### Definitions (quote word for word)
-> **ECC, Davies (1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." *(TPD4 Reference, p546)*
+### Definitions
+> **ECC (Davies, 1998):** "Complex disease involving maxillary primary incisors within a month after eruption and spreading rapidly to other primary teeth is called childhood caries." *(TPD4 Reference, p546)*
 
-> **ECC, Abid Ismail (1998):** "ECC is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." *(TPD4 Reference, p546)*
+> **ECC (Abid Ismail, 1998):** "ECC is defined as occurrence of any sign of dental caries on the tooth surface during first 3 years of life." *(TPD4 Reference, p546)*
 
-> **ECC, AAPD:** "The disease of ECC is the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3-5, one or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." *(TPD4 Reference, p546)*
+> **ECC (American Academy of Pediatric Dentistry):** "The disease of ECC is the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child 71 months of age or younger. In children younger than 3 years of age, any sign of smooth-surface caries is indicative of severe early childhood caries (S-ECC). From ages 3-5, one or more cavitated, missing (due to caries), or filled smooth surfaces in primary maxillary anterior teeth or a decayed, missing, or filled score of >= 4 (age 3), >= 5 (age 4), or >= 6 (age 5) surfaces constitutes S-ECC." *(TPD4 Reference, p546)*
 
-> **ECC, AAPD as modified in 2014:** "ECC is defined as the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child under the age of six." *(TPD4 Reference, p547)* Its definition of S-ECC is unchanged.
+> **ECC (AAPD, as modified in 2014):** "ECC is defined as the presence of one or more decayed (noncavitated or cavitated lesions), missing (due to caries), or filled tooth surfaces in any primary tooth in a child under the age of six." *(TPD4 Reference, p547)* Its definition of S-ECC is unchanged.
 
 > **Nursing caries (TOP):** "Nursing caries is an unique pattern of dental caries in very young children due to prolonged and improper feeding habits." *(TOP Reference, p208)*
 
@@ -64,7 +64,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 * **1978:** joint statement 'Nursing Bottle Caries' by the pedodontic and pediatric academies *(AAPD Policy, p1)*.
 * **1994, Centers for Disease Control and Prevention conference:** recommended the less specific term **ECC**, since the link between bottle habits and caries was **not absolute** *(TPD4 p546)*.
 
-### Table 5.8: Terminologies and Definitions *(TOP Reference, p209; read from page image)*
+### Table 5.8: Terminologies and Definitions *(TOP Reference, p209)*
 | Term | Author and year | Definition as given |
 | :--- | :--- | :--- |
 | **Nursing caries** | Winter et al, 1966 | An unique pattern of dental decay in young children due to prolonged nursing habit |
@@ -85,7 +85,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
             },
             {
                 "title": "3. Classification of ECC",
-                "content": """Classification by **Wyne** (the 3rd edition printed Wayne H) *(TPD4 Reference, p547; TOP Reference, Table 5.9, p210; read from page images)*.
+                "content": """Classification by **Wyne** (the 3rd edition printed Wayne H) *(TPD4 Reference, p547; TOP Reference, Table 5.9, p210)*.
 
 | Type | Teeth | Age | Cause |
 | :--- | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
             },
             {
                 "title": "4. Developmental Stages",
-                "content": """### TPD4 Table *(TPD4 Reference, p547-548; read from page image)*
+                "content": """### TPD4 Table *(TPD4 Reference, p547-548)*
 | Stage | Age | Features |
 | :--- | :--- | :--- |
 | **I. Initial reversible** | **10-18 months** | Chalky white demineralization cervically, occasionally interproximally. **No pain** |
@@ -103,7 +103,7 @@ The 2025 AAPD policy keeps the same definition, worded as a child 'less than 72 
 | **III. Deep lesion** | **24-36 months** | Can be reached in **10-14 months** depending on eruption, sweetener and frequency. **Molars** affected; frequent pain; **pulpal involvement of maxillary incisors** |
 | **IV. Traumatic** | **36-48 months** | Teeth so weak that **small forces fracture** them; parents may report trauma. Molars have pulpal problems; **maxillary incisors nonvital** |
 
-### TOP Appendix *(TOP Reference, p738; read from page image)*
+### TOP Appendix *(TOP Reference, p738)*
 | Stage | Average age | Maxillary anterior teeth | First primary molars |
 | :--- | :--- | :--- | :--- |
 | **1. Initial** | 10-20 months | Opaque-white demineralization, cervical or interproximal | - |
@@ -138,7 +138,7 @@ Increased caries risk even in the **permanent dentition**; susceptibility to oth
             },
             {
                 "title": "6. Prevalence",
-                "content": """| Country *(TOP Reference, Table 5.10, p210; read from page image)* | Year | Prevalence |
+                "content": """| Country *(TOP Reference, Table 5.10, p210)* | Year | Prevalence |
 | :--- | :--- | :--- |
 | England | 1967-1982 | 3.1 to 12.0% |
 | United States | 1976-1987 | 1.0 to 53.1% |
@@ -237,7 +237,7 @@ US survey 2013-2018: overall prevalence unchanged, but **severe ECC increased si
                 "title": "2. Overview of ECC",
                 "content": """In infants the flora and host defence are still being established, and the teeth are newly erupted, immature and may be hypoplastic, so ECC may have **unique risk factors** *(TPD4 Reference, p547)*.
 
-### Flowchart *(TPD4 p547; read from page image)*
+### Flowchart *(TPD4 p547)*
 Sugars (cariogenicity, frequency, oral clearance) -> **fermentable carbohydrates + cariogenic bacteria** -> **acids** -> **demineralization** -> **tooth surface** -> **ECC**.
 
 | Influence | Acts on |
@@ -442,7 +442,7 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
 | **Stress** | Greater in families with financial and social instability. **Brown:** parents' dental anxiety relates positively to children's caries. Effect on immunity, coping or behavior needs study |
 | **Acid fruit drink** | Acid lowers oral pH; with sugar it enhances fermentation and demineralization |
 
-### Background Factors Associated with ECC *(TPD4 p552; read from page image)*
+### Background Factors Associated with ECC *(TPD4 p552)*
 | Authors | Socioeconomic and maternal | Diet, feeding and hygiene |
 | :--- | :--- | :--- |
 | **Thitasomakul et al. (2009)** | Children aged 12-18 months; low income; mothers without a daily intake of milk; no calcium in pregnancy; mother's poor oral health; mothers with only primary school education; mothers with **10 or more decayed teeth** | Breastfed; not fed cooked rice or commercial cereal by 3 months; soft drinks at 9 months; local traditional desserts at 9 months; vegetables started later than 6 months; sweetened food; sugary food by 5 months; soft drinks; sugary snacks; teeth not brushed at 9 months |
@@ -545,7 +545,7 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
                 "content": """* **Screen from the first year of life**; target high-risk children with varnish, fluoridated dentifrice, supplements, sealants, diet counseling and chlorhexidine *(TPD4 Reference, p553)*.
 * **Three approaches** *(p553)*: (1) community-based education of mothers; (2) examination and preventive care in clinics; (3) dietary and self-care habits at home.
 
-| Target *(TPD4 p553; read from page image)* | Interventions |
+| Target *(TPD4 p553)* | Interventions |
 | :--- | :--- |
 | **All infants and babies** | Education; fluoride dentifrices; prenatal fluoride supplements (as printed) |
 | **All infants before 1 year** | Early detection |
@@ -553,7 +553,7 @@ Differences are probably insignificant for cariogenicity (1976). The link with c
 | **High-ECC risk communities** | Education |
 | **Community** | Water fluoridation |
 
-### Table 41.1: Risk-Based Treatment *(TPD4 p554; read from page image)*
+### Table 41.1: Risk-Based Treatment *(TPD4 p554)*
 | No signs or low risk | Signs or high risk |
 | :--- | :--- |
 | Fluoridated dentifrices; review of dietary and oral hygiene | Fluoride varnish; sealants; chlorhexidine varnish; xylitol pacifiers; fluoridated supplements and dentifrices; dietary counseling |"""
@@ -586,7 +586,7 @@ Changes in feeding practice are **modest** even with community involvement *(p55
             },
             {
                 "title": "5. Fluoride Schedule",
-                "content": """### Table 41.2: Supplement Dosage, mg F per Day *(TPD4 Reference, p554; read from page image)*
+                "content": """### Table 41.2: Supplement Dosage, mg F per Day *(TPD4 Reference, p554)*
 | Age (years) | Water < 0.3 ppm | 0.3-0.7 ppm | > 0.7 ppm |
 | :--- | :--- | :--- | :--- |
 | **0-2** | 0.25 | 0.00 | 0.00 |
@@ -736,7 +736,7 @@ Definition and applicable age; larger, representative studies; longitudinal natu
             },
             {
                 "title": "4. Treatment Protocol (TOP Appendix)",
-                "content": """*(TOP Reference, p739; read from page image)*
+                "content": """*(TOP Reference, p739)*
 
 | Part | Measures |
 | :--- | :--- |
@@ -753,7 +753,7 @@ From diet counseling to prosthodontic rehabilitation: **GIC and composites**, en
             },
             {
                 "title": "5. Old and New Models of Caries Management",
-                "content": """| 20th century conventional model *(TOP Reference, p738; read from page image)* | 21st century recent model |
+                "content": """| 20th century conventional model *(TOP Reference, p738)* | 21st century recent model |
 | :--- | :--- |
 | Develop treatment plan at first visit | Provisional diagnosis and risk assessment |
 | Assume that all lesions are active | Determine caries activity over time |

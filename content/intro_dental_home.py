@@ -50,7 +50,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Definition of the Dental Home",
-                "content": """> **AAPD:** "The dental home is the ongoing relationship between the dentist and the patient, inclusive of all aspects of oral health care delivered in a comprehensive, continuously accessible, coordinated, and family-centred way. Establishment of a dental home begins no later than 12 months of age and includes referral to dental specialists when appropriate." *(TPD4 p53)*
+                "content": """> **Dental home (American Academy of Pediatric Dentistry):** "The dental home is the ongoing relationship between the dentist and the patient, inclusive of all aspects of oral health care delivered in a comprehensive, continuously accessible, coordinated, and family-centred way. Establishment of a dental home begins no later than 12 months of age and includes referral to dental specialists when appropriate." *(TPD4 p53)*
 
 **Break it into parts for the examiner:**
 
@@ -86,7 +86,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Table 3.1: Seven Ideal Characteristics",
-                "content": """*(TPD4 p54, Table 3.1; read from page image)*
+                "content": """*(TPD4 p54, Table 3.1)*
 
 | Characteristic | Description | Practical advantages |
 | :--- | :--- | :--- |

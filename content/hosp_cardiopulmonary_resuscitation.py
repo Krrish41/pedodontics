@@ -84,7 +84,7 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
             },
             {
                 "title": "4. The Conventional A-B-C Method (Fig. 67.2)",
-                "content": """Older method, printed as a figure for **ages 9 and over** *(TPD4 Reference, p870; read from the page image)*:
+                "content": """Older method, printed as a figure for **ages 9 and over** *(TPD4 Reference, p870)*:
 
 1. **Check consciousness:** gently shake the shoulders and shout "Are you OK?" Activate EMS by sending a bystander. If necessary support the head and neck and roll the victim as a unit onto the back.
 2. **Open the airway, check breathing:** palm on the forehead, fingers under the chin; do not close the mouth completely. Look, listen and feel.
@@ -93,7 +93,7 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
 5. **Hand position:** run the fingers up the lower edge of the rib cage to the notch; middle finger on the notch, index finger next to it, heel of the other hand next to the fingers. Keep the fingers off the chest.
 6. **Compressions:** elbows straight; **1½-2 inches** at **80-100 per minute**; **15 compressions, then 2 breaths**.
 
-[NOTE] The captions print "American Health Association"; the guidelines are those of the American Heart Association, as the bibliography says (p873)."""
+The captions print "American Health Association"; the guidelines are those of the American Heart Association, as the bibliography says (p873)."""
             },
             {
                 "title": "5. High-Yield Viva Pearls & Rapid Review",
@@ -189,7 +189,7 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
 ### Continue
 9. Cycles of 30 pushes and 2 breaths; rotate compressors every 2 minutes.
 
-### Sequence in Fig. 67.3 *(TPD4 Reference, p871; read from the page image)*
+### Sequence in Fig. 67.3 *(TPD4 Reference, p871)*
 1. Tap and shout.
 2. Yell for help. Send someone to phone emergency and get an **AED**.
 3. Look for no breathing or only gasping.
@@ -217,13 +217,13 @@ The **2010 AHA Guidelines** for CPR and emergency cardiovascular care (ECC) reco
 ### Continue
 7. Cycles of 30 and 2; rotate compressors every 2 minutes.
 
-**Sequence in Fig. 67.4:** the same as for the child, without the AED step; if alone, phone after 5 sets, carrying the infant along *(TPD4 Reference, p872; read from the page image)*.
+**Sequence in Fig. 67.4:** the same as for the child, without the AED step; if alone, phone after 5 sets, carrying the infant along *(TPD4 Reference, p872)*.
 
-[NOTE] The page lists both infant techniques without saying when each is used. Usual teaching is two fingers for a single rescuer and two thumbs for two rescuers (extra)."""
+The page lists both infant techniques without saying when each is used. Usual teaching is two fingers for a single rescuer and two thumbs for two rescuers (extra)."""
             },
             {
                 "title": "4. Summary of Key BLS Components",
-                "content": """*(TPD4 Reference, p873; read from the page image)*
+                "content": """*(TPD4 Reference, p873)*
 
 | Component | Adults | Children | Infants |
 | :--- | :--- | :--- | :--- |

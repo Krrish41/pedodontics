@@ -39,7 +39,10 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Primary maxillary central incisor; (b) Primary maxillary and mandibular canines compared; (c) Primary mandibular incisors.
 * **Brief Answers (2 Marks each):** (1) Crown proportion of the upper central incisor; (2) Longer incisal edge of the upper canine; (3) Root of the lower lateral incisor.
 
-TPD4 gives no questionnaire for this chapter. Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175; the line is dropped in TPD4)*. The measurements are printed on the figures (section 5)."""
+TPD4 gives no questionnaire for this chapter.
+
+### Why Learn It?
+Knowing external form and dimensions helps in **identifying and treating** primary teeth *(TPD Reference, p175; the line is dropped in TPD4)*. The measurements are printed on the figures."""
             },
             {
                 "title": "2. Maxillary Incisors",
@@ -331,8 +334,9 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
             },
             {
                 "title": "3. Hypodontia",
-                "content": """* **Definition:** "The developmental absence of multiple teeth usually in association with systemic manifestations (Stewart 1982)." *(TOP Reference, p104)*
-* **Extra:** many books keep hypodontia for one to a few missing teeth and call the absence of many teeth oligodontia.
+                "content": """> **Hypodontia:** "The developmental absence of multiple teeth usually in association with systemic manifestations (Stewart 1982)." *(TOP Reference, p104)*
+
+**Extra:** many books keep hypodontia for one to a few missing teeth and call the absence of many teeth oligodontia.
 
 **Etiology** *(TOP p104)*
 
@@ -349,7 +353,7 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
             },
             {
                 "title": "4. Hyperdontia",
-                "content": """* **Definition:** "An excess number of teeth when compared to the normal dental formula." *(TOP Reference, p104)*
+                "content": """> **Hyperdontia:** "An excess number of teeth when compared to the normal dental formula." *(TOP Reference, p104)*
 
 **Etiology** *(TOP p104)*
 
@@ -444,13 +448,19 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
                 "title": "2. Definitions",
                 "content": """*(TOP Reference, p106-109)*
 
-* **Gemination:** "Gemination can be defined as counting the bifid crown as one tooth, the normal no. of teeth are present and the anomalous tooth has probably only one root canal. (Levitas 1965)"
-* **Fusion:** "Fusion can be defined as an incomplete attempt of two tooth buds to fuse into one."
-* **Concrescence:** "A form of fusion which occurs after root formation, has been completed."
-* **Dens evaginatus:** "A tubercle or protuberance from the involved surface of the affected tooth."
-* **Talon cusp:** "The talons cusp is an uncommon dental anomaly referring to an accessory cusp like structure projecting from the cingulum area or cementoenamel junction of the maxillary or mandibular anterior teeth."
-* **Taurodontism:** "Taurodontism is the enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots. Neville 1994."
-* **Dilaceration:** "Abnormal angulation or bend in the root or less frequently the crown of a tooth." """
+> **Gemination:** "Gemination can be defined as counting the bifid crown as one tooth, the normal no. of teeth are present and the anomalous tooth has probably only one root canal. (Levitas 1965)"
+
+> **Fusion:** "Fusion can be defined as an incomplete attempt of two tooth buds to fuse into one."
+
+> **Concrescence:** "A form of fusion which occurs after root formation, has been completed."
+
+> **Dens evaginatus:** "A tubercle or protuberance from the involved surface of the affected tooth."
+
+> **Talon cusp:** "The talons cusp is an uncommon dental anomaly referring to an accessory cusp like structure projecting from the cingulum area or cementoenamel junction of the maxillary or mandibular anterior teeth."
+
+> **Taurodontism:** "Taurodontism is the enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation of the roots. Neville 1994."
+
+> **Dilaceration:** "Abnormal angulation or bend in the root or less frequently the crown of a tooth." """
             },
             {
                 "title": "3. Joined Teeth",
@@ -568,9 +578,11 @@ The figures print **no unit**; **Extra:** the values fit millimeters. The row an
                 "title": "2. Definitions",
                 "content": """*(TOP Reference, p109-112)*
 
-* **Amelogenesis imperfecta:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
-* **Dentinogenesis imperfecta:** "Dentinogenesis imperfecta is a hereditary developmental disturbance of the dentin that may be seen alone or in conjunction with the systemic hereditary disorder of the bone, osteogenesis imperfecta."
-* **Regional odontodysplasia (ghost teeth):** "Regional odontodysplasia is a localized disorder of the tissues of dental origin resulting in characteristically bizarre clinical and radiographic appearances." """
+> **Amelogenesis imperfecta:** "Amelogenesis imperfecta is a group of hereditary disorder characterized by alteration of the quantity and quality of enamel in humans and is frequently associated with a significant dental disease as stated by Witkop and Sauk 1976."
+
+> **Dentinogenesis imperfecta:** "Dentinogenesis imperfecta is a hereditary developmental disturbance of the dentin that may be seen alone or in conjunction with the systemic hereditary disorder of the bone, osteogenesis imperfecta."
+
+> **Regional odontodysplasia (ghost teeth):** "Regional odontodysplasia is a localized disorder of the tissues of dental origin resulting in characteristically bizarre clinical and radiographic appearances." """
             },
             {
                 "title": "3. Amelogenesis Imperfecta: Etiology and Classification",

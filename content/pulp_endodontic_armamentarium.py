@@ -99,7 +99,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
             },
             {
                 "title": "5. ISO Standardization",
-                "content": """*(TPD4 Reference, p676, Figs 53.1 and 53.2, read from the page image)*
+                "content": """*(TPD4 Reference, p676, Figs 53.1 and 53.2)*
 
 | Feature | Original: Ingle and Levine, 1958 | New proposal, 2002 |
 | :--- | :--- | :--- |
@@ -115,7 +115,7 @@ Instrumentation creates the **space** in which irrigants and medicaments can era
             },
             {
                 "title": "6. Color Code and Diameters",
-                "content": """*(TPD4 Reference, p676, Fig 53.3, read from the page image; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
+                "content": """*(TPD4 Reference, p676, Fig 53.3; tolerance 0.02 mm. The two columns are both headed "d."; by Fig 53.2 they are D0 and D16)*
 
 | Color as drawn | Size: D0, D16 (mm) | Size: D0, D16 (mm) | Size: D0, D16 (mm) |
 | :--- | :--- | :--- | :--- |

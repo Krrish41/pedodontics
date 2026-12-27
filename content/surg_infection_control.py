@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Write a note on personal protective equipment (questionnaire item 1, *TPD4 Reference, p768*); (b) Describe handwashing for infection control in detail (item 2); (c) Surface barriers; (d) Glove types and indications.
 * **Brief Answers (2 Marks each):** (1) Define sterilization; (2) What are universal precautions? (3) What is blow-by? (4) What is strike through? (5) Who is the father of oral microbiology?
 
-### Formal Verbatim Definitions *(TPD4 Reference, p757-758)*
+### Definitions *(TPD4 Reference, p757-758)*
 > **Sterilization:** "Defined as the process by which an article, surface or a medium freed of all microorganisms including viruses, bacteria, their spores and fungi both pathogenic and nonpathogenic."
 
 > **Disinfection:** "The elimination of virtually all pathogenic microorganism on inanimate objects with the exception of large number of bacterial endospore reducing the level of microbial contamination to an acceptable safe level."
@@ -58,11 +58,11 @@ CHAPTERS = [
 
 > **Contamination (as printed):** "It is any activity that reduces the microbial load to prevent inadvertent contamination or infection."
 
-[NOTE] The last wording describes **decontamination**; the heading "Contamination" on p758 is a probable misprint.
+The last wording describes **decontamination**; the heading "Contamination" on p758 is a probable misprint.
 
 > **Universal precautions:** "It refers to the method of infection control in which all human blood and certain human body fluids (saliva in dentistry) are treated as infectious for human immunoglobin virus (HIV), hepatitis B virus (HBV), and other blood borne pathogens."
 
-[NOTE] "Human immunoglobin virus" is a misprint of the 4th edition for human **immunodeficiency** virus. The 3rd edition prints only "HIV, HBV and other blood borne pathogens" *(TPD Reference, p697)*.
+"Human immunoglobin virus" is a misprint of the 4th edition for human **immunodeficiency** virus. The 3rd edition prints only "HIV, HBV and other blood borne pathogens" *(TPD Reference, p697)*.
 
 > **Standard precautions:** "A set of combined precautions that include the major components of universal precautions (designed to reduce the risk of transmission of blood borne pathogens) and body substance isolation (designed to reduce the risk of transmission of pathogens from moist body substances)."
 
@@ -159,7 +159,7 @@ CHAPTERS = [
 | **Surgical (a)** | Water and antimicrobial detergent (as printed: "chlorodyne, iodine, iodophors, and chloroxylenol") | Remove rings, watches, bracelets; clean under the nails under running water; wet hands and wrists under cool running water | **2 to 4 minutes** | Before sterile surgeon's gloves for surgery |
 | **Surgical (b)** | Plain soap, then an alcohol-based surgical scrub with persistent activity | Scrub hands and forearms for the recommended time, rinse with cool water; dry completely with a sterile towel before sterile gloves | Manufacturer's instructions | As above |
 
-[NOTE] Two differences inside the chapter: the text says **warm** water and the table says **cool**; the surgical scrub is **2 to 6 minutes** in the text and **2 to 4 minutes** in the table. "Chloriodine" and "chlorodyne" are probably misprints for chlorhexidine (extra, not in the source). The last row prints "persistent airway" where persistent **activity** is meant."""
+Two differences inside the chapter: the text says **warm** water and the table says **cool**; the surgical scrub is **2 to 6 minutes** in the text and **2 to 4 minutes** in the table. "Chloriodine" and "chlorodyne" are probably misprints for chlorhexidine (extra, not in the source). The last row prints "persistent airway" where persistent **activity** is meant."""
             },
             {
                 "title": "5. Surface Barriers",
@@ -368,7 +368,7 @@ The advantages columns name their own agent and do not line up with the rows on 
 | Dry heat | 191 C (375 F) | 12 min wrapped; 6 min | No corrosion; nontoxic; time efficient; items dry quickly | May damage rubber and plastics; door can be opened during cycle; unwrapped items quickly contaminated |
 | Unsaturated chemical | 134 C (273 F), 216 kPa | 20 min | No corrosion; time efficient | May damage rubber and plastics; no closed containers; special solution; hazardous chemical; unwrapped items quickly contaminated |
 
-[NOTE] In this table 134 C and 216 kPa stand in the **dry heat (oven-type)** row. Dry heat has no steam pressure and the chapter's own figure is 160 C (p765), so the values are probably the second steam autoclave line (3.5-12 min) printed one row too low. In the exam give the figures of p764 and p765. The chemical vapor figures also differ: 131 C, 20 psi, 30 minutes (p764-765) and 134 C, 216 kPa, 20 minutes (p766).
+In this table 134 C and 216 kPa stand in the **dry heat (oven-type)** row. Dry heat has no steam pressure and the chapter's own figure is 160 C (p765), so the values are probably the second steam autoclave line (3.5-12 min) printed one row too low. In the exam give the figures of p764 and p765. The chemical vapor figures also differ: 131 C, 20 psi, 30 minutes (p764-765) and 134 C, 216 kPa, 20 minutes (p766).
 
 ### Flash Sterilization *(TPD4 Reference, p765)*
 Sterilization of **unwrapped** instruments. Time depends on the sterilizer and whether the item is porous or nonporous. Allowed only when:
@@ -523,7 +523,7 @@ Dental clinics use drugs, antibiotics, cytotoxics, corrosives, chemicals and rad
 * **Black:** treated as household waste; can go with municipal solid waste.
 * **Blue:** needles etc., to be broken and packed in a puncture proof bag; use a contractor to manage sharps.
 
-[NOTE] For the black bag the table says secured landfill and Points to Remember says municipal solid waste. Both are given. This is the coding of the textbook edition; Indian rules have been revised since (extra, not in the source).
+For the black bag the table says secured landfill and Points to Remember says municipal solid waste. Both are given. This is the coding of the textbook edition; Indian rules have been revised since (extra, not in the source).
 
 ### Emerging Technologies for Treatment of Waste *(TPD4 Reference, p767)*
 Molten salt; electric reactors; plasma system or plasma torch; molten glass; infrared system; detoxification (superheated steam sterilization); wet oxidation; thermal dry heat (synonym TAPS); electrokinetic (printed "electrikinetic") gasification."""

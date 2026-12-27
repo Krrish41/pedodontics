@@ -40,9 +40,11 @@ CHAPTERS = [
 
 ### Definitions
 
-* **Dental pulp (TOP Reference, p336):** "Dental pulp may be defined as a special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance."
-* **Pediatric endodontics (TOP Reference, p335):** "a relatively new terminology, which deals with the management of pulpally involved teeth in children."
-* **Pulp dentin complex (TOP p336):** the functional entity formed by the odontoblasts and dentin."""
+> **Dental pulp:** "Dental pulp may be defined as a special organ with a unique environment of the unyielding dentin surrounding a resistant, resilient soft tissue of mesenchymal origin reinforced with a ground substance." *(TOP Reference, p336)*
+
+> **Pediatric endodontics:** "a relatively new terminology, which deals with the management of pulpally involved teeth in children." *(TOP Reference, p335)*
+
+> **Pulp dentin complex:** "It has a close relationship between its peripheral cells, the odontoblasts and dentin therapy making it a functional entity, sometimes referred to as the pulp dentin complex." *(TOP Reference, p336; "therapy" is a misprint for "thereby")*"""
             },
             {
                 "title": "2. Historical Note and Special Problems",
@@ -106,7 +108,7 @@ Accessory roots usually form in one of two ways, both by a change in the **Hertw
 * **Central pulp zone:** the main body. A core of loose connective tissue (stroma) with large nerves and vessels that branch to the outer layers. It is outlined by the **cell rich zone**, full of undifferentiated mesenchymal (reserve) cells and fibroblasts. Main extracellular components: ground substance and collagen.
 * **Peripheral zone:** the sub-dentinoblastic region or **zone of Weil**, a **cell free zone** that may shrink or temporarily disappear. Plexuses of capillaries and small nerve fibers ramify here, deep to the odontoblastic layer. The fibers lose their **myelin sheath** and end as **free nerve endings**, so the pulp shows **pain as the only sensation** whatever the stimulus.
 
-### Table 8.1 Structural Elements of the Pulp (TOP p337, read from page image)
+### Table 8.1 Structural Elements of the Pulp (TOP p337)
 
 | Cellular component | Location | Function |
 | :--- | :--- | :--- |
@@ -226,17 +228,23 @@ It is desirable to keep the pulp vital, but a tooth can function without a vital
 
 ### Definitions
 
-* **Painful pulpitis (TOP Reference, p337):** "Painful pulpitis is a clinically detectable inflammatory response of the pulpal connective tissue to an irritant."
-* **Hyperplastic pulpitis (TPD4 Reference, p659):** "Hyperplastic pulpitis (pulp polyp) is a productive inflammatory response of pulp."
-* **Hyperplastic pulpitis (TOP p338):** "a reddish cauliflower-like overgrowth of pulp tissue through and around a carious exposure."
-* **Internal resorption (TPD4 p659):** "The term internal resorption is applied to the destruction of predentin and dentin."
-* **Necrosis (TOP p338):** "Necrosis, death of the pulp, may result from untreated irreversible pulpitis or may occur immediately after a traumatic injury that disrupts the blood supply to the pulp."
-* **Dentine sensitivity (TPD4 p658):** "When pain occurs with thermal, chemical, tactile, or osmotic stimuli associated with exposed dentine, the diagnosis is dentine sensitivity."
-* **Atrophy (TPD4 p659):** "Atrophy is a normal physiologic process that occurs with age and is asymptomatic.\""""
+> **Painful pulpitis:** "Painful pulpitis is a clinically detectable inflammatory response of the pulpal connective tissue to an irritant." *(TOP Reference, p337)*
+
+> **Hyperplastic pulpitis:** "Hyperplastic pulpitis (pulp polyp) is a productive inflammatory response of pulp." *(TPD4 Reference, p659)*
+
+> **Hyperplastic pulpitis:** "a reddish cauliflower-like overgrowth of pulp tissue through and around a carious exposure." *(TOP p338)*
+
+> **Internal resorption:** "The term internal resorption is applied to the destruction of predentin and dentin." *(TPD4 p659)*
+
+> **Necrosis:** "Necrosis, death of the pulp, may result from untreated irreversible pulpitis or may occur immediately after a traumatic injury that disrupts the blood supply to the pulp." *(TOP p338)*
+
+> **Dentine sensitivity:** "When pain occurs with thermal, chemical, tactile, or osmotic stimuli associated with exposed dentine, the diagnosis is dentine sensitivity." *(TPD4 p658)*
+
+> **Atrophy:** "Atrophy is a normal physiologic process that occurs with age and is asymptomatic." *(TPD4 p659)*"""
             },
             {
                 "title": "2. Classification of Pulp Diseases",
-                "content": """### TOP Reference (p337, read from page image)
+                "content": """### TOP Reference (p337)
 
 1. **Hyperemia:** reversible; irreversible.
 2. **Pulpitis:** acute pulpitis; chronic ulcerative pulpitis; chronic hyperplastic pulpitis.
@@ -433,12 +441,17 @@ Asymptomatic; **mild to moderate transient** response to thermal and electric st
 
 ### Definitions (TPD4 Reference, p660-661)
 
-* **Acute apical periodontitis:** "It is painful inflammation of the periodontal tissues."
-* **Acute periapical abscess:** "It refers to painful localized collection of pus in the periapical connective tissue."
-* **Chronic periradicular abscess:** "An inflammatory reaction to pulpal infection and necrosis characterized by gradual onset, little or no discomfort, and intermittent discharge of pus through an associated sinus tract."
-* **Recrudescent abscess:** "It refers to an acute exacerbation arising from a pre-existing chronic lesion."
-* **Periapical granuloma:** "This disease entity is characterized by growth of granulation tissue in relation to the periodontium at the apex in response continued bacterial irritation." (as printed)
-* **Periapical cyst:** "The radicular cyst is a chronic inflammatory lesion with a closed pathologic cavity, lined either partially or completely by epithelium.\""""
+> **Acute apical periodontitis:** "It is painful inflammation of the periodontal tissues."
+
+> **Acute periapical abscess:** "It refers to painful localized collection of pus in the periapical connective tissue."
+
+> **Chronic periradicular abscess:** "An inflammatory reaction to pulpal infection and necrosis characterized by gradual onset, little or no discomfort, and intermittent discharge of pus through an associated sinus tract."
+
+> **Recrudescent abscess:** "It refers to an acute exacerbation arising from a pre-existing chronic lesion."
+
+> **Periapical granuloma:** "This disease entity is characterized by growth of granulation tissue in relation to the periodontium at the apex in response continued bacterial irritation." (as printed)
+
+> **Periapical cyst:** "The radicular cyst is a chronic inflammatory lesion with a closed pathologic cavity, lined either partially or completely by epithelium.\""""
             },
             {
                 "title": "2. Classification",

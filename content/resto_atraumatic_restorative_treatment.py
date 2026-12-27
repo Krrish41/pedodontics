@@ -37,7 +37,8 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Origin",
-                "content": """* **ART (TPD4 Reference, p614):** "The atraumatic restorative treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material."
+                "content": """> **ART:** "The atraumatic restorative treatment (ART) is a procedure based on removing carious tooth tissues using hand instruments alone and restoring the cavity with an adhesive restorative material." *(TPD4 Reference, p614)*
+
 * **Other name:** Alternate Restorative Treatment.
 
 ### Why It Was Needed (TPD4 p614)
@@ -189,7 +190,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Procedure",
-                "content": """*(TPD4 Reference, p617 flowchart, read from page image; Figs 47.5A to H)*
+                "content": """*(TPD4 Reference, p617 flowchart; Figs 47.5A to H)*
 
 1. Isolate the tooth with **cotton rolls**.
 2. Clean the surface with a **wet cotton pellet**.

@@ -37,11 +37,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """| Author | Definition | Source |
-| :--- | :--- | :--- |
-| **TPD4 Reference** | "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." | TPD4 Reference, p484 |
-| **Dewel (1969)** | "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" | TPD4 p484 |
-| **TOP** | "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" | TOP Reference, p417 |
+                "content": """> **Serial extraction (TPD4):** "the correctly timed removal of certain deciduous and permanent teeth in mixed dentition cases with dentoalveolar disproportion in order to alleviate crowding of incisor teeth; allow unerupted teeth to guide themselves into improved positions; lessen (or eliminate) the period of active appliance therapy." *(TPD4 p484)*
+>
+> **Serial extraction (Dewel, 1969):** "an orthodontic treatment procedure that involves the orderly removal of selected deciduous and permanent teeth in a predetermined sequence" *(TPD4 p484)*
+>
+> **Serial extraction (TOP):** "the correctly timed, planned removal of certain deciduous and permanent teeth in mixed dentition cases with dento alveolar disproportion i.e., teeth to supporting bone imbalance" *(TOP p417)*
 
 **TOP's three aims, with examples** *(p417)*
 

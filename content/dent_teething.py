@@ -38,7 +38,8 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Onset",
-                "content": """* **Teething (TOP):** "Teething is a term limited by common usage to eruption of primary dentition." *(TOP Reference, p100)*
+                "content": """> **Teething:** "Teething is a term limited by common usage to eruption of primary dentition." *(TOP Reference, p100)*
+
 * Primary eruption usually begins in the **fifth or sixth month** *(TOP p100)*.
 * The first tooth is a developmental landmark that parents await eagerly. In most cases it causes no distress; sometimes there is minor local irritation, enough to disturb sleep *(TOP p100; TPD4 Reference, p188)*.
 * The enigma of teething is partly historical, and many myths persist in child health *(TPD4 p188)*."""

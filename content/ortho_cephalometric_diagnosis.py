@@ -359,9 +359,9 @@ All values in degrees."""
 | **Incisor-mandibular plane angle** | Long axis of the lower incisor with the mandibular plane | 1.4 | -8.5 to 7 | **Increased:** lower incisor proclination |
 | **Upper incisor to A-Pog** | Linear: incisal edge of maxillary central incisor to line A-Pog | 2.7 mm | -1 to 5 mm | **More:** upper incisor proclination |
 
-**Occlusal plane as Downs described it:** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." *(p405)*
+> **Occlusal plane (Downs):** "A line passing through the cusp tips of the maxillary and mandibular first permanent molars and midway between the incisal edges of the maxillary and mandibular central incisors (bisecting the overbite)." *(p405)*
 
-**Interincisal angle, as introduced by WB Downs:** "A measurement of the degree of procumbency of the incisor teeth" *(p405)*."""
+> **Interincisal angle (Downs):** "A measurement of the degree of procumbency of the incisor teeth" *(p405)*"""
             },
             {
                 "title": "5. Reference Table and Print Points",
@@ -527,7 +527,7 @@ All values in degrees. **Steiner's occlusal plane:** a line through the occlusal
             },
             {
                 "title": "6. Tweed Analysis",
-                "content": """"A set of three angular measurements (which constitute what has come to be known as the **Tweed triangle**), introduced by CH Tweed in **1946**." *(TPD4 Reference, p409)*
+                "content": """> **Tweed analysis:** "A set of three angular measurements (which constitute what has come to be known as the Tweed's triangle), introduced by CH Tweed's in 1946" *(TPD4 p409)*
 
 | Angle | Formed by | Mean |
 | :--- | :--- | :--- |

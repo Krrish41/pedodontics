@@ -14957,8 +14957,8 @@ FLASHCARDS = {
     ],
     "surg_ch63_crown_root_fractures": [
         {"q": "Pulp capping criterion after complicated crown fracture (TPD4)?", "a": "Small exposure exposed not more than 4 to 5 minutes; beyond 5 minutes pulpotomy / RCT (TPD4 p814)."},
-        {"q": "TOP criteria for pulp capping?", "a": "Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (TOP p520)."},
-        {"q": "Tubules per square mm of dentin?", "a": "20,000 to 45,000 (TOP p519)."},
+        {"q": "TOP criteria for pulp capping?", "a": "Exposure less than 1 mm, not over 24 hours, minimal hemorrhage (TOP p527)."},
+        {"q": "Tubules per square mm of dentin?", "a": "20,000 to 45,000 (TOP p526)."},
         {"q": "Root fracture splinting?", "a": "TPD4 rigid 2-3 months; IADT flexible 4 weeks, cervical up to 4 months (TPD4 p817; IADT 1, Table 7)."},
         {"q": "Vertical root fracture other name and treatment?", "a": "Cracked tooth syndrome; extraction (single root) or hemisection (multi-rooted) (TPD4 p817-818)."}
     ],

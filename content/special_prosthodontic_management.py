@@ -45,8 +45,8 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Causes of tooth loss in children; (b) Pre-prosthetic preparation; (c) Treatment planning considerations.
 * **Brief Answers (2 Marks each):** (1) Why replace teeth in a child? (2) Residual bone changes; (3) Interarch distance; (4) Minimum age for fixed prosthesis.
 
-### Formal Verbatim Definition *(TOP Reference, p604)*
-> "Prosthodontics for children is the division of art and science of dentistry, which is concerned, with the replacement of missing primary and permanent teeth by fixed or removable substitutes." """
+### Definition *(TOP Reference, p604)*
+> **Prosthodontics for children:** "Prosthodontics for children is the division of art and science of dentistry, which is concerned, with the replacement of missing primary and permanent teeth by fixed or removable substitutes." """
             },
             {
                 "title": "2. Causes of Tooth Loss and Need for Replacement",
@@ -122,7 +122,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 5. Surgical correction of cleft lip and palate.
 6. Alveolectomy for sharp bony spicules, taking care of the **permanent tooth bud**.
 
-> **[WARNING]** The jaws are still developing. Bone surgery such as exostosis removal in a young child may damage nerves, arteries, sutures or growth centers. **Alveoplasty** that only trims and rounds sharp margins can be done at any age."""
+The jaws are still developing. Bone surgery such as exostosis removal in a young child may damage nerves, arteries, sutures or growth centers. **Alveoplasty** that only trims and rounds sharp margins can be done at any age."""
             },
             {
                 "title": "6. Diagnosis and Eight Planning Considerations",
@@ -234,7 +234,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 | **Incisal reduction** | 1.5 to 2.0 mm |
 | **Margin** | **Equigingival** |
 
-> **[WARNING]** Avoid subgingival margins in adolescents: accelerated recession, or interference with the normal relocation of the gingiva as the patient matures."""
+Avoid subgingival margins in adolescents: accelerated recession, or interference with the normal relocation of the gingiva as the patient matures."""
             },
             {
                 "title": "3. Metal Ceramic Crown",
@@ -249,7 +249,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 | **Lingual clearance** | 1.0 mm |
 | **Incisal** | 2.0 mm |
 
-> **[NOTE]** Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. **Answer:** 1.5 mm facial and 1.0 mm lingual, with a facial shoulder and a lingual chamfer."""
+Two points differ within the source. The text gives a uniform 1.5 mm reduction, while the list gives 1.0 mm lingual clearance *(p931)*. The text gives a **chamfer**, while the caption of Fig. 72.4 gives a facial **shoulder** and lingual **chamfer** *(p931)*. **Answer:** 1.5 mm facial and 1.0 mm lingual, with a facial shoulder and a lingual chamfer."""
             },
             {
                 "title": "4. Crown on a Single Posterior Tooth",
@@ -354,7 +354,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 * **Short Notes (5 Marks each):** (a) Resin bonded retainers; (b) Components of a fixed partial denture; (c) Contraindications of FPD in children (item 6, *TOP Reference, p618*).
 * **Brief Answers (2 Marks each):** (1) Pontic; (2) Connector; (3) Rochette bridge; (4) Bisque trial.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Fixed partial denture (TPD4):** "Fixed partial dentures is a tooth-borne partial denture that is intended to be permanently attached to teeth or roots that furnish support to the restorations." *(TPD4 Reference, p934)*
 
 > **Fixed partial denture (GPT, as printed):** "a partial denture that is lasted or securely retained to natural teeth, roots, or dental implant abutment that furnishes primary support for prosthesis" *(TPD4 Reference, p934)*
@@ -365,7 +365,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 
 > **Pontic:** "It is an artificial tooth on a fixed dental prosthesis that replaces a missing natural tooth, restores function, and usually fills the space previously occupied by the clinical crown." *(TPD4 Reference, p934)*
 
-> **[NOTE]** "Lasted" in the printed GPT definition is probably a misprint for "luted" (extra)."""
+"Lasted" in the printed GPT definition is probably a misprint for "luted" (extra)."""
             },
             {
                 "title": "2. Planning in a Growing Child",
@@ -493,7 +493,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 * **Short Notes (5 Marks each):** (a) Classification of removable partial dentures (item 5, *TOP Reference, p618*); (b) Acrylic partial denture design; (c) Steps for construction.
 * **Brief Answers (2 Marks each):** (1) Brauer's Class 7; (2) Occlusal rest; (3) Cross arch stabilization; (4) Three objectives.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Removable partial denture (GPT):** "any prosthesis that replaces some teeth in a partial dentate arch. It can be removed from mouth and replaced at will (GPT)." *(TPD4 Reference, p935)*
 
 > **Removable partial denture (Boucher 1982):** "Removable partial denture is a partial denture that can be readily placed in the mouth and removed by the wearer." *(TOP Reference, p609)*
@@ -521,7 +521,7 @@ Often successful in patients as young as **12 to 14 years**, if the teeth:
 * Esthetics is the primary concern and few anterior teeth are missing.
 * Disabled patients who cannot maintain an RPD.
 
-> **[NOTE]** TOP prints "The dentures are indicated only after the child is of 8years" *(p609)*, yet its Class 8 is a complete primary denture *(p609)* and it describes complete dentures at 2 to 3 years *(p608)*. Quote the line, then mention this."""
+TOP prints "The dentures are indicated only after the child is of 8years" *(p609)*, yet its Class 8 is a complete primary denture *(p609)* and it describes complete dentures at 2 to 3 years *(p608)*. Quote the line, then mention this."""
             },
             {
                 "title": "3. Classifications",
@@ -657,8 +657,8 @@ For longer use, the cast framework and clasps are made in **chrome cobalt** with
 * **Short Notes (5 Marks each):** (a) Impression making in a child; (b) Teeth setting according to age; (c) Denture delivery and recall.
 * **Brief Answers (2 Marks each):** (1) Operant conditioning; (2) Zero degree teeth; (3) Dentatus ARL; (4) Induced anodontia.
 
-### Formal Verbatim Definition *(TOP Reference, p606)*
-> "Complete denture has been defined as a dental prosthesis that replaces all of natural dentition and associated structures of the maxilla and mandible. (Boucher 1982)"
+### Definition *(TOP Reference, p606)*
+> **Complete denture:** "Complete denture has been defined as a dental prosthesis that replaces all of natural dentition and associated structures of the maxilla and mandible. (Boucher 1982)"
 
 ### Indications *(TOP Reference, p608)*
 * **Induced anodontia:** teeth extracted after rampant caries.
@@ -723,7 +723,7 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
 * **Relieve** the base over erupting teeth after checking radiographs, then **reline**.
 * **Replace** periodically to avoid restricting skeletal growth.
 
-> **[NOTE]** *TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years."""
+*TPD4 (p937)*: examine at least once a year; reline every 2 to 4 years; replace every 4 to 6 years."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -795,8 +795,8 @@ The denture resembles the deciduous dentition and gives psychological satisfacti
 * **Short Notes (5 Marks each):** (a) Dental features of ectodermal dysplasia; (b) Factors in denture construction for a growing child; (c) Hypohidrotic versus hidrotic type.
 * **Brief Answers (2 Marks each):** (1) Triad; (2) EDA gene; (3) Monoplane occlusion; (4) Clouston syndrome.
 
-### Formal Verbatim Definition *(TPD4 Reference, p937)*
-> The term "ectodermal dysplasias" "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
+### Definition *(TPD4 Reference, p937)*
+> **Ectodermal dysplasias:** "indicates a heterogeneous group of hereditary diseases involving the epidermis and its appendages."
 
 It is the most important and commonly encountered condition that causes anodontia and calls for complete dentures in pedodontics."""
             },
@@ -812,7 +812,7 @@ It is the most important and commonly encountered condition that causes anodonti
 
 **Triad:** (1) hypotrichosis (skin, hair and nail anomalies); (2) hypodontia or anodontia; (3) hypohidrosis (partial or total absence of exocrine sweat glands).
 
-> **[NOTE]** "Lingual dystrophy" is probably a misprint for **ungual** (nail) dystrophy (extra)."""
+"Lingual dystrophy" is probably a misprint for **ungual** (nail) dystrophy (extra)."""
             },
             {
                 "title": "3. Etiology and Genetics",
@@ -823,7 +823,7 @@ It is the most important and commonly encountered condition that causes anodonti
 * **Product:** predicted transmembrane protein of **135 amino acids**, in keratinocytes, hair follicles and sweat glands.
 * **Mutations:** histidine/tyrosine change at position **54**; **A1270G**, giving Tyr343Cys, in a patient with the anhidrotic form.
 
-> **[WARNING]** The same page calls the syndrome "a recessive **autosomal** disorder" and puts its gene on the **X chromosome**. These cannot both hold. X-linked recessive is the accepted pattern for the common type (extra). Say what the book prints, then the correction."""
+The same page calls the syndrome "a recessive **autosomal** disorder" and puts its gene on the **X chromosome**. These cannot both hold. X-linked recessive is the accepted pattern for the common type (extra). Say what the book prints, then the correction."""
             },
             {
                 "title": "4. Clinical Signs and Manifestations",
@@ -954,7 +954,7 @@ It is the most important and commonly encountered condition that causes anodonti
 * **Short Notes (5 Marks each):** (a) Overdentures and their advantage over complete dentures (item 8, *TOP Reference, p618*); (b) Immediate dentures.
 * **Brief Answers (2 Marks each):** (1) Types of overdentures; (2) Magnets; (3) Overdenture abutment; (4) Age for a primary overdenture.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Overdenture (TPD4):** "any removable dental prosthesis that covers and rests on one or more remaining natural teeth, roots of natural teeth, and/or implants." *(TPD4 Reference, p938)*
 
 > **Overdenture (Boucher, 1982):** "Over denture is a complete or partial removable denture supported by retained roots to provide support, stability, tactile and proprioceptive sensation to reduce ridge resorption." *(TOP Reference, p610)*
@@ -1090,7 +1090,7 @@ The source names the types without defining them. In general use (extra): immedi
 * **Short Notes (5 Marks each):** (a) Types of obturators; (b) Prosthetic speech appliances; (c) Intraoral appliance for infants (item 10, *TOP p618*).
 * **Brief Answers (2 Marks each):** (1) Feeding obturator; (2) Speech bulb; (3) Hollow obturator; (4) Obturare.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Obturator (Chalian 1971):** "An obturator is a disk or plate, natural or artificial, which closes an opening or defect of the maxilla as a result of a cleft palate or partial or total removal of maxilla for a tumor mass." *(TPD4 Reference, p939)*
 
 > **Obturator (Boucher 1982):** "Obturator is prosthesis used to close a congenital or acquired opening in the palate." *(TOP Reference, p616)*
@@ -1243,8 +1243,8 @@ The Pedodontist provides it to help the Neonatologist."""
 * **Short Notes (5 Marks each):** (a) Objectives of maxillofacial prosthetics; (b) History; (c) Advantages and disadvantages.
 * **Brief Answers (2 Marks each):** (1) Somato prosthesis; (2) Trismus appliance; (3) Palatal augmentation prosthesis; (4) Ocular versus orbital prosthesis.
 
-### Formal Verbatim Definition *(TPD4 Reference, p940)*
-> "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
+### Definition *(TPD4 Reference, p940)*
+> **Maxillofacial prosthetics:** "Maxillofacial prosthetics is the art and science of anatomic, functional, or cosmetic reconstruction by means of nonliving substitutes of those regions in the maxilla, mandible, and face that are missing or defective because of surgical intervention, trauma, pathology, or development or congenital malformation."
 
 **Need:** surgery has advanced, but plastic surgery alone cannot satisfactorily repair every facial defect, so demand for these devices has grown *(TPD4 p940)*."""
             },

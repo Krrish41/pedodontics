@@ -547,7 +547,7 @@ TPD4's decision tree calls the mucocele a **mucous extravasation phenomenon** *(
             },
             {
                 "title": "2. Decision Tree: Surface Lesions",
-                "content": """*(TPD4 p971, revised 3/08; read from the page image)*
+                "content": """*(TPD4 p971, revised 3/08)*
 
 **White**
 

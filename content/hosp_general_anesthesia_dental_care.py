@@ -240,7 +240,7 @@ American Society of Anesthesiologists; last approved by its House of Delegates o
 * **Team:** a pediatric dentist, an associate dental surgeon and **two trained dental assistants**.
 * Check the **portable compressor or GA trolley** beforehand. Arrange instruments in a **sterile** manner.
 
-### Checklist (Fig 85.3, Read from the Page Image)
+### Checklist (Fig 85.3)
 
 | Group | Items |
 | :--- | :--- |

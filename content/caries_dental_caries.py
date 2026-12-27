@@ -47,19 +47,19 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Incipient caries and its differentiation from enamel hypoplasia (*TOP p191*); (b) Occult caries; (c) Root caries grading by Billings.
 * **Brief Answers (2 Marks each):** (1) What is odontoclasia or linear enamel caries? (*TOP p191*); (2) What are recurrent and arrested caries? (*TOP p191*); (3) Forward and backward caries; (4) Fluoride bombs; (5) Three peaks of caries incidence.
 
+### Definitions
+> **Dental caries:** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." *(TPD4 Reference, p501)*
+
+> **Dental caries (Ernest Newbrun, 1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." *(TPD4 Reference, p501)*
+
+> **Dental caries (Shafer, 1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." *(TPD4 Reference, p501)*
+
+> **Dental caries (Ostrom, 1980):** "a process of enamel or dentin dissolution that is caused by microbial action at the tooth surface and is mediated by physiochemical flow of water dissolved ions." *(TOP Reference, p185)*
+
+> **Dental caries (Hume, 1993):** "caries is essentially a progressive loss by acid dissolution of the apatite [mineral] component of the enamel then the dentin, or of the cementum then dentin." *(TOP Reference, p185)*
+
 ### Origin of the Word
 Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Greek** word **'ker'** meaning **death** *(TPD4 p501; TOP p185)*.
-
-### Definitions (quote word for word)
-> **General definition (TPD4):** "Caries is defined as microbial disease of the calcified tissues of teeth that leads to demineralization of the inorganic components and the subsequent breakdown of the organic moieties of enamel and dentin." *(TPD4 Reference, p501)*
-
-> **Ernest Newbrun (1989):** "Dental caries is defined as a pathological process of localized destruction of tooth tissues by microorganisms." *(TPD4 Reference, p501)*
-
-> **Shafer (1993):** "Dental caries is an irreversible microbial disease of the calcified tissues of the teeth, characterized by demineralization of the inorganic portion and destruction of the organic substance of the tooth, which often leads to cavitation." *(TPD4 Reference, p501)*
-
-> **Ostrom (1980):** "a process of enamel or dentin dissolution that is caused by microbial action at the tooth surface and is mediated by physiochemical flow of water dissolved ions." *(TOP Reference, p185; read from page image)*
-
-> **Hume (1993):** "caries is essentially a progressive loss by acid dissolution of the apatite [mineral] component of the enamel then the dentin, or of the cementum then dentin." *(TOP Reference, p185; read from page image)*
 
 ### Interpretation of the Carious Process *(TOP Reference, p185-186)*
 | Specialist | Sees caries as |
@@ -106,7 +106,7 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
 2. **Smooth surface caries** (proximal and cervical). Occlusal and smooth surface caries can be classed together as **crown caries**.
 3. **Root caries** in older age groups; the predisposing factor appears to be **recession of the gingival margin**.
 
-### Table 5.1: Root Caries Based on the Extent of Lesion - Billings (1986) *(TOP p187; read from page image)*
+### Table 5.1: Root Caries Based on the Extent of Lesion - Billings (1986) *(TOP p187)*
 | Grade | Surface texture | Defect | Pigmentation |
 | :--- | :--- | :--- | :--- |
 | **1 Initial** | Soft, can be penetrated with a dental explorer | No surface defect | Variable, light tan to brown |
@@ -144,7 +144,7 @@ Derived from the **Latin** word meaning **'rot' or 'decay'**; akin to the **Gree
             },
             {
                 "title": "4. Classification II: TOP Reference by Progression and Chronology",
-                "content": """### C. Based on Progression *(TOP Reference, p187; read from page image)*
+                "content": """### C. Based on Progression *(TOP Reference, p187)*
 | Type | Features |
 | :--- | :--- |
 | **Arrested caries** | With a shift in oral conditions even advanced lesions may arrest. Dentin shows marked **brown pigmentation and induration**: the so-called **'eburnation of dentin'** |
@@ -270,7 +270,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
 * **3.3-4.8:** New Zealand, France, Sweden, Netherlands, Ireland, Finland, Norway, Denmark.
 * Wall (1984): Australia rapidly approaching the **WHO target of 3 DMFT in the 12 year age group**.
 
-### Table 5.2: Prevalence of Caries in Children Aged 12 *(TOP p189; Annual Statistics Mond 1987; read from page image)*
+### Table 5.2: Prevalence of Caries in Children Aged 12 *(TOP p189; Annual Statistics Mond 1987)*
 | Country | Year | DMF | Decayed | Missing | Filled |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Argentina | 1961 / 1985 | 4.5 / 3.2 | 3.2 / 2.0 | 1.0 / 0.2 | 0.3 / 1.0 |
@@ -311,7 +311,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
 | **5-6 years** | Shourie 1941 Delhi 50.8; Chaudhary 1967 Lucknow 52.3; Tiwari and Chawla 1977 Chandigarh 70.6; Damle et al 1982 Haryana 74.0; Chopra 1985 Delhi 34.1; Gupta et al 1987 Karnataka 50.8; Sharma et al 1988 Shillong 88.33; Norboo et al 1998 Leh 74.6; Menon and Indushekhar 1999 Karnataka 2.56 |
 | **12 years** | Shourie 1941 Delhi 54.8; Gill 1968 Lucknow 43.8; Damle et al 1982 Haryana 89.5; Tiwari et al 1985 Orissa 63.8; Sahoo et al 1986 Orissa 67.9; Chawla et al 1993 Chandigarh 31.4; Damle and Patel 1994 Bombay 80.1; Norboo et al 1998 Leh 47.7; Rodriguez and Damle 1998 Bombay 63.4; Menon and Indushekhar 1999 Karnataka 31.0; Singh et al 1999 Haryana 33.1 |
 
-### Table 5.3: Prevalence in India *(TOP p190; read from page image)*
+### Table 5.3: Prevalence in India *(TOP p190)*
 | Author, year | Age | Place | Prevalence (%) |
 | :--- | :--- | :--- | :--- |
 | Shourie K L 1941 | 7-13 | India | 55.50 |
@@ -342,7 +342,7 @@ Caries incidence (new lesions occurring in a year) shows **three peaks: 4-8, 11-
 | Singh et al 1997 | 12-16 | Haryana | 78-83 |
 | Gopinath et al 1999 | 3-12 | Thiruvallur | 59.1 |
 
-### Table 5.4: Preschool Children *(TOP p190; read from page image)*
+### Table 5.4: Preschool Children *(TOP p190)*
 | Author, year | Age | Place | Prevalence |
 | :--- | :--- | :--- | :--- |
 | Navin and Tandon 1986 | 5 years | Manipal | 71.11% |
@@ -385,7 +385,7 @@ Widespread use of fluoride toothpastes; fluoride tablets and gels; fluoride rins
 | Better training of dentists | 10 | 90 |
 | Better instrumentation | 30 | 70 |
 
-### Five Groups of Reasons *(TOP Fig. 5.2, p188; read from page image)*
+### Five Groups of Reasons *(TOP Fig. 5.2, p188)*
 | Group | Items |
 | :--- | :--- |
 | **Fluoride** | In water, toothpaste, varnish, gels, foods, in school |
@@ -642,9 +642,9 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
 | **Agent** | Cariogenic microflora, localized to specific sites | Produces the substances that destroy the inorganic part and then break down the organic moieties |
 | **Substrate** | Suitable local substrate | Nutrition and energy that let the flora colonize, grow and metabolize |
 
-**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** *(p506)*. In Fig. 38.12 the three circles sit inside a ring of **saliva**: flow rate, pH, buffering capacity and composition *(read from page image)*.
+**Newbrun (1982):** many **secondary factors** also influence the **rate of progression** *(p506)*. In Fig. 38.12 the three circles sit inside a ring of **saliva**: flow rate, pH, buffering capacity and composition.
 
-### Determinants of Dental Caries *(TPD4 p509; read from page image)*
+### Determinants of Dental Caries *(TPD4 p509)*
 | Primary factor | Secondary factors | Bacterial metabolite | Mechanism | Role |
 | :--- | :--- | :--- | :--- | :--- |
 | **Plaque** | Oral hygiene; oral flora; saliva (pH, composition, flow, buffer); fluoride in plaque; diet; transmissibility | Organic acids | Dissolve ... organic phase (as printed) | Major |
@@ -672,7 +672,7 @@ Disease is due to interplay of **three primary factors (Keyes and Jordan, 1960)*
                 "content": """* Caries is **not the result of a single acid attack**; it is the outcome of an **imbalance in the demineralization-remineralization cycle** operating continuously in the oral cavity *(TPD4 Reference, p507)*.
 * Factors are either **caries promoting** (demineralization) or **caries inhibiting** (remineralization). All are present in every mouth in **different proportions**, which sets the direction of the cycle.
 
-### The Caries Evolution *(Fig. 38.13, TPD4 p507; read from page image)*
+### The Caries Evolution *(Fig. 38.13, TPD4 p507)*
 Caries process plotted against time:
 
 **Adhesion -> colonization -> de- and remineralization -> white spot -> enamel lesion -> dentin lesion -> pulpal lesion**
@@ -790,7 +790,8 @@ Caries process plotted against time:
 * **Short Notes (5 Marks each):** (a) Zones of enamel caries; (b) Zones of dentinal caries.
 * **Brief Answers (2 Marks each):** (1) Translucent zone; (2) Dark zone; (3) Surface zone; (4) Liquefaction foci; (5) Dentinal sclerosis.
 
-**Why learn it?** Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations** *(TPD4 Reference, p509)*."""
+### Why Learn It? *(TPD4 p509)*
+Histopathology helps in detecting and diagnosing the lesion; the **shape of the lesion** is fundamental to the **design of cavity preparations**."""
             },
             {
                 "title": "2. Enamel Caries: Shape and Zones",
@@ -1284,7 +1285,7 @@ Antibody mediated aggregation and clearance, blocking of colonization, inactivat
 | **Glucosyltransferases** | gtfB, gtfC, gtfD, gtfI, gtfS |
 | **Glucan binding proteins** | GbpA, GbpB, GbpC |
 
-### Possible Mechanisms of Antibody-Mediated Intervention *(p519; read from page image)*
+### Possible Mechanisms of Antibody-Mediated Intervention *(p519)*
 | Isotype | Step in pathogenesis | Mode of action | Antibody specificity |
 | :--- | :--- | :--- | :--- |
 | **IgA** (printed HgA) | Adherence to salivary pellicle | Blocking of adhesin-receptor interaction | AgI/II |

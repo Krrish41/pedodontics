@@ -254,7 +254,8 @@ CHAPTERS = [
                 "title": "5. SMART and Pulp Protection",
                 "content": """*(TPD4 Reference, p1052-1053)*
 
-* **Definition:** "Placement of GIC over the SDF-treated lesion is termed as silver modified atraumatic restorative technique (SMART)."
+> **Silver modified atraumatic restorative technique (SMART):** "Placement of GIC over the SDF-treated lesion is termed as silver modified atraumatic restorative technique (SMART)."
+
 * **Timing:** place the glass ionomer **several hours or days** after SDF, because the **ammonia** in the wet medicament can be **corrosive to glass**.
 * **Composite over SDF:** silver particles in the tubules may cause **bonding problems**.
 * **Indirect pulp capping:** in one **in vivo** study SDF remineralized as well as glass ionomer and calcium hydroxide; an **in vitro** study reported the opposite. More research is needed."""

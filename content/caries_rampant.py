@@ -39,10 +39,10 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Nursing versus rampant caries (*TOP self-assessment, p215*); (b) Clinical appearance of rampant caries; (c) Radiation caries.
 * **Brief Answers (2 Marks each):** (1) Define rampant caries (*TPD4 p562; TOP p215*); (2) Massler's definition; (3) Winter's definition; (4) Rampant caries in adolescents.
 
-### Definitions (quote word for word)
-> **Rampant caries, Massler (1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." *(TPD4 Reference, p557)*
+### Definitions
+> **Rampant caries (Massler, 1945):** "Suddenly appearing widespread, rapidly spreading, burrowing type of caries, resulting in early involvement of pulp and affecting those teeth, which are usually regarded as immune to decay." *(TPD4 Reference, p557)*
 
-> **Rampant caries, Winter et al. (1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." *(TPD4 Reference, p557)* They associated it with rapid destruction of crowns and frequent involvement of the pulp. (TPD4 prints the year as 1996; the 3rd edition and the terminology list give 1966.)
+> **Rampant caries (Winter et al., 1966):** "Caries of acute onset involving many or all the teeth in areas that are usually not susceptible." *(TPD4 Reference, p557)* They associated it with rapid destruction of crowns and frequent involvement of the pulp. (TPD4 prints the year as 1996; the 3rd edition and the terminology list give 1966.)
 
 > **Rampant caries by number:** "Rampant caries is the appearance of more than five new lesions in an individual of any age group in a year." *(TPD4 Reference, p557)*
 
@@ -84,7 +84,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
             },
             {
                 "title": "5. Nursing versus Rampant Caries",
-                "content": """### Table 5.11 *(TOP Reference, p214; read from page image)*
+                "content": """### Table 5.11 *(TOP Reference, p214)*
 | Feature | Nursing caries | Rampant caries |
 | :--- | :--- | :--- |
 | **Nature** | Specific form of rampant caries | Acute, widespread caries with early pulpal involvement of teeth usually immune |
@@ -195,7 +195,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
                 "title": "3. Fluoride Regimen",
                 "content": """Choice depends on fluoride in drinking water and stage of the dentition *(TPD4 Reference, p559)*.
 
-### Table 42.1: Water Fluoride 0.3 to 0.7 ppm *(TPD4 p559; read from page image)*
+### Table 42.1: Water Fluoride 0.3 to 0.7 ppm *(TPD4 p559)*
 | Type | 0-2 years | 2-3 years | 3-13 years | > 13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | **Dietary supplement** | Not indicated | **0.25 mg F daily** | **0.5 mg F daily** | Not indicated |
@@ -221,7 +221,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
             },
             {
                 "title": "5. Age Specific Prevention",
-                "content": """*(TPD4 Reference, p561; read from page image)*
+                "content": """*(TPD4 Reference, p561)*
 
 | Age | Advice | Therapy | Control |
 | :--- | :--- | :--- | :--- |
@@ -234,7 +234,7 @@ Rampant caries in children and adolescents with **greatly reduced salivary flow*
 
 [NOTE: professional fluoride is every 6 months in this table but four times a year in Table 42.1, which is for children who already have rampant caries.]
 
-### Rampant Caries Control Program (RCCP) *(TPD4 p561; read from page image)*
+### Rampant Caries Control Program (RCCP) *(TPD4 p561)*
 Established in **January 2003** at the **University of Iowa College of Dentistry** for patients with high caries activity, to help them **control the disease throughout life** (Guzman-Armstrong and Warren 2007).
 
 | Component of disease control | Content |

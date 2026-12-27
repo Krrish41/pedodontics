@@ -42,8 +42,10 @@ CHAPTERS = [
                 "title": "2. Definitions and Terms",
                 "content": """*(TPD4 Reference, p1040)*
 
-* **Dental regeneration:** "the process by which specialized dental tissues are replaced by the recruitment, proliferation, migration, and differentiation of dental stem cells."
-* **Pulp revascularization:** "in the simplest terms may be defined as reintroduction of vascularity in the root canal system."
+> **Dental regeneration:** "the process by which specialized dental tissues are replaced by the recruitment, proliferation, migration, and differentiation of dental stem cells."
+
+> **Pulp revascularization:** "in the simplest terms may be defined as reintroduction of vascularity in the root canal system."
+
 * **Revitalization** (Lenzi and Trope): suggested as more appropriate, because it describes the **nonspecific vital tissue** that forms in the root canal.
 * **REP:** regenerative endodontic procedure. The chapter uses it as a synonym of revascularization and warns that this may confuse readers.
 

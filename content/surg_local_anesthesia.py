@@ -45,7 +45,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) What are the ideal requirements of LA solution? (item 2); (b) What is the mechanism of action of local anesthesia? (item 3); (c) What is the role of vasoconstrictor when given with a local anesthetic agent? (*TOP p477*); (d) What are the constituents and their concentrations in a local anesthetic solution? (*TOP p477*).
 * **Brief Answers (2 Marks each):** (1) Role of sodium metabisulfite; (2) Fungicide used; (3) Which theory explains benzocaine? (4) Enzyme that breaks down esters; (5) Name a quinoline anesthetic.
 
-### Formal Verbatim Definitions
+### Definitions
 > **Local anesthesia (TPD4):** "Local anesthesia is defined as a loss of sensation in a circumscribed area of the body caused by a depression of excitation in nerve endings or an inhibition of the conduction process in peripheral nerves." *(TPD4 Reference, p770)*
 
 TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Reference, p468)*.
@@ -74,7 +74,7 @@ TOP gives the same definition and credits it to **Malamed (1980)** *(TOP Referen
 * **Amides:** articaine, bupivacaine, dibucaine, etidocaine, lidocaine, mepivacaine, prilocaine. The newest and most popular group.
 * **Quinolone (as printed):** centbucridine.
 
-[NOTE] **Tetracaine** is a PABA ester in TPD4 and a benzoic acid ester in TOP. Keep both.
+**Tetracaine** is a PABA ester in TPD4 and a benzoic acid ester in TOP. Keep both.
 
 ### II. By Potency and Duration (Injectable) *(TPD4 Reference, p771)*
 | Class | Agents |
@@ -255,7 +255,7 @@ All local anesthetics **except cocaine** dilate vessels. The vasoconstrictor:
 | **Chloroprocaine 2%** | 11 mg/kg (p773) | Not given | Not given |
 | **Procaine** | 15-20 mg/kg (p773) | Not given | Not given |
 
-[NOTE] **Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the page image is clear, but the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
+**Answer for a child: lidocaine 4.4 mg/kg, not above 300 mg, with or without adrenaline**, the long-standing AAPD dental maximum (extra). TPD4 gives 7 mg/kg with adrenaline, the manufacturer's limit; TOP gives 4 mg/kg. TOP prints "4-8 mg/kg" for mepivacaine 3%; the range is unusually wide and may be a misprint; **use 4.4 mg/kg**.
 
 ### Worked Example (extra, invented weight)
 A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
@@ -334,9 +334,9 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | **Cocaine** | Only **vasoconstrictor** local anesthetic; absorbed fast, eliminated slowly; not above 4% on oral mucosa; never with epinephrine (ventricular dysrhythmias); abuse potential; topical only; onset 1 minute, 2 hours; anticonvulsive properties |
 | **Butacaine sulfate** | 4%, 5 mL; cocaine substitute for eye, ear, nose and throat; twice the effect and 3 times the toxicity of cocaine; not for injection |
 
-[NOTE] "Dicyclomine" is a misprint of the 4th edition: dicyclomine is an antispasmodic, not a local anesthetic (extra); the ketone anesthetic is dyclonine.
+"Dicyclomine" is a misprint of the 4th edition: dicyclomine is an antispasmodic, not a local anesthetic (extra); the ketone anesthetic is dyclonine.
 
-[NOTE] In the printed table some values for ropivacaine, benzocaine and cocaine stand one column out of place. They are given here under the heading they clearly belong to.
+In the printed table some values for ropivacaine, benzocaine and cocaine stand one column out of place. They are given here under the heading they clearly belong to.
 
 ### Onset, Duration and pKa *(TOP Reference, Table 10.1, p469, after Higgins 1999)*
 | Agent | Onset (min) | Duration (h) | pKa |
@@ -350,7 +350,7 @@ A **20 kg** child; 2% lidocaine contains **20 mg per mL**.
 | Etidocaine 1.5% with epinephrine (1:200,000) | 2-4 | 4-9 | 8.1 |
 | Bupivacaine with epinephrine (1:200,000) | 5-8 | 4-9 | 8.2 |
 
-[NOTE] TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD4 give 0.5%."""
+TOP prints the dilutions as "1:100,00", "1:150,00" and "1:200,00"; a zero is missing. It also prints bupivacaine as 4%; its own Table 10.2 and TPD4 give 0.5%."""
             },
             {
                 "title": "6. High-Yield Viva Pearls & Rapid Review",
@@ -639,7 +639,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 | **Local infiltration** | |
 | **Mandibular nerve block:** Gow-Gates technique | |
 
-[NOTE] TPD4 names the Gow-Gates technique and the incisive block but does not describe their steps."""
+TPD4 names the Gow-Gates technique and the incisive block but does not describe their steps."""
             },
             {
                 "title": "2. Applied Anatomy: The Foramen Moves with Age",
@@ -653,7 +653,7 @@ A maxillary injection above the apex of a tooth is therefore properly called a *
 | About 6 years | **At** the occlusal plane | At | TOP p472, p474 |
 | Over 6 years (figure: 12 years) | **Above** | Above | TOP p472, p474 |
 
-[NOTE] The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
+The books differ between 6 and 12 years: TPD4 injects **at** the plane for the whole period, TOP goes **above** it after 6 years. The age table of TPD4 is new in the 4th edition. **Answer: at the plane from 6 to 12 years, above it after 12.**
 
 > **TPD4:** "In children mandibular foramen is situated at a level lower than the occlusal plane of primary teeth. So, injection is made at a lower level and posteriorly." *(TPD4 Reference, p784)*
 
@@ -1002,7 +1002,7 @@ Centbucridine, ropivacaine, tetrodotoxin."""
             {
                 "title": "4. Jet Injectors",
                 "content": """### Principle *(TPD4 Reference, p786)*
-> "Jet-injection technology is based on the principle of using a mechanical energy source to create a release of pressure sufficient to push a dose of liquid medication through a very small orifice, creating a thin column of fluid with enough force that it can penetrate soft tissue into the subcutaneous tissue without a needle."
+> **Jet-injection technology:** "Jet-injection technology is based on the principle of using a mechanical energy source to create a release of pressure sufficient to push a dose of liquid medication through a very small orifice, creating a thin column of fluid with enough force that it can penetrate soft tissue into the subcutaneous tissue without a needle."
 
 **Believed advantages over needles:** fast and easy to use; little or no pain; less tissue damage; faster drug absorption at the injection site.
 
@@ -1075,7 +1075,7 @@ Also called the **intraligamentary injection (ILI)**.
 | **Asokan et al (2014)** | Needle gauge | Pain of penetration may be controlled with **thinner** needles |
 | **Baxter et al (2011)** | Buzzy: external cold and vibration | **Quick-acting** option for pain reduction |
 
-[NOTE] The evidence for VibraJect is divided: two studies against, one for. The Baxter study is dated 2011 in the text and 2009 in the reference list, where its title concerns adult venipuncture."""
+The evidence for VibraJect is divided: two studies against, one for. The Baxter study is dated 2011 in the text and 2009 in the reference list, where its title concerns adult venipuncture."""
             },
             {
                 "title": "8. High-Yield Viva Pearls & Rapid Review",
@@ -1179,7 +1179,7 @@ Also called the **intraligamentary injection (ILI)**.
 | Infection from contaminated solution | Infection |
 | Local irritation or tissue reaction | Broken needle; hematoma and sloughing; facial nerve paralysis; burning on injection |
 
-[NOTE] The 4th edition lists **syncope** under the **needle** both in the table (p788) and in Points to Remember (p789). The 3rd edition table put it under the solution *(TPD Reference, p725)*."""
+The 4th edition lists **syncope** under the **needle** both in the table (p788) and in Points to Remember (p789). The 3rd edition table put it under the solution *(TPD Reference, p725)*."""
             },
             {
                 "title": "2. Problems Special to Children",

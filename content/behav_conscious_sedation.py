@@ -46,7 +46,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) ASA classification for patient selection (*TPD4 p287*); (b) Monitoring during sedation; (c) Instructions to parents before sedation; (d) Objectives of relative analgesia (*TOP p174*).
 * **Brief Answers (2 Marks each):** (1) SOAPME; (2) Fasting before sedation; (3) Discharge criteria; (4) Capnography; (5) Day care anesthesia.
 
-### Definitions (quote word for word)
+### Definitions
 > **Conscious sedation (TPD4):** "A minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or nonpharmacological method or a combination thereof." *(TPD4 Reference, p270)*
 
 > **Conscious sedation (American Dental Association 1993) (TOP):** "a minimally depressed level of consciousness, that retains the patient's ability to maintain an airway independently and respond appropriately to physical stimulation and verbal command." *(TOP Reference, p161)*
@@ -203,7 +203,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | **Temperature** | May be elevated for the first 24 h; acetaminophen every 3-4 hours and fluids |
 | **Seek advice** | Vomiting beyond **4 h**; temperature beyond 24 h or above **101 degrees F**; difficulty in breathing; any other concern |
 
-[NOTE] TPD4 gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients."""
+TPD4 gives two fasting schedules: Table 22.1 allows clear liquids up to 2 hours before (ASA), while its parent sheet uses 4, 6 and 8 hours by age. Quote the page with the number. TOP p170 (for anesthesia): solids 6-8 h, clear liquids 2-3 h in healthy patients."""
             },
             {
                 "title": "6. Research Regarding Conscious Sedation",
@@ -220,7 +220,7 @@ Selection of patient - informed consent - instructions to parents - patient prep
 | Galeotti et al. | Inhalation conscious sedation is effective and safe **even in very young patients**; could reduce referrals to hospitals for general anesthesia (survey of 688 working sessions, *TPD4 p287*) |
 | Attri et al. | Safe and adequate sedative and analgesic medication makes painful and anxiety provoking situations tolerable |
 
-[NOTE] Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose."""
+Galeotti's finding in very young patients differs from the chapter's own contraindications of nitrous oxide, "poor attenders and very young children" and precooperative children *(TPD4 p276)*. **Answer:** nitrous oxide needs a child who can cooperate and breathe through the nose."""
             },
             {
                 "title": "7. High-Yield Viva Pearls & Rapid Review",
@@ -321,7 +321,7 @@ Produce a **quiescent patient** to ensure the best quality of care and help trai
             },
             {
                 "title": "3. Table 4.8: Routes and Agents",
-                "content": """*(TOP Reference, p162-163; read from page images)*
+                "content": """*(TOP Reference, p162-163)*
 
 | Route / agent (preparation) | Indications and benefits | Limitations and risks |
 | :--- | :--- | :--- |
@@ -445,7 +445,7 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
 | Hepatic disease - not bio-transformed anywhere in the body *(TPD4 p279)* | Respiration on CO2 drive; bleomycin therapy - pulmonary fibrosis *(TOP p166)* |
 | Epilepsy and other seizures - avoids stress *(TPD4 p279)* | Claustrophobia; severe behavior problems *(TOP p162)* |
 
-[NOTE] TPD4 lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
+TPD4 lists epilepsy as a special **indication**; TOP p164 lists epilepsy among the **contraindications** of conscious sedation. Keep both with the tag.
 
 | Advantages (TPD4 p277-278) | Disadvantages (TPD4 p278) |
 | :--- | :--- |
@@ -455,7 +455,7 @@ Set the flow rate to the patient's volume, which increases with anxiety (TOP pri
             },
             {
                 "title": "3. Procedure of Administration, Step by Step",
-                "content": """### Steps *(TPD4 p276, flow chart read from page image)*
+                "content": """### Steps *(TPD4 p276)*
 1. Thorough inspection of equipment.
 2. Place the mask over the nose.
 3. Fill the bag with **100% oxygen** and deliver to the patient for **2-3 minutes**.
@@ -477,7 +477,7 @@ Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p17
             },
             {
                 "title": "4. Planes of Sedation and Clinical Signs",
-                "content": """### Planes *(TOP p165-166; read from page images)*
+                "content": """### Planes *(TOP p165-166)*
 | Plane | N2O | Features |
 | :--- | :--- | :--- |
 | **I. Moderate sedation and analgesia** | **5-25%** (95-75% oxygen) | Dizziness; tingling in fingers, toes, cheeks, tongue, back, head or chest; marked relaxation; raised pain threshold; less fear and anxiety; hearing and vision impaired, but pupils normal and contract to light; perioral musculature relaxed. Suggest a floating, light feeling |
@@ -496,7 +496,7 @@ Equipment: Quantiflex machine *(TOP p164)*; colored fragrant nose tips *(TOP p17
 * **Subjective symptoms** (head, abdomen, fingers, toes, overall): How do you feel? Do you feel different? How does your head feel? How do your fingers feel?
 * **Psychomotor effects** *(TPD4 p277)*: child draws four figures of the **Bender Visual Motor Gestalt Test** before and 5 minutes after; shows visiomotor capacity.
 
-### Beery Criteria for the Figures *(TPD4 p277, Fig. 22.7 read from page image)*
+### Beery Criteria for the Figures *(TPD4 p277, Fig. 22.7)*
 | Figure | Correct if |
 | :--- | :--- |
 | Triangle | Three clearly defined sides; one corner higher than others |
@@ -624,7 +624,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 | **Barbiturates** | Methohexital, pentobarbital (thiopental in Table 22.2) |
 | **Others** | Chloral hydrate, propofol, dexmedetomidine, ketamine, nitrous oxide |
 
-[WARNING] Doses are quoted as printed for study; check a current formulary before any clinical use (extra)."""
+Doses are quoted as printed for study; check a current formulary before any clinical use (extra)."""
             },
             {
                 "title": "2. Opioids",
@@ -636,7 +636,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 | **Meperidine (Demerol)** | 3 to 4 min IV; 10 to 15 min IM | 15 min IV; 45 min IM | 2 to 4 h | One-tenth as potent as morphine; synthetic, atropine-like; large doses - tachycardia, tremors, twitching, seizures |
 | **Fentanyl (Sublimaze)** | 30 s IV; 5 to 10 min IM | 10 min IV; 30 to 45 min IM | 30 to 60 min | 100 times more potent than morphine; no histamine release; suppresses stress response; **stiff chest syndrome** at 2 to 10 microgram/kg or higher given rapidly IV; blunts response to hypoxia and hypercarbia |
 
-*(TPD4 p279; the text and Table 22.2 give slightly different onset and peak times - see the table in section 6.)*"""
+*(TPD4 p279; the text and Table 22.2 give slightly different onset and peak times - see "Table 22.2: Summary of IV Drugs".)*"""
             },
             {
                 "title": "3. Benzodiazepines",
@@ -656,7 +656,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 | **Oral** | **0.5 to 0.75 mg/kg** | Tablet 60 min before; mixture 20 to 30 min before; peak 30 min | Sweetened mixture by cup or needleless syringe into the retromolar area; portal circulation lowers bioavailability |
 | **Intranasal** | **0.2 to 0.4 mg/kg** | Effect within 5 min; onset 10-15 min | Volume limited (cough, sneeze); burning, bitter taste, occasional respiratory depression; not with copious secretions or URTI; hospital environment |
 | **Rectal** | **0.3 to 0.4 mg/kg**, max **10 mg**, under 25 kg | About 10 min before | Agitation, restlessness, disorientation, low oxygen, nausea; ethical concern in some countries; may need hospital setup |
-| **IV** | See section 6 | Fast | Few studies in children; **Angry Child Syndrome** (paradoxical excitement) |"""
+| **IV** | See Table 22.2 | Fast | Few studies in children; **Angry Child Syndrome** (paradoxical excitement) |"""
             },
             {
                 "title": "4. Barbiturates and Chloral Hydrate",
@@ -679,7 +679,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
                 "title": "5. Propofol, Dexmedetomidine and Ketamine",
                 "content": """| Drug | Nature | Dose and action | Points |
 | :--- | :--- | :--- | :--- |
-| **Propofol (Diprivan)** | 2,6 di-isopropophenol; "milk of amnesia" | See section 6 | Sedative dose close to anesthetic dose; Veerkamp et al. 1997 - extractions in nursing bottle caries, given by an anesthetist; further evidence needed; overdose deaths reported |
+| **Propofol (Diprivan)** | 2,6 di-isopropophenol; "milk of amnesia" | See Table 22.2 | Sedative dose close to anesthetic dose; Veerkamp et al. 1997 - extractions in nursing bottle caries, given by an anesthetist; further evidence needed; overdose deaths reported |
 | **Dexmedetomidine (Precedex)** | S-enantiomer of medetomidine; selective, potent alpha-2 adrenergic agonist with a short duration of action | IV **0.2 to 0.7 mcg/kg/h** | Sedative, analgesic, anxiolytic; patient arousable, talks, then returns to sleep; respiration maintained |
 | **Ketamine** | Phencyclidine derivative; first synthesized by Calvin Stevens (Parke-Davis); FDA approval 1970 | IV **1 mg/kg**: sedation in 2 min, lasts 15 to 30 min | **Dissociative anesthesia** between cortical and limbic systems; nystagmus, blank stare; cardiovascular stability, muscle tone and airway reflexes kept |
 
@@ -718,7 +718,7 @@ At the end, nitrous oxide escapes into the alveoli so rapidly that the oxygen pr
 
 **Reversal column:** benzodiazepines - flumazenil 0.2 mg over 15 seconds, may repeat at 1 min; opioids - naloxone 0.4 mg, then 0.1-0.2 mg every 2-3 min. None is given for the others.
 
-[WARNING] Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg."""
+Extra, not in the book: the adult midazolam maximum of "2 mg/kg" is quoted as printed (p283) and is far too high; the same row gives an average total of 5 mg, and 0.2 mg/kg for the elderly. Titrate in 1 to 2.5 mg steps; do not use 2 mg/kg."""
             },
             {
                 "title": "7. Research on Midazolam",
@@ -920,7 +920,7 @@ Keep flumazenil immediately available whenever a benzodiazepine is used *(TPD4 p
 * **Short Notes (5 Marks each):** (a) Drugs used for premedication (*TPD4 p287; TOP p174*); (b) Pediatric considerations for general anesthesia (*TOP p174*); (c) Day care anesthesia; (d) Conscious sedation versus general anesthesia.
 * **Brief Answers (2 Marks each):** (1) Absolute contraindications of thiopental (*TOP p174*); (2) STATICS; (3) Preoxygenation; (4) NPO instructions; (5) Mallampati classification.
 
-[NOTE] This topic is from TOP Reference 4.4. TPD4 Reference has a separate chapter on general anesthesia (Ch 68), covered in a later batch of this portal.
+This topic is from TOP 4.4. TPD4 has a chapter of its own on general anesthesia (Ch 68): see **General Anesthesia in Children** and the topics after it.
 
 ### Indications *(TOP p167)*
 1. Patients with certain physical, mental or medically compromising condition.
@@ -963,7 +963,7 @@ Also called day care, office or ambulatory anesthesia. **ASA I or II**, OPD basi
 | **Renal** | Lower glomerular filtration rate | Delicate fluid electrolyte balance |
 | **Others** | Bleeding disorders; GIT reflux; endocrine and metabolic disorders | Rule out before anesthesia |
 
-### Table 4.11: Normal Paediatric Vital Signs *(TOP p169; read from page image)*
+### Table 4.11: Normal Paediatric Vital Signs *(TOP p169)*
 | Age | Heart rate | Blood pressure | Respiratory rate | Tidal volume |
 | :--- | :--- | :--- | :--- | :--- |
 | 3 years | 101 +/- 15 | 100/67 +/- 25/23 | 24 +/- 6 | 112 |
@@ -1003,14 +1003,14 @@ Also called day care, office or ambulatory anesthesia. **ASA I or II**, OPD basi
 | **Sedatives** | Benzodiazepines, barbiturates; chloral hydrate and meperidine most common oral agents (Davis 1988); midazolam | Barbiturates and opioids cause nausea and vomiting; contraindicated in renal and hepatic impairment |
 | **Anti-emetics** | Hydroxyzine (Vistaril) or metoclopramide | Only if prone to vomiting or sedatives were added; also reduce anxiety and tension |
 
-### Guidelines for Premedication (Steward, 1983) *(TOP p170; read from page image)*
+### Guidelines for Premedication (Steward, 1983) *(TOP p170)*
 | Age | Premedication |
 | :--- | :--- |
 | Infants under 1 year | Atropine **0.02 mg/kg** - IV at anesthesia, or IM 30 minutes before |
 | Healthy, 1-3 years | Atropine **0.02 mg/kg** - IV at anesthesia, or IM 30 minutes before |
 | Healthy, over 3 years | Optimal psychological management; if indicated add diazepam suspension, printed as **4 mg/kg**; atropine 0.02 mg/kg as above |
 
-[WARNING] The diazepam figure is quoted as printed in TOP p170. It is far above usual pediatric doses and is probably a misprint (extra); do not use it clinically.
+The diazepam figure is quoted as printed in TOP p170. It is far above usual pediatric doses and is probably a misprint (extra); do not use it clinically.
 
 ### Other Conditions Where Sedation Helps *(TOP p170)*
 Congestive heart disease (less oxygen consumption and cardiovascular demand); intracranial vascular malformations (prevents dangerous hypertension); mental retardation (difficult induction; let parents accompany)."""

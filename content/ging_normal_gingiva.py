@@ -204,7 +204,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Child versus Adult",
-                "content": """*(TPD4 p737; read from the page image)*
+                "content": """*(TPD4 p737)*
 
 | Characteristic | Children | Adult |
 | :--- | :--- | :--- |

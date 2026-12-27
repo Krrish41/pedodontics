@@ -46,7 +46,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Theories as Given in TOP Reference",
-                "content": """TPD4's account is in the Chapter 38 topic 'Theories of Dental Caries'. TOP groups them differently and adds details *(TOP Reference, p192-193; read from page image)*.
+                "content": """TPD4's account is in the Chapter 38 topic 'Theories of Dental Caries'. TOP groups them differently and adds details *(TOP Reference, p192-193)*.
 
 | Group | Theory | What TOP adds |
 | :--- | :--- | :--- |
@@ -82,7 +82,7 @@ CHAPTERS = [
 ### Remineralization *(p194)*
 * Reversal if the pH is **neutral** with enough calcium and phosphate: neutrality is reached by **buffering**, or calcium and phosphate inhibit dissolution through the **common ion effect**. Partly dissolved crystals are rebuilt.
 
-### Cycle by pH *(McIntyre et al 1998; TOP p194; read from page image)*
+### Cycle by pH *(McIntyre et al 1998; TOP p194)*
 | pH | Event |
 | :--- | :--- |
 | **6.8 to 6.0** | Hydrogen ions react with phosphate ions in saliva and plaque |
@@ -149,7 +149,7 @@ Cariogenicity varies with **frequency of ingestion, physical form, chemical comp
 * **Post-eruptive maturation:** the erupted tooth is not fully mature; saliva helps it become less prone to caries.
 * Calcium and phosphate exist as **ultrafilterable** (can precipitate) and **non-ultrafilterable** (bound to statherin and proline-rich proteins, which block crystal growth).
 
-### Table 5.5: Mechanisms of Salivary Factors *(p198; read from page image)*
+### Table 5.5: Mechanisms of Salivary Factors *(p198)*
 | Factor | Mineralization | Bacteria | Aggregation or adherence | pH |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bicarbonate** | - | - | - | Main buffer in saliva |
@@ -262,7 +262,7 @@ Cariogenicity varies with **frequency of ingestion, physical form, chemical comp
 * **Short Notes (5 Marks each):** (a) High risk versus low risk child (*TOP p202*); (b) Uses of caries risk assessment; (c) Ideal requirements of a caries activity test.
 * **Brief Answers (2 Marks each):** (1) Caries activity versus caries susceptibility; (2) Risk factor versus risk indicator; (3) Most and least susceptible teeth (*TOP p202*); (4) Beck's risk model; (5) Prediction model.
 
-### Definitions (quote word for word)
+### Definitions
 > **Caries risk assessment:** "Caries risk assessment can be defined as a procedure to predict future caries development before the clinical onset of the disease." *(TPD4 Reference, p525)*
 
 > **Caries activity test:** "Caries activity test are defined as tests that estimate the actual state of disease activity (progression/regression)." *(TPD4 Reference, p525)*
@@ -271,7 +271,7 @@ Cariogenicity varies with **frequency of ingestion, physical form, chemical comp
 
 > **Risk indicator:** "Risk indicator is a factor or circumstance that is indirectly associated with the disease like socioeconomic factors and epidemiologic factors." *(TPD4 Reference, p525)*
 
-> **Caries susceptibility and activity (TOP):** "Caries susceptibility refers to the number of new lesions that may develop in an individual over a period of time while caries activity suggests the number of lesions that an individual has at the time of recording (new and old)." *(TOP Reference, p201; read from page image)*
+> **Caries susceptibility and activity (TOP):** "Caries susceptibility refers to the number of new lesions that may develop in an individual over a period of time while caries activity suggests the number of lesions that an individual has at the time of recording (new and old)." *(TOP Reference, p201)*
 
 > **Caries-risk assessment (AAPD):** "Caries-risk assessment is the determination of the likelihood of the increased incidence of caries (ie, new cavitated or incipient lesions) during a certain time period or the likelihood that there will be a change in the size or activity of lesions already present." *(AAPD Guideline, p2)*"""
             },
@@ -308,7 +308,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
             },
             {
                 "title": "3. Risk Factors in Children",
-                "content": """### Fig. 39.1: 'Nonexclusive' Contributory Disease Model *(TPD4 Reference, p526; read from page image)*
+                "content": """### Fig. 39.1: 'Nonexclusive' Contributory Disease Model *(TPD4 Reference, p526)*
 | Branch | Factors |
 | :--- | :--- |
 | **Infectious agent** | S. mutans (serotype, quantity); others: lactobacilli, Actinomyces, other streptococci |
@@ -319,7 +319,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
 | | **Socioeconomic status, fluoride exposures, dental visit frequency, cultural practices** |
 | | **Other:** xerostomia, antibiotics, orthodontic appliances |
 
-### Table 5.6: High and Low Risk Child *(TOP Reference, p200; read from page image)*
+### Table 5.6: High and Low Risk Child *(TOP Reference, p200)*
 | History | High risk child | Low risk child |
 | :--- | :--- | :--- |
 | **Social** | Low socioeconomic status; high caries in siblings; poor dental awareness; low motivation | Middle or upper class; low caries in siblings; conscious of dental health; high motivation |
@@ -333,7 +333,7 @@ Sound theoretical basis; simple; easy to perform; inexpensive; little time for t
             },
             {
                 "title": "4. Caries Susceptibility of Teeth and Surfaces",
-                "content": """Descending order *(TOP Reference, p201; read from page image)*:
+                "content": """Descending order *(TOP Reference, p201)*:
 
 | Dentition | Most to least susceptible |
 | :--- | :--- |
@@ -428,7 +428,7 @@ Susceptibility varies between individuals, between teeth and between surfaces.""
 
 **Screening variant:** wooden spatulas contaminated with saliva are pressed directly on selective agar; colonies on a set area are counted. No transport, dilution or plating.
 
-### 2. Chair-side Method: Strip Mutans (Dentocult SM) *(p527; flowchart read from page image)*
+### 2. Chair-side Method: Strip Mutans (Dentocult SM) *(p527)*
 **Basis:** mutans streptococci grow on **hard surfaces**, in a selective broth of **high sucrose with bacitracin**.
 **Kit:** test strips, bacitracin discs, tubes with broth, paraffin, standard chart.
 
@@ -445,7 +445,7 @@ Susceptibility varies between individuals, between teeth and between surfaces.""
             },
             {
                 "title": "3. Mutans Streptococci: Selective and Adherence Methods",
-                "content": """### 4. Selective Method (Kristoffersson and Bratthall) *(TPD4 Reference, p527; flowchart read from page image)*
+                "content": """### 4. Selective Method (Kristoffersson and Bratthall) *(TPD4 Reference, p527)*
 Shows mutans at **specific sites**. Equipment: sterile toothpicks, Ringer solution, platinum loop, mitis-salivarius agar with **sulphadimetine**, incubator.
 
 1. Collect plaque from the **gingival third of the buccal** surface; insert toothpicks into the approximal spaces.
@@ -490,7 +490,7 @@ All rest on one fact: **bacitracin inhibits all other oral streptococci except m
 * Estimates **acidogenic and aciduric** bacteria by colonies on **LBS agar (Rogosa)**. Count is higher in the **early morning before breakfast and brushing** *(TPD4 p528)*.
 * **Equipment:** saliva-collecting bottles, paraffin, two 9-mL tubes of saline, two agar plates, two bent glass rods, incubating facilities, Quebec counter, pipettes.
 
-### Laboratory Method *(TPD4 p528; flowchart read from page image)*
+### Laboratory Method *(TPD4 p528)*
 1. Obtain saliva by chewing paraffin.
 2. Shake with **glass beads** to break up aggregates.
 3. Mix with buffer; **1 mL** of the **10^-2 and 10^-3** dilutions with **10 mL melted SL-agar**.
@@ -587,7 +587,8 @@ TOP: more than **10,000 CFU/ml high**, less than **1000 low** *(p201)*.
 * **Short Notes (5 Marks each):** (a) Snyder test (*TPD4 questionnaire, p533*); (b) Reductase test and its color changes (*TPD4 p533*); (c) Salivary buffer capacity test (*TPD4 p533*).
 * **Brief Answers (2 Marks each):** (1) Alban test; (2) Swab test; (3) Dentobuff; (4) Bromcresol green; (5) Diazoresorcinol.
 
-The best evaluated caries activity tests are **Snyder, Alban, Reductase and Swab** *(TPD4 Reference, p533)*."""
+### Best Evaluated Tests *(TPD4 p533)*
+The best evaluated caries activity tests are **Snyder, Alban, Reductase and Swab**."""
             },
             {
                 "title": "2. Snyder Test",
@@ -596,7 +597,7 @@ Measures the ability of salivary microorganisms to form **organic acids** from c
 
 **Equipment:** saliva-collecting bottles, paraffin, tube of Snyder glucose agar with bromcresol green, pipettes, incubator.
 
-### Procedure *(flowchart read from page image)*
+### Procedure
 1. Collect saliva **before breakfast** by chewing paraffin.
 2. Melt a tube of Snyder glucose agar and cool to **50 C**.
 3. Shake the saliva vigorously for **3 minutes**.
@@ -613,7 +614,7 @@ Measures the ability of salivary microorganisms to form **organic acids** from c
             },
             {
                 "title": "3. Alban, Swab and Reductase Tests",
-                "content": """### Alban Test *(TPD4 Reference, p529; flowchart read from page image)*
+                "content": """### Alban Test *(TPD4 Reference, p529)*
 A **simplified substitute for the Snyder test**: simple, cost effective, motivational.
 
 1. **60 g** of Snyder test agar in **1 liter** of water.
@@ -643,7 +644,7 @@ A **simplified substitute for the Snyder test**: simple, cost effective, motivat
 | **4.5-4.6** | Slightly active |
 | **Over 4.6** | Inactive |
 
-### Reductase Test *(p529; flowchart read from page image)*
+### Reductase Test *(p529)*
 Measures the activity of the **reductase enzyme** of salivary bacteria: the rate at which **diazoresorcinol** changes from **blue to red to colorless**. Kit: **Treatex** (CW Erwin and Co.).
 
 1. Chew flavored paraffin; expectorate into the calibrated tube.
@@ -667,7 +668,7 @@ Measures the activity of the **reductase enzyme** of salivary bacteria: the rate
 * **Measures** the milliliters of acid needed to lower saliva through an arbitrary interval such as **pH 7.0 to 6.0**, or acid or base to bring color indicators to their end point.
 * **Equipment:** pH meter and titration equipment, **0.05 N lactic acid, 0.05 N base**, paraffin, sterile glass jars with a small amount of **oil**.
 
-### Laboratory Method *(p530; flowchart read from page image)*
+### Laboratory Method *(p530)*
 1. Collect **10 mL** (printed 10 mm) of stimulated saliva **under oil**, at least **1 hour after eating**.
 2. Measure **5 mL** into a beaker.
 3. Correct the pH meter to room temperature; adjust saliva to **pH 7.0** with lactic acid or base.
@@ -777,7 +778,7 @@ Measures the activity of the **reductase enzyme** of salivary bacteria: the rate
 
 **Reading it:** bigger green is better; small green = low chance of avoiding caries = **high risk**. For the other sectors, smaller is better. It shows high, intermediate or low risk, the responsible factors, and where action will have the best effect. It **expresses caries risk only**.
 
-### Example in the Book *(Fig. 39.2, p531; read from page image)*
+### Example in the Book *(Fig. 39.2, p531)*
 Green 56%, diet 9%, bacteria 18%, susceptibility 9%, circumstances 9%."""
             },
             {
@@ -889,7 +890,7 @@ Affordable; user-friendly; easy to understand; motivates the patient; supports c
             },
             {
                 "title": "3. Current AAPD Forms (2022 Revision)",
-                "content": """Supplement to the textbooks *(AAPD Guideline, p1-3; forms read from page image)*. Assessment starts with the **age 1 visit**.
+                "content": """Supplement to the textbooks *(AAPD Guideline, p1-3)*. Assessment starts with the **age 1 visit**.
 
 **Why assess?** It treats the **disease process** instead of its outcome; explains the factors for the patient; individualizes preventive and restorative treatment and its frequency; anticipates progression or stabilization *(p1)*.
 

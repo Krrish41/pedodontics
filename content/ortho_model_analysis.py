@@ -88,7 +88,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Types",
-                "content": """**Definition** *(TPD4 Reference, p436)*: "Model analysis can be defined as the study of maxillary and mandibular arches in all the three planes of space (sagittal, vertical, transverse) and is a valuable tool in orthodontic diagnosis and treatment planning."
+                "content": """> **Model analysis:** "Model analysis can be defined as the study of maxillary and mandibular arches in all the three planes of space (sagittal, vertical, transverse) and is a valuable tool in orthodontic diagnosis and treatment planning." *(TPD4 Reference, p436)*
 
 * Shows the occlusion from all aspects; allows measurement of teeth, dental arches and basal bone for **space analysis**.
 * Main advantage over other aids: a **three-dimensional view**.
@@ -113,7 +113,7 @@ The primary dentition column is new in the 4th edition."""
 
 **Uses** *(p436)*: is the arch narrow or normal; is lateral expansion needed; how much expansion is possible at premolars and molars.
 
-**Procedure** *(flow chart, p437; read from the page image)*
+**Procedure** *(flow chart, p437)*
 
 | Step | Value | How |
 | :--- | :--- | :--- |
@@ -230,7 +230,7 @@ SI = **32 mm**, MPV = **36 mm**, MMV = **46 mm**.
             },
             {
                 "title": "2. Arch Perimeter Analysis: Procedure",
-                "content": """An **upper arch** analysis of the difference between basal bone and tooth material *(TPD4 Reference, p438; flow chart read from the page image)*. It gives the extent of the discrepancy.
+                "content": """An **upper arch** analysis of the difference between basal bone and tooth material *(TPD4 Reference, p438)*. It gives the extent of the discrepancy.
 
 1. **Tooth material:** add the mesiodistal widths of all teeth from **second premolar to second premolar** (54321/12345).
 2. **Arch perimeter:** lay a **brass wire** from the buccal line angle of one upper first permanent molar, along the premolar contacts and through the **incisive papilla** on an imaginary repositioned arch form, through the opposite premolars, to the mesiobuccal line angle of the other first molar.
@@ -254,7 +254,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
                 "title": "4. Ashley Howe's Analysis: Idea and Procedure",
                 "content": """**Idea** *(TPD4 Reference, p439)*: crowding is not only due to tooth size but also to an inadequate **apical base**: a deficiency in arch **width** rather than arch length. He devised a formula to see whether the **apical base** can accommodate the teeth: he related the total width of the **12 teeth anterior to the second molars** to the arch width at the first premolars. Done in **both arches**.
 
-**Procedure** *(flow chart, p439-440; read from the page image)*
+**Procedure** *(flow chart, p439-440)*
 
 | Measure | How |
 | :--- | :--- |
@@ -357,7 +357,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
             },
             {
                 "title": "2. Bolton's Analysis: Procedure",
-                "content": """Also called **Bolton's tooth size ratio analysis** *(TPD4 Reference, p438-439; flow chart read from the page image)*. He studied the interarch effects of tooth size discrepancy. An average proportion between upper and lower teeth creates a normal **overjet and overbite**.
+                "content": """Also called **Bolton's tooth size ratio analysis** *(TPD4 Reference, p438-439)*. He studied the interarch effects of tooth size discrepancy. An average proportion between upper and lower teeth creates a normal **overjet and overbite**.
 
 1. **Sum of mandibular 12** and **sum of maxillary 12:** all teeth mesial to the second permanent molars.
 2. **Overall ratio = mandibular 12 / maxillary 12 x 100**
@@ -399,7 +399,7 @@ Tooth material more than space: **crowding**. Less: **spacing**.
             },
             {
                 "title": "5. Peck and Peck Index",
-                "content": """*(TPD4 Reference, p440; flow chart read from the page image)*
+                "content": """*(TPD4 Reference, p440)*
 
 * Done on the **lower arch**. Persons with ideal incisor alignment had a smaller mesiodistal and a comparatively larger labiolingual width than persons with crowding.
 * Measure each lower incisor: mesiodistal (**MD**) and labiolingual or faciolingual (**LL/FL**) width.
@@ -504,7 +504,7 @@ TOP gives the same proportion as its radiographic method *(TOP Reference, p395)*
             },
             {
                 "title": "3. Hixon and Oldfather's Method",
-                "content": """*(TPD4 Reference, p440; flow chart read from the page image)*
+                "content": """*(TPD4 Reference, p440)*
 
 1. Mesiodistal widths of the mandibular **central and lateral incisor** from the cast.
 2. Width of the **premolars** from periapical radiographs, **paralleling technique**.
@@ -515,7 +515,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
             },
             {
                 "title": "4. Nance Carey's Analysis",
-                "content": """*(TPD4 Reference, p440; flow chart read from the page image)*
+                "content": """*(TPD4 Reference, p440)*
 
 1. Measure the mesiodistal width of the **erupted** permanent teeth.
 2. Measure each **unerupted** canine and premolar on **IOPA** radiographs.
@@ -525,7 +525,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
             },
             {
                 "title": "5. Tanaka-Johnston Analysis (1974)",
-                "content": """*(TPD4 Reference, p443-444; flow chart read from the page image)*
+                "content": """*(TPD4 Reference, p443-444)*
 
 1. From one first permanent molar to the other, measure the arch in **segments** over the contact points.
 2. Add them: **total arch circumference**.
@@ -659,7 +659,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
                 "title": "2. Principle and Procedure",
                 "content": """**Principle** *(TPD4 Reference, p441)*: there is a high correlation between the sizes of different teeth in the same individual, so the teeth present predict the unerupted ones.
 
-**Procedure** *(flow chart, p441; read from the page image)*
+**Procedure** *(flow chart, p441)*
 
 1. Measure the mesiodistal width of the **mandibular incisors**.
 2. **Lower space:** distal of the **aligned** lateral incisor to mesial of the first permanent molar.
@@ -681,7 +681,7 @@ The chart is not printed in TPD4 Reference. It is in TOP *(TOP Reference, p395)*
             },
             {
                 "title": "4. Mandibular Canine and Premolars (Table 34.1 A)",
-                "content": """*(TPD4 Reference, p442; checked on the page image.)* The top row is the sum of the four **mandibular** incisors in mm; the first column is the probability level.
+                "content": """*(TPD4 Reference, p442.)* The top row is the sum of the four **mandibular** incisors in mm; the first column is the probability level.
 
 **Males**
 

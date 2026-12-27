@@ -39,7 +39,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and History",
-                "content": """> **LASER** "is an acronym for Light Amplification by Stimulated Emission of Radiation." *(TPD4 p1003)*
+                "content": """> **LASER:** "is an acronym for Light Amplification by Stimulated Emission of Radiation." *(TPD4 p1003)*
 
 | Who | When | Contribution |
 | :--- | :--- | :--- |
@@ -361,7 +361,7 @@ CHAPTERS = [
 | KTP **532 nm** | Er:YAG **2,940 nm** |
 | Red nonsurgical **635 nm** | CO2 **10,600 nm** |
 
-**[NOTE]** The p1009 list puts Nd:YAG under visible light, but p1010 of the same chapter places its 1,064 nm in the near-infrared **invisible** part. Write invisible. Likewise the red nonsurgical 635 nm beam does not fit "less than about 450 nm" for soft lasers; the book gives both."""
+The p1009 list puts Nd:YAG under visible light, but p1010 of the same chapter places its 1,064 nm in the near-infrared **invisible** part. Write invisible. Likewise the red nonsurgical 635 nm beam does not fit "less than about 450 nm" for soft lasers; the book gives both."""
             },
             {
                 "title": "3. Lasers and Their Properties (Table)",

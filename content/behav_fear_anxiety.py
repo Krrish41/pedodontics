@@ -41,7 +41,7 @@ CHAPTERS = [
 * **Short Notes (5 Marks each):** (a) Types of cry seen in children in the dental clinic; (b) Emotional development in children; (c) Development of anger.
 * **Brief Answers (2 Marks each):** (1) What is the emotion present at birth? (*TOP p145*); (2) What are the different types of cries? (*TOP p145*); (3) How does a two year old boy express his anger? (*TOP p145*); (4) What is a compensatory cry? (5) Name four effects of emotions on children.
 
-### Definitions (quote word for word)
+### Definitions
 > **Emotion (TPD4):** "Defined as an expression of readiness to establish, maintain, or change one's relation to the environment on a matter of personal importance. It is a conscious mental reaction subjectively experienced as a strong feeling usually directed toward a specific object and typically accompanied by physiological and behavioral changes in the body." *(TPD4 Reference, p233)*
 
 > **Emotion (TOP):** "Emotion is a state of mental excitement characterised by physiological, behavioural changes and alterations of feelings." *(TOP Reference, p137)*
@@ -57,7 +57,7 @@ Emotional expressiveness through bodily movements, facial expressions and vocali
 * As emotion subsides, the **parasympathetic** energy conserving system returns the body to normal.
 * Hypothalamus and other parts directly influence muscles and organs; indirectly adrenal hormones prepare for **fight or flight**.
 
-### Table 4.5: Different Emotions at Different Stages of Life *(TOP Reference, p138; read from page image)*
+### Table 4.5: Different Emotions at Different Stages of Life *(TOP Reference, p138)*
 | Infancy | Maturity | Mature emotions | Old age |
 | :--- | :--- | :--- | :--- |
 | Distress | Anxiety | - | Grief |
@@ -88,7 +88,7 @@ Emotional expressiveness through bodily movements, facial expressions and vocali
 | School years | Pressure helps him outgrow crying; decreases rapidly; till 15 years crying very seldom |
 | Young adult | Limited quiet crying in private, for grief or other intense emotions |
 
-### Types of Cry (Elsbach, 1963) *(TOP Reference, p137-138; read from page image)*
+### Types of Cry (Elsbach, 1963) *(TOP Reference, p137-138)*
 The different cries can be an asset in diagnosing the behaviour of a child.
 
 | Cry | Features | Why it matters |
@@ -188,7 +188,7 @@ Outburst caused by the child's **lack of skill in handling the situation**; infa
 * **Short Notes (5 Marks each):** (a) Objective and subjective fear; (b) Fear-related emotional patterns; (c) Types of anxiety; (d) Phobia in childhood.
 * **Brief Answers (2 Marks each):** (1) Define fear (TOP p145); (2) What is imitative fear? (TOP p145); (3) Difference between anxiety and phobia (TOP p145); (4) Define dental phobia; (5) What is free-floating anxiety?
 
-### Definitions (quote word for word)
+### Definitions
 > **Fear (Dorland Medical Dictionary):** "The unpleasant emotional state consisting of psychological and psychophysiological responses to a real external threat or danger including agitation, alertness, tension, and mobilization of the alarmed reaction." *(TPD4 Reference, p233)*
 
 > **Fear (Delbridge):** "It is defined as a painful feeling of impending danger, evil, trouble, etc." *(TPD4 Reference, p233)*
@@ -267,7 +267,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
 | Late schooler | By 9, bodily injury; failure, not being liked, competition, punishment; crowds, heights |
 | Adolescent | Social rejection, performance (peer pressure, academics) |
 
-### Table 19.1: Fears Corresponding to Age *(TPD4 Reference, p237; read from page image)*
+### Table 19.1: Fears Corresponding to Age *(TPD4 Reference, p237)*
 | 0-2 years | 2-4 years | 4-7 years | 8-10 years | 11-13 years |
 | :--- | :--- | :--- | :--- | :--- |
 | Strangers, loud noises, loss of support, strange objects | Being alone, darkness, animals | Environmental threats, imaginary creatures, animals, frightening movies | Animals, burglar, personal harm / harm others | Animals, personal harm / harm others, separation from parents |
@@ -455,7 +455,7 @@ Despite revolutionary techniques, anxiety and fear towards dentistry have stayed
                 "content": """### Approaches *(TPD4 Reference, p237)*
 Informative, psychotherapeutic, modeling, behavioral, cognitive and hypnotic approaches. Procedures that enhance **control**: giving choices, helping within treatment or manipulating dental objects, acknowledging the child's experience; many small choices make the child believe his thoughts matter, enhancing coping. Detailed in Chapter 21.
 
-### Table 19.2: Behavior Management Strategies *(TPD4 Reference, p237; read from page image)*
+### Table 19.2: Behavior Management Strategies *(TPD4 Reference, p237)*
 | Primary prevention | Secondary prevention | Tertiary behavioral treatment strategies | Pharmacologic management strategies |
 | :--- | :--- | :--- | :--- |
 | *Based on environment* | *Behavioral treatment of fearful children* | *Behavioral treatment of anxious children* | *Behavioral treatment of uncooperative / handicapped children* |

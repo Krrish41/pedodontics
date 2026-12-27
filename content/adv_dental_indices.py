@@ -43,15 +43,15 @@ CHAPTERS = [
                 "title": "2. Definitions",
                 "content": """*(TPD4 p1094)*
 
-> **Russell AL:** "An index is a graduated, numerical scale having upper and lower limits, with scores on the scale corresponding to specific criteria, which is designed to permit and facilitate comparison with other population classified by the same criteria and methods"
+> **Index (Russell AL):** "An index is a graduated, numerical scale having upper and lower limits, with scores on the scale corresponding to specific criteria, which is designed to permit and facilitate comparison with other population classified by the same criteria and methods"
 
-> **Irving Glickman:** "Epidemiological indices are attempts to quantitative clinical conditions on a graduated scale, thereby facilitating comparison among populations examined by the same criteria and methods"
+> **Epidemiological indices (Irving Glickman):** "Epidemiological indices are attempts to quantitative clinical conditions on a graduated scale, thereby facilitating comparison among populations examined by the same criteria and methods"
 
-> **Esther M Wilkins:** "An index is an expression of clinical observations in numeric values. It is used to describe the status of the individual or group with respect to a condition being measured."
+> **Index (Esther M Wilkins):** "An index is an expression of clinical observations in numeric values. It is used to describe the status of the individual or group with respect to a condition being measured."
 
 Wilkins adds that a numeric scale and a standard method give a score **more consistent and less subjective** than a word description.
 
-> **George P Barnes:** "Oral indices are essentially sets of values, usually numerical with maximum and minimum limits, used to describe variables or specific conditions on a graduated scale, which use the same criteria and method to compare a specific variable in individuals, samples or populations with that same variable as is found in other individuals, samples or population"
+> **Oral indices (George P Barnes):** "Oral indices are essentially sets of values, usually numerical with maximum and minimum limits, used to describe variables or specific conditions on a graduated scale, which use the same criteria and method to compare a specific variable in individuals, samples or populations with that same variable as is found in other individuals, samples or population"
 
 (The book spells Russell as "Russel".)"""
             },
@@ -98,7 +98,7 @@ Wilkins adds that a numeric scale and a standard method give a score **more cons
             },
             {
                 "title": "6. Indices for Dental Fluorosis",
-                "content": """> **Dental fluorosis** "is a hypoplasia or hypomineralization of tooth enamel or dentin produced by the chronic ingestion of excessive amounts of fluoride during the period when teeth are developing." *(TPD4 p1098)*
+                "content": """> **Dental fluorosis:** "is a hypoplasia or hypomineralization of tooth enamel or dentin produced by the chronic ingestion of excessive amounts of fluoride during the period when teeth are developing." *(TPD4 p1098)*
 
 It ranges from barely visible whitish striations to **confluent pitting** and dark brown to black staining.
 
@@ -202,7 +202,7 @@ Their scores are in the Fluorides chapter of this portal."""
 | **2** | More than 1/3, not more than 2/3 | Supragingival 1/3 to 2/3, and/or flecks of subgingival calculus |
 | **3** | More than 2/3 | Supragingival more than 2/3, and/or continuous heavy band of subgingival calculus |
 
-**[NOTE]** The calculus table prints **4** for the last grade *(p1096)*. Its own picture and the maximum of 36 points (12 surfaces x 3) show it should be **3** (extra).
+The calculus table prints **4** for the last grade *(p1096)*. Its own picture and the maximum of 36 points (12 surfaces x 3) show it should be **3** (extra).
 
 **Calculation:** index = (total buccal + total lingual points) / segments present. Each index **0 to 6**; **OHI 0 to 12**. Higher is poorer."""
             },
@@ -765,7 +765,7 @@ In doubt, give the **lesser score**. No R4 is printed in either edition."""
 | Total protein (g/dl) | 4.6-7.4 | 6.1-6.7 | 6-8 | - |
 | Albumin (g/dl) | 3.6-5.4 | 4.4-5.3 | 3.5-4.7 | - |
 
-**[NOTE]** Units as printed look wrong in three rows. RBC is "x 10 /cu mm" with the power lost. Serum iron and iron binding capacity are printed in mg/dl; the values fit **micrograms/dl**. Calcium is printed in mEq/L; the values fit **mg/dl** (extra)."""
+Units as printed look wrong in three rows. RBC is "x 10 /cu mm" with the power lost. Serum iron and iron binding capacity are printed in mg/dl; the values fit **micrograms/dl**. Calcium is printed in mEq/L; the values fit **mg/dl** (extra)."""
             },
             {
                 "title": "7. Major Exanthemas in Children",

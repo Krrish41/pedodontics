@@ -94,7 +94,7 @@ The numbers 1 to 5 are added here for recall *(extra: the source uses bullets)*.
             },
             {
                 "title": "5. Positions for Home Care",
-                "content": """*(TPD4 Reference, p349, Fig 28.6; read from page image)*
+                "content": """*(TPD4 Reference, p349, Fig 28.6)*
 
 | Position | How it is done | Why |
 | :--- | :--- | :--- |
